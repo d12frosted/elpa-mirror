@@ -229,7 +229,7 @@
       (:url . "https://elpa.nongnu.org/nongnu/cdlatex.html")
       (:commit . "fac070f0164ac9f5859cb4cccba7d29a65c337f3"))])
  (cider
-  . [(2 1 0 -4 0 20261125 195)
+  . [(2 1 0 -4 0 20261129 208)
      ((emacs (28)) (clojure-mode (5 19)) (compat (30))
       (parseedn (1 2 1)) (queue (0 2)) (spinner (1 7)) (seq (2 22))
       (sesman (0 3 2)) (transient (0 4 1)))
@@ -243,7 +243,7 @@
 		("Artur Malabarba" . "bruce.connor.am@gmail.com")
 		("Hugo Duncan" . "hugo@hugoduncan.org")
 		("Steve Purcell" . "steve@sanityinc.com"))
-      (:commit . "ca81045c50637d567c4daa10106a9927f8869355"))])
+      (:commit . "ebd82b8d400460368e7ca7ca45c7a8b1b6eccf8c"))])
  (clojure-mode
   . [(5 24 0 0 20261107 0) ((emacs (27 1)))
      "Major mode for Clojure code" tar
@@ -1074,15 +1074,15 @@
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
       (:commit . "5241b6ae8208f9c5d5bf32b63adceeac88f51f09"))])
  (hermes
-  . [(0 9 1 0 20261113 0)
+  . [(0 9 5 0 20261125 0)
      ((emacs (29 1)) (keymap-popup (0 4 0)) (websocket (1 15))
       (markdown-mode (2 6)))
      "Emacs frontend for Hermes Agent" tar
-     ((:url . "https://git.thanosapollo.org/emacs-hermes")
+     ((:url . "https://github.com/yurii-tov/emacs-hermes")
       (:keywords "tools" "convenience")
-      (:maintainer "Thanos Apollo" . "public@thanosapollo.org")
+      (:maintainer "Yurii Tovarnov" . "jurystepanovich@gmail.com")
       (:authors ("Thanos Apollo" . "public@thanosapollo.org"))
-      (:commit . "e1799efbe1e98c33c7621d78007462ab9fa199e4"))])
+      (:commit . "d4268fe9bed04d49053934658af7703d2d318f8b"))])
  (hideshowvis
   . [(0 9 0 20260829 1) ((emacs (27 1)))
      "Fringe markers for regions foldable by hideshow.el" tar
@@ -1392,14 +1392,14 @@
       (:authors ("Thysrael" . "thysrael@163.com"))
       (:commit . "2e8fc1c80ba5b7fe20efd7ecdf3b9002b23413c5"))])
  (mastodon
-  . [(2 1 8 0 20261022 85)
+  . [(2 1 9 0 20261129 85)
      ((emacs (29 1)) (compat (31)) (persist (0 8)) (tp (0 8)))
      "Client for fediverse services using the Mastodon API" tar
      ((:url . "https://codeberg.org/martianh/mastodon.el")
       (:maintainer "Marty Hiatt" . "martianh@disroot.org")
       (:authors ("Johnson Denen" . "johnson.denen@gmail.com")
 		("Marty Hiatt" . "martianh@disroot.org"))
-      (:commit . "5fbda8d38164e486de5134f414703656ae6d3c25"))])
+      (:commit . "20b2a5e83ea8d1dd55c88ed73777fbd00851e426"))])
  (material-theme
   . [(2015 0 20210904 122621) ((emacs (24 1)))
      "A Theme based on the colors of the Google Material Design" tar
@@ -1740,20 +1740,20 @@
       (:authors ("Lin Jian" . "me@linj.tech"))
       (:commit . "8437d5ccd58fe3ad1c32a4444b85644f3f7f81a6"))])
  (projectile
-  . [(3 5 0 -4 0 20261126 114) ((emacs (28 1)) (compat (30)))
+  . [(3 5 0 -4 0 20261129 117) ((emacs (28 1)) (compat (30)))
      "Manage and navigate projects in Emacs easily" tar
      ((:url . "https://github.com/bbatsov/projectile")
       (:keywords "project" "convenience")
       (:maintainer "Bozhidar Batsov" . "bozhidar@batsov.dev")
       (:authors ("Bozhidar Batsov" . "bozhidar@batsov.dev"))
-      (:commit . "bf8bbc0f2f88ad90bfb69f4c72d290babb18774c"))])
+      (:commit . "74b517c69d5a15d9eb660a1f1642635f7b979615"))])
  (proof-general
-  . [(4 6 -4 0 20261127 440) ((emacs (25 2)))
+  . [(4 6 -4 0 20261129 446) ((emacs (25 2)))
      "A generic Emacs interface for proof assistants" tar
      ((:url . "https://proofgeneral.github.io/")
       (:maintainer nil
 		   . "proof-general-maintainers@groupes.renater.fr")
-      (:commit . "f15e4bf82c596268949f0da16530f031edcefa0e"))])
+      (:commit . "6a1ba40935208dab0cac3db2ef93b0c5beaa1e4d"))])
  (prop-menu
   . [(0 1 2 0 20150728 51803) ((emacs (24 3)) (cl-lib (0 5)))
      "Create and display a context menu based on text and overlay properties"
@@ -1764,12 +1764,12 @@
       (:authors ("David Christiansen" . "david@davidchristiansen.dk"))
       (:commit . "50b102c1c0935fd3e0c465feed7f27d66b21cdf3"))])
  (racket-mode
-  . [(1 0 20261025 0) ((emacs (25 1)) (compat (30 0 2 0)))
+  . [(1 0 20261128 0) ((emacs (25 1)) (compat (30 0 2 0)))
      "Racket editing, REPL, and more" tar
      ((:url . "https://www.racket-mode.com/")
       (:authors
        ("Greg Hendershott" . "racket-mode-author@greghendershott.com"))
-      (:commit . "1ba63e2fa6dd146b71640fefbd0315e0334106e8"))])
+      (:commit . "e129a55709d5a00dbb13af72ba296061920c93aa"))])
  (radio
   . [(0 4 4 0 20261113 0) ((emacs (29 1))) "Listen to Internet radio"
      tar
@@ -1788,13 +1788,13 @@
 		("Fanael Linithien" . "fanael4@gmail.com"))
       (:commit . "f40ece58df8b2f0fb6c8576b527755a552a5e763"))])
  (raku-mode
-  . [(0 2 1 0 20261125 7) ((emacs (24 4)))
+  . [(0 2 1 0 20261128 13) ((emacs (24 4)))
      "Major mode for editing Raku code" tar
-     ((:url . "https://github.com/hinrik/perl6-mode")
+     ((:url . "https://github.com/Raku/raku-mode")
       (:keywords "languages")
       (:maintainer "Hinrik rn Sigurðsson" . "hinrik.sig@gmail.com")
       (:authors ("Hinrik rn Sigurðsson" . "hinrik.sig@gmail.com"))
-      (:commit . "4e6d5625bfc3ab2e09d3019ecaf3bfa59e4cc4e8"))])
+      (:commit . "5a4df911d030057d69e96d1005b42037d3ec3c61"))])
  (recomplete
   . [(0 2 0 20260504 120143)
      ((emacs (29 1)) (with-command-redo (0 1)))
@@ -1920,14 +1920,14 @@
       (:authors ("Chen Bin" . "chenbin.sh@gmail.com"))
       (:commit . "173e4d632c94af6670869729c09bfb8ba484d257"))])
  (simple-httpd
-  . [(1 8 0 20261113 0) ((emacs (29 1)) (compat (31)))
+  . [(1 8 0 20261128 1) ((emacs (29 1)) (compat (31)))
      "Pure Elisp HTTP server" tar
      ((:url . "https://github.com/skeeto/emacs-http-server")
       (:keywords "network" "comm")
       (:maintainer ("Philip Kaludercic" . "philipk@posteo.net")
 		   ("Daniel Mendler" . "mail@daniel-mendler.de"))
       (:authors ("Christopher Wellons" . "wellons@nullprogram.com"))
-      (:commit . "2777955684eb8724757014de03e7834640d37423"))])
+      (:commit . "f3bf2c85149a316f6f806198ba1f560a04031b87"))])
  (slime
   . [(2 32 -4 0 20261124 84) ((emacs (24 3)) (macrostep (0 9)))
      "Superior Lisp Interaction Mode for Emacs" tar
@@ -1950,13 +1950,13 @@
       (:authors ("Matus Goljer" . "matus.goljer@gmail.com"))
       (:commit . "82d2cf084a19b0c2c3812e0550721f8a61996056"))])
  (solarized-theme
-  . [(2 2 0 0 20261114 16) ((emacs (28 1)))
+  . [(2 2 0 0 20261128 21) ((emacs (28 1)))
      "The Solarized color theme" tar
      ((:url . "http://github.com/bbatsov/solarized-emacs")
       (:keywords "convenience" "themes" "solarized")
       (:maintainer "Bozhidar Batsov" . "bozhidar@batsov.dev")
       (:authors ("Bozhidar Batsov" . "bozhidar@batsov.dev"))
-      (:commit . "0f2c881f1e1d3a66894a1cba73fbe79bd141787b"))])
+      (:commit . "b213a83eb734b09fd9b9239da44dbe819e26f103"))])
  (spacemacs-theme
   . [(0 2 0 20260906 51) ((emacs (24)))
      "Color theme with a dark and light versions." tar
@@ -2359,11 +2359,11 @@
       (:authors ("Andrea Crotti" . "andrea.crotti.0@gmail.com"))
       (:commit . "606ee926df6839243098de6d71332a697518cb86"))])
  (zenburn-theme
-  . [(2 11 0 0 20260901 3) nil "A low contrast color theme" tar
+  . [(2 11 0 0 20261129 11) nil "A low contrast color theme" tar
      ((:url . "https://github.com/bbatsov/zenburn-emacs")
       (:maintainer "Bozhidar Batsov" . "bozhidar@batsov.com")
       (:authors ("Bozhidar Batsov" . "bozhidar@batsov.com"))
-      (:commit . "5b251bb01aa1d64055a50ea68ea4f4c060336705"))])
+      (:commit . "1e19072e5abfe663f4c7a5b48a239d636654c6a2"))])
  (zig-mode
   . [(0 0 8 0 20261109 50) ((emacs (26 1)) (reformatter (0 6)))
      "A major mode for the Zig programming language" tar

@@ -60,7 +60,7 @@ gateway.
 
   ┌────
   │ (use-package hermes
-  │   :vc (:url "https://git.thanosapollo.org/emacs-hermes" :lisp-dir "lisp")
+  │   :vc (:url "https://github.com/yurii-tov/emacs-hermes.git" :lisp-dir "lisp")
   │   :custom (hermes-dashboard-transport-url "http://127.0.0.1:9119"))
   └────
 
@@ -108,8 +108,8 @@ gateway.
     hermes-chat-enable-backend-reasoning' turns it on in that profile's
     saved config, for all of its sessions, after confirmation.
   • `C-c C-c' interrupts the running turn, as in `shell-mode'; when
-    nothing is running it only says so.  `C-c C-k' still interrupts and
-    sends the draft.
+    nothing is running it only says so.  `C-c C-m' interrupts and sends
+    the draft, and `C-c C-k' clears the transcript after confirmation.
   • The menu's Aside group offers the side question (`y', `/btw'), a
     background task (`G', `/bg') and Stop processes (`!', `/stop').
     Session (`S') holds New, Rename and List sessions plus a Fork group:

@@ -1027,15 +1027,15 @@
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
       (:commit . "a1e8724ed20d1f8024ff7530047374e1d7e994b0"))])
  (hermes
-  . [(0 9 1)
+  . [(0 9 5)
      ((emacs (29 1)) (keymap-popup (0 4 0)) (websocket (1 15))
       (markdown-mode (2 6)))
      "Emacs frontend for Hermes Agent" tar
-     ((:url . "https://git.thanosapollo.org/emacs-hermes")
+     ((:url . "https://github.com/yurii-tov/emacs-hermes")
       (:keywords "tools" "convenience")
-      (:maintainer "Thanos Apollo" . "public@thanosapollo.org")
+      (:maintainer "Yurii Tovarnov" . "jurystepanovich@gmail.com")
       (:authors ("Thanos Apollo" . "public@thanosapollo.org"))
-      (:commit . "e1799efbe1e98c33c7621d78007462ab9fa199e4"))])
+      (:commit . "d4268fe9bed04d49053934658af7703d2d318f8b"))])
  (hideshowvis
   . [(0 9) ((emacs (27 1)))
      "Fringe markers for regions foldable by hideshow.el" tar
@@ -1326,13 +1326,13 @@
       (:authors ("Thysrael" . "thysrael@163.com"))
       (:commit . "6d1b95e57a04c938fb39b0c61a04e9dbacbae1ff"))])
  (mastodon
-  . [(2 1 8) ((emacs (29 1)) (compat (31)) (persist (0 8)) (tp (0 8)))
+  . [(2 1 9) ((emacs (29 1)) (compat (31)) (persist (0 8)) (tp (0 8)))
      "Client for fediverse services using the Mastodon API" tar
      ((:url . "https://codeberg.org/martianh/mastodon.el")
       (:maintainer "Marty Hiatt" . "martianh@disroot.org")
       (:authors ("Johnson Denen" . "johnson.denen@gmail.com")
 		("Marty Hiatt" . "martianh@disroot.org"))
-      (:commit . "1af6f742ff599f2ce65be1656afd375b245d3679"))])
+      (:commit . "977ded2b6f32c5a5f665ca51af660ac02ee62c95"))])
  (material-theme
   . [(2015) ((emacs (24 1)))
      "A Theme based on the colors of the Google Material Design" tar
@@ -1672,7 +1672,7 @@
       (:authors ("David Christiansen" . "david@davidchristiansen.dk"))
       (:commit . "1edda80e2e32b72e77f4f16ae5b83c312c68ee95"))])
  (racket-mode
-  . [(1 0 20261025 0) ((emacs (25 1)) (compat (30 0 2 0)))
+  . [(1 0 20261128 0) ((emacs (25 1)) (compat (30 0 2 0)))
      "Racket editing, REPL, and more" tar
      ((:url . "https://www.racket-mode.com/")
       (:authors

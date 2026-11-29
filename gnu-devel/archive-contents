@@ -819,12 +819,12 @@
       (:authors ("Lucas Quintana" . "lmq10@protonmail.com"))
       (:commit . "7ae1f43470fc375c8add5f8c78f8e7d1d7c2da42"))])
  (denote-sequence
-  . [(0 3 3 0 20261121 4) ((emacs (28 1)) (denote (4 0 0)))
+  . [(0 3 3 0 20261128 7) ((emacs (28 1)) (denote (4 0 0)))
      "Sequence notes or Folgezettel with Denote" tar
      ((:url . "https://github.com/protesilaos/denote-sequence")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "c87b7dc1daa1915abf95ce0db787c47c79176cb6"))])
+      (:commit . "1f62d87c961e04776abbe01fb51b43a9df2b51b6"))])
  (denote-silo
   . [(0 3 2 0 20261016 5) ((emacs (28 1)) (denote (4 0 0)))
      "Convenience functions for using Denote in multiple silos" tar
@@ -859,13 +859,13 @@
       (:authors ("Aleksandr Vityazev" . "avityazev@disroot.org"))
       (:commit . "3a4819f76c2af3437b95d5cee46b7e0252a3a8f3"))])
  (dicom
-  . [(1 6 0 20260821 0) ((emacs (29 1)) (compat (31)))
+  . [(1 6 0 20261128 1) ((emacs (29 1)) (compat (31)))
      "DICOM viewer - Digital Imaging & Communications in Medicine" tar
      ((:url . "https://github.com/minad/dicom")
       (:keywords "multimedia" "hypermedia" "files")
       (:maintainer "Daniel Mendler" . "mail@daniel-mendler.de")
       (:authors ("Daniel Mendler" . "mail@daniel-mendler.de"))
-      (:commit . "5db856bd206ac899ecd5378eb3cb655b310397f5"))])
+      (:commit . "36038349094d916b99e0e107d85246ecd8b72015"))])
  (dict-tree
   . [(0 17 0 20231015 24654)
      ((trie (0 6)) (tNFA (0 1 1)) (heap (0 3)) (emacs (24 1)))
@@ -1991,13 +1991,13 @@
       (:authors ("Enrico Flor" . "enrico@eflor.net"))
       (:commit . "7e30b492ec594e641727fb31d07291e767d0897a"))])
  (leaf
-  . [(4 5 6 0 20261128 0) ((emacs (24 1)))
+  . [(4 5 6 0 20261128 1) ((emacs (24 1)))
      "Simplify your init.el configuration, extended use-package" tar
      ((:url . "https://github.com/conao3/leaf.el")
       (:keywords "lisp" "settings")
       (:maintainer "Naoya Yamashita" . "conao3@gmail.com")
       (:authors ("Naoya Yamashita" . "conao3@gmail.com"))
-      (:commit . "aab780a2689788fb7198292982eb64111f1d7d6b"))])
+      (:commit . "ff2f24ed8a631a9c7f2c1ed99771ecf670c48de2"))])
  (lentic
   . [(0 12 0 20240303 95600)
      ((emacs (25)) (m-buffer (0 13)) (dash (2 5 0)))
@@ -2490,22 +2490,22 @@
       (:authors ("Michael Heerdegen" . "michael_heerdegen@web.de"))
       (:commit . "643a866f578d04d81a1fa6fd6a61dd49d80c23b3"))])
  (orderless
-  . [(1 8 0 20261013 1) ((emacs (27 1)) (compat (31)))
+  . [(1 8 0 20261128 2) ((emacs (27 1)) (compat (31)))
      "Completion style for matching regexps in any order" tar
      ((:url . "https://github.com/oantolin/orderless")
       (:keywords "matching" "completion")
       (:maintainer ("Omar Antolín Camarena" . "omar@matem.unam.mx")
 		   ("Daniel Mendler" . "mail@daniel-mendler.de"))
       (:authors ("Omar Antolín Camarena" . "omar@matem.unam.mx"))
-      (:commit . "e271a8ec938929b726331236cf56d1c44571122e"))])
+      (:commit . "4ca773f20884ce49d142bd9f45da067edb415473"))])
  (org
-  . [(10 0 -1 0 20261123 1090) ((emacs (28 2)) (compat (31)))
+  . [(10 0 -1 0 20261128 1092) ((emacs (28 2)) (compat (31)))
      "Outline-based notes management and organizer" tar
      ((:url . "https://orgmode.org")
       (:keywords "outlines" "hypermedia" "calendar" "text")
       (:maintainer "Ihor Radchenko" . "yantar92@posteo.net")
       (:authors ("Carsten Dominik" . "carsten.dominik@gmail.com"))
-      (:commit . "4c976322ed609ea9169034750f02f4acafb7f150"))])
+      (:commit . "b0e7de8468dcaa637c504d1bc4b1af38915ba74d"))])
  (org-contacts
   . [(1 3 0 20260924 20) ((emacs (29 1)) (org (9 7)))
      "Contacts management system for Org mode" tar
@@ -2552,13 +2552,13 @@
       (:authors ("Martin Edström" . "meedstrom@runbox.eu"))
       (:commit . "07094dac902e452d59533e4d01e8177afaa0cfd1"))])
  (org-modern
-  . [(1 15 0 20261116 4) ((emacs (29 1)) (org (9 6)) (compat (31)))
+  . [(1 15 0 20261128 5) ((emacs (29 1)) (org (9 6)) (compat (31)))
      "Modern looks for Org" tar
      ((:url . "https://github.com/minad/org-modern")
       (:keywords "outlines" "hypermedia" "text")
       (:maintainer "Daniel Mendler" . "mail@daniel-mendler.de")
       (:authors ("Daniel Mendler" . "mail@daniel-mendler.de"))
-      (:commit . "5cf5879b0c46218cacbfbd68ac78aa84d1a3abf2"))])
+      (:commit . "5133c3ccbc494f51fd687a31166098f33d471c95"))])
  (org-notify
   . [(0 1 4 0 20261124 1) ((emacs (25 1)))
      "Notifications for Org-mode" tar
@@ -2618,13 +2618,13 @@
       (:url . "https://elpa.gnu.org/packages/osc.html")
       (:commit . "62eda3d8fb288b6a16c35a7220a507d0991c5a74"))])
  (osm
-  . [(2 5 0 20261025 4) ((emacs (29 1)) (compat (31)))
+  . [(2 5 0 20261128 7) ((emacs (29 1)) (compat (31)))
      "OpenStreetMap viewer" tar
      ((:url . "https://github.com/minad/osm")
       (:keywords "network" "multimedia" "hypermedia" "mouse")
       (:maintainer "Daniel Mendler" . "mail@daniel-mendler.de")
       (:authors ("Daniel Mendler" . "mail@daniel-mendler.de"))
-      (:commit . "9616cbbab33a8fcd52c981e5a6ff567f43520826"))])
+      (:commit . "0decc1c4e7e815d12b16d1d305397b3ce9767876"))])
  (other-frame-window
   . [(1 0 6 0 20221221 81352) ((emacs (24 4)))
      "Minor mode to enable global prefix keys for other frame/window buffer placement"
@@ -3659,14 +3659,14 @@
       (:url . "https://elpa.gnu.org/packages/track-changes.html")
       (:commit . "17ddfd66e65c19f44dee41ee1b7ee1ce23ef3ed2"))])
  (tramp
-  . [(2 8 2 4 0 20261030 0) ((emacs (28 1)))
+  . [(2 8 2 5 0 20261129 0) ((emacs (28 1)))
      "Transparent Remote Access, Multiple Protocol" tar
      ((:url . "https://www.gnu.org/software/tramp/")
       (:keywords "comm" "processes")
       (:maintainer "Michael Albinus" . "michael.albinus@gmx.de")
       (:authors ("Kai Großjohann" . "kai.grossjohann@gmx.net")
 		("Michael Albinus" . "michael.albinus@gmx.de"))
-      (:commit . "c30cfdf8ac1abd63a29939a4e18b20f21d5cf2a4"))])
+      (:commit . "1b4b05082a1d68faebfb56b47fd0fa1700b93175"))])
  (tramp-hlo
   . [(0 0 2 0 20251231 3054) ((tramp (2 8 0 5)))
      "High level operations as Tramp handlers" tar
@@ -3934,13 +3934,13 @@
 		("Wilson Snyder" . "wsnyder@wsnyder.org"))
       (:commit . "240ea4d15c654808823c7188d7ecba5c219a8c1f"))])
  (vertico
-  . [(2 15 0 20261126 2) ((emacs (29 1)) (compat (31)))
+  . [(2 15 0 20261128 3) ((emacs (29 1)) (compat (31)))
      "VERTical Interactive COmpletion" tar
      ((:url . "https://github.com/minad/vertico")
       (:keywords "convenience" "files" "matching" "completion")
       (:maintainer "Daniel Mendler" . "mail@daniel-mendler.de")
       (:authors ("Daniel Mendler" . "mail@daniel-mendler.de"))
-      (:commit . "6976caba3c83799e54d3e2647f6dee79f18869b2"))])
+      (:commit . "927a310c084cefba91bfe7abea71668ba0d557a7"))])
  (vertico-posframe
   . [(0 9 2 0 20260906 2)
      ((emacs (26 0)) (posframe (1 4 0)) (vertico (2 6)))
