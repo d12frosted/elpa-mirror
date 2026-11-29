@@ -2,10 +2,10 @@
  • Building package cider
 From https://github.com/clojure-emacs/cider
 Updating /mnt/store/melpa/working/cider/
-Checking out 4c15152123c39779987b10d7299dc5554d8999d3
+Checking out dde5a4dce9f383b4711fe8948020b2ad5121ee00
 Copying files (->) and directories (=>)
   from /mnt/store/melpa/working/cider/
-  to /tmp/cider-76vCjp/cider-20261129.950/
+  to /tmp/cider-ZPAWAw/cider-20261129.1439/
   ! lisp/cider-apropos.el -> cider-apropos.el
   ! lisp/cider-browse-ns.el -> cider-browse-ns.el
   ! lisp/cider-browse-spec.el -> cider-browse-spec.el
@@ -61,62 +61,62 @@ Copying files (->) and directories (=>)
   ! lisp/nrepl-bencode.el -> nrepl-bencode.el
   ! lisp/nrepl-client.el -> nrepl-client.el
   ! lisp/nrepl-dict.el -> nrepl-dict.el
-Created cider-20261129.950.tar containing:
-  cider-20261129.950/
-  cider-20261129.950/cider-apropos.el
-  cider-20261129.950/cider-browse-ns.el
-  cider-20261129.950/cider-browse-spec.el
-  cider-20261129.950/cider-cheatsheet.el
-  cider-20261129.950/cider-classpath.el
-  cider-20261129.950/cider-client.el
-  cider-20261129.950/cider-cljs.el
-  cider-20261129.950/cider-clojuredocs.el
-  cider-20261129.950/cider-common.el
-  cider-20261129.950/cider-compilation.el
-  cider-20261129.950/cider-completion-context.el
-  cider-20261129.950/cider-completion.el
-  cider-20261129.950/cider-connection.el
-  cider-20261129.950/cider-debug.el
-  cider-20261129.950/cider-doc.el
-  cider-20261129.950/cider-docstring.el
-  cider-20261129.950/cider-doctor.el
-  cider-20261129.950/cider-eldoc.el
-  cider-20261129.950/cider-endpoint.el
-  cider-20261129.950/cider-enlighten.el
-  cider-20261129.950/cider-eval.el
-  cider-20261129.950/cider-find.el
-  cider-20261129.950/cider-format.el
-  cider-20261129.950/cider-history.el
-  cider-20261129.950/cider-inspector.el
-  cider-20261129.950/cider-inspiration.el
-  cider-20261129.950/cider-jack-in.el
-  cider-20261129.950/cider-log.el
-  cider-20261129.950/cider-macroexpansion.el
-  cider-20261129.950/cider-macrostep.el
-  cider-20261129.950/cider-mode.el
-  cider-20261129.950/cider-ns-state.el
-  cider-20261129.950/cider-ns.el
-  cider-20261129.950/cider-overlays.el
-  cider-20261129.950/cider-pkg.el
-  cider-20261129.950/cider-popup.el
-  cider-20261129.950/cider-profile.el
-  cider-20261129.950/cider-repl.el
-  cider-20261129.950/cider-resolve.el
-  cider-20261129.950/cider-scratch.el
-  cider-20261129.950/cider-selector.el
-  cider-20261129.950/cider-session.el
-  cider-20261129.950/cider-stacktrace.el
-  cider-20261129.950/cider-tap.el
-  cider-20261129.950/cider-test.el
-  cider-20261129.950/cider-tracing.el
-  cider-20261129.950/cider-tree-view.el
-  cider-20261129.950/cider-util.el
-  cider-20261129.950/cider-xref-backend.el
-  cider-20261129.950/cider-xref-source.el
-  cider-20261129.950/cider-xref-tree.el
-  cider-20261129.950/cider-xref.el
-  cider-20261129.950/cider.el
-  cider-20261129.950/nrepl-bencode.el
-  cider-20261129.950/nrepl-client.el
-  cider-20261129.950/nrepl-dict.el
-Built cider in 11.546s, finished at 2026-11-29T11:47:02+0000
+Created cider-20261129.1439.tar containing:
+  cider-20261129.1439/
+  cider-20261129.1439/cider-apropos.el
+  cider-20261129.1439/cider-browse-ns.el
+  cider-20261129.1439/cider-browse-spec.el
+  cider-20261129.1439/cider-cheatsheet.el
+  cider-20261129.1439/cider-classpath.el
+  cider-20261129.1439/cider-client.el
+  cider-20261129.1439/cider-cljs.el
+  cider-20261129.1439/cider-clojuredocs.el
+  cider-20261129.1439/cider-common.el
+  cider-20261129.1439/cider-compilation.el
+  cider-20261129.1439/cider-completion-context.el
+  cider-20261129.1439/cider-completion.el
+  cider-20261129.1439/cider-connection.el
+  cider-20261129.1439/cider-debug.el
+  cider-20261129.1439/cider-doc.el
+  cider-20261129.1439/cider-docstring.el
+  cider-20261129.1439/cider-doctor.el
+  cider-20261129.1439/cider-eldoc.el
+  cider-20261129.1439/cider-endpoint.el
+  cider-20261129.1439/cider-enlighten.el
+  cider-20261129.1439/cider-eval.el
+  cider-20261129.1439/cider-find.el
+  cider-20261129.1439/cider-format.el
+  cider-20261129.1439/cider-history.el
+  cider-20261129.1439/cider-inspector.el
+  cider-20261129.1439/cider-inspiration.el
+  cider-20261129.1439/cider-jack-in.el
+  cider-20261129.1439/cider-log.el
+  cider-20261129.1439/cider-macroexpansion.el
+  cider-20261129.1439/cider-macrostep.el
+  cider-20261129.1439/cider-mode.el
+  cider-20261129.1439/cider-ns-state.el
+  cider-20261129.1439/cider-ns.el
+  cider-20261129.1439/cider-overlays.el
+  cider-20261129.1439/cider-pkg.el
+  cider-20261129.1439/cider-popup.el
+  cider-20261129.1439/cider-profile.el
+  cider-20261129.1439/cider-repl.el
+  cider-20261129.1439/cider-resolve.el
+  cider-20261129.1439/cider-scratch.el
+  cider-20261129.1439/cider-selector.el
+  cider-20261129.1439/cider-session.el
+  cider-20261129.1439/cider-stacktrace.el
+  cider-20261129.1439/cider-tap.el
+  cider-20261129.1439/cider-test.el
+  cider-20261129.1439/cider-tracing.el
+  cider-20261129.1439/cider-tree-view.el
+  cider-20261129.1439/cider-util.el
+  cider-20261129.1439/cider-xref-backend.el
+  cider-20261129.1439/cider-xref-source.el
+  cider-20261129.1439/cider-xref-tree.el
+  cider-20261129.1439/cider-xref.el
+  cider-20261129.1439/cider.el
+  cider-20261129.1439/nrepl-bencode.el
+  cider-20261129.1439/nrepl-client.el
+  cider-20261129.1439/nrepl-dict.el
+Built cider in 6.511s, finished at 2026-11-29T15:54:13+0000

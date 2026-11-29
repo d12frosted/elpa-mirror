@@ -1151,6 +1151,7 @@
   (dilbert :url "https://github.com/danirukun/dilbert-el")
   (dim :url "https://github.com/alezost/dim.el")
   (dim-autoload :url "https://github.com/tarsius/dim-autoload")
+  (dim-line-numbers :url "https://github.com/mkleehammer/dim-line-numbers")
   (dime :url "https://github.com/dylan-lang/dylan-emacs-support")
   (diminish :url "https://github.com/myrjola/diminish.el")
   (diminish-buffer :url "https://github.com/jcs-elpa/diminish-buffer")
