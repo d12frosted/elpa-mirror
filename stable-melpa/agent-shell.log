@@ -2,10 +2,10 @@
  • Building package agent-shell
 From https://github.com/xenodium/agent-shell
 Updating /mnt/store/melpa/working/agent-shell/
-Checking out 3284e29d71ad4f4232c936c2530db4852a1aa174
+Checking out 6bb0e283d5a80688b451ce72ad1ff4034be3f3a3
 Copying files (->) and directories (=>)
   from /mnt/store/melpa/working/agent-shell/
-  to /tmp/agent-shell-R4g2J5/agent-shell-20261127.1221/
+  to /tmp/agent-shell-OGQ1Nw/agent-shell-20261128.2346/
     agent-shell-active-message.el -> agent-shell-active-message.el
     agent-shell-anthropic.el -> agent-shell-anthropic.el
     agent-shell-antigravity.el -> agent-shell-antigravity.el
@@ -20,6 +20,7 @@ Copying files (->) and directories (=>)
     agent-shell-cursor.el -> agent-shell-cursor.el
     agent-shell-deepseek.el -> agent-shell-deepseek.el
     agent-shell-devcontainer.el -> agent-shell-devcontainer.el
+    agent-shell-devin.el -> agent-shell-devin.el
     agent-shell-diff.el -> agent-shell-diff.el
     agent-shell-dnd.el -> agent-shell-dnd.el
     agent-shell-droid.el -> agent-shell-droid.el
@@ -56,57 +57,58 @@ Copying files (->) and directories (=>)
     agent-shell-worktree.el -> agent-shell-worktree.el
     agent-shell-xai.el -> agent-shell-xai.el
     agent-shell.el -> agent-shell.el
-Created agent-shell-20261127.1221.tar containing:
-  agent-shell-20261127.1221/
-  agent-shell-20261127.1221/agent-shell-active-message.el
-  agent-shell-20261127.1221/agent-shell-anthropic.el
-  agent-shell-20261127.1221/agent-shell-antigravity.el
-  agent-shell-20261127.1221/agent-shell-artist.el
-  agent-shell-20261127.1221/agent-shell-auggie.el
-  agent-shell-20261127.1221/agent-shell-block-motion.el
-  agent-shell-20261127.1221/agent-shell-chat-mode.el
-  agent-shell-20261127.1221/agent-shell-cline.el
-  agent-shell-20261127.1221/agent-shell-codebuddy.el
-  agent-shell-20261127.1221/agent-shell-completion.el
-  agent-shell-20261127.1221/agent-shell-config.el
-  agent-shell-20261127.1221/agent-shell-cursor.el
-  agent-shell-20261127.1221/agent-shell-deepseek.el
-  agent-shell-20261127.1221/agent-shell-devcontainer.el
-  agent-shell-20261127.1221/agent-shell-diff.el
-  agent-shell-20261127.1221/agent-shell-dnd.el
-  agent-shell-20261127.1221/agent-shell-droid.el
-  agent-shell-20261127.1221/agent-shell-elicitation.el
-  agent-shell-20261127.1221/agent-shell-experimental.el
-  agent-shell-20261127.1221/agent-shell-faces.el
-  agent-shell-20261127.1221/agent-shell-github.el
-  agent-shell-20261127.1221/agent-shell-google.el
-  agent-shell-20261127.1221/agent-shell-goose.el
-  agent-shell-20261127.1221/agent-shell-heartbeat.el
-  agent-shell-20261127.1221/agent-shell-hermes.el
-  agent-shell-20261127.1221/agent-shell-junie.el
-  agent-shell-20261127.1221/agent-shell-kimi.el
-  agent-shell-20261127.1221/agent-shell-kiro.el
-  agent-shell-20261127.1221/agent-shell-list-edit.el
-  agent-shell-20261127.1221/agent-shell-markdown.el
-  agent-shell-20261127.1221/agent-shell-mistral.el
-  agent-shell-20261127.1221/agent-shell-mock-agent.el
-  agent-shell-20261127.1221/agent-shell-omp.el
-  agent-shell-20261127.1221/agent-shell-openai.el
-  agent-shell-20261127.1221/agent-shell-openclaw.el
-  agent-shell-20261127.1221/agent-shell-opencode.el
-  agent-shell-20261127.1221/agent-shell-pi.el
-  agent-shell-20261127.1221/agent-shell-pkg.el
-  agent-shell-20261127.1221/agent-shell-project.el
-  agent-shell-20261127.1221/agent-shell-prompt-queue.el
-  agent-shell-20261127.1221/agent-shell-prompt.el
-  agent-shell-20261127.1221/agent-shell-qoder.el
-  agent-shell-20261127.1221/agent-shell-qwen.el
-  agent-shell-20261127.1221/agent-shell-styles.el
-  agent-shell-20261127.1221/agent-shell-ui.el
-  agent-shell-20261127.1221/agent-shell-usage.el
-  agent-shell-20261127.1221/agent-shell-viewport.el
-  agent-shell-20261127.1221/agent-shell-work-buffer.el
-  agent-shell-20261127.1221/agent-shell-worktree.el
-  agent-shell-20261127.1221/agent-shell-xai.el
-  agent-shell-20261127.1221/agent-shell.el
-Built agent-shell in 4.947s, finished at 2026-11-28T23:23:09+0000
+Created agent-shell-20261128.2346.tar containing:
+  agent-shell-20261128.2346/
+  agent-shell-20261128.2346/agent-shell-active-message.el
+  agent-shell-20261128.2346/agent-shell-anthropic.el
+  agent-shell-20261128.2346/agent-shell-antigravity.el
+  agent-shell-20261128.2346/agent-shell-artist.el
+  agent-shell-20261128.2346/agent-shell-auggie.el
+  agent-shell-20261128.2346/agent-shell-block-motion.el
+  agent-shell-20261128.2346/agent-shell-chat-mode.el
+  agent-shell-20261128.2346/agent-shell-cline.el
+  agent-shell-20261128.2346/agent-shell-codebuddy.el
+  agent-shell-20261128.2346/agent-shell-completion.el
+  agent-shell-20261128.2346/agent-shell-config.el
+  agent-shell-20261128.2346/agent-shell-cursor.el
+  agent-shell-20261128.2346/agent-shell-deepseek.el
+  agent-shell-20261128.2346/agent-shell-devcontainer.el
+  agent-shell-20261128.2346/agent-shell-devin.el
+  agent-shell-20261128.2346/agent-shell-diff.el
+  agent-shell-20261128.2346/agent-shell-dnd.el
+  agent-shell-20261128.2346/agent-shell-droid.el
+  agent-shell-20261128.2346/agent-shell-elicitation.el
+  agent-shell-20261128.2346/agent-shell-experimental.el
+  agent-shell-20261128.2346/agent-shell-faces.el
+  agent-shell-20261128.2346/agent-shell-github.el
+  agent-shell-20261128.2346/agent-shell-google.el
+  agent-shell-20261128.2346/agent-shell-goose.el
+  agent-shell-20261128.2346/agent-shell-heartbeat.el
+  agent-shell-20261128.2346/agent-shell-hermes.el
+  agent-shell-20261128.2346/agent-shell-junie.el
+  agent-shell-20261128.2346/agent-shell-kimi.el
+  agent-shell-20261128.2346/agent-shell-kiro.el
+  agent-shell-20261128.2346/agent-shell-list-edit.el
+  agent-shell-20261128.2346/agent-shell-markdown.el
+  agent-shell-20261128.2346/agent-shell-mistral.el
+  agent-shell-20261128.2346/agent-shell-mock-agent.el
+  agent-shell-20261128.2346/agent-shell-omp.el
+  agent-shell-20261128.2346/agent-shell-openai.el
+  agent-shell-20261128.2346/agent-shell-openclaw.el
+  agent-shell-20261128.2346/agent-shell-opencode.el
+  agent-shell-20261128.2346/agent-shell-pi.el
+  agent-shell-20261128.2346/agent-shell-pkg.el
+  agent-shell-20261128.2346/agent-shell-project.el
+  agent-shell-20261128.2346/agent-shell-prompt-queue.el
+  agent-shell-20261128.2346/agent-shell-prompt.el
+  agent-shell-20261128.2346/agent-shell-qoder.el
+  agent-shell-20261128.2346/agent-shell-qwen.el
+  agent-shell-20261128.2346/agent-shell-styles.el
+  agent-shell-20261128.2346/agent-shell-ui.el
+  agent-shell-20261128.2346/agent-shell-usage.el
+  agent-shell-20261128.2346/agent-shell-viewport.el
+  agent-shell-20261128.2346/agent-shell-work-buffer.el
+  agent-shell-20261128.2346/agent-shell-worktree.el
+  agent-shell-20261128.2346/agent-shell-xai.el
+  agent-shell-20261128.2346/agent-shell.el
+Built agent-shell in 5.364s, finished at 2026-11-29T03:26:11+0000
