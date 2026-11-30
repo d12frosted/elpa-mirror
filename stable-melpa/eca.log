@@ -2,13 +2,14 @@
  • Building package eca
 From https://github.com/editor-code-assistant/eca-emacs
 Updating /mnt/store/melpa/working/eca/
-Checking out 07dc7ee246372f9508605312fdbcde5edd0b4b0d
+Checking out ee6042e1012232e4046e89bd89c33ccd3054dd88
 Copying files (->) and directories (=>)
   from /mnt/store/melpa/working/eca/
-  to /tmp/eca-x2s49k/eca-20261127.1421/
+  to /tmp/eca-McMpJ7/eca-20261129.1723/
     eca-api.el -> eca-api.el
     eca-chat-compose.el -> eca-chat-compose.el
     eca-chat-context.el -> eca-chat-context.el
+    eca-chat-dictation.el -> eca-chat-dictation.el
     eca-chat-expandable.el -> eca-chat-expandable.el
     eca-chat-image.el -> eca-chat-image.el
     eca-chat-inline.el -> eca-chat-inline.el
@@ -28,29 +29,30 @@ Copying files (->) and directories (=>)
     eca-util.el -> eca-util.el
     eca-workspaces.el -> eca-workspaces.el
     eca.el -> eca.el
-Created eca-20261127.1421.tar containing:
-  eca-20261127.1421/
-  eca-20261127.1421/eca-api.el
-  eca-20261127.1421/eca-chat-compose.el
-  eca-20261127.1421/eca-chat-context.el
-  eca-20261127.1421/eca-chat-expandable.el
-  eca-20261127.1421/eca-chat-image.el
-  eca-20261127.1421/eca-chat-inline.el
-  eca-20261127.1421/eca-chat.el
-  eca-20261127.1421/eca-completion.el
-  eca-20261127.1421/eca-config.el
-  eca-20261127.1421/eca-diff.el
-  eca-20261127.1421/eca-doom.el
-  eca-20261127.1421/eca-editor.el
-  eca-20261127.1421/eca-jobs.el
-  eca-20261127.1421/eca-mcp.el
-  eca-20261127.1421/eca-pkg.el
-  eca-20261127.1421/eca-process.el
-  eca-20261127.1421/eca-providers.el
-  eca-20261127.1421/eca-rewrite.el
-  eca-20261127.1421/eca-settings.el
-  eca-20261127.1421/eca-table.el
-  eca-20261127.1421/eca-util.el
-  eca-20261127.1421/eca-workspaces.el
-  eca-20261127.1421/eca.el
-Built eca in 8.566s, finished at 2026-11-29T16:03:15+0000
+Created eca-20261129.1723.tar containing:
+  eca-20261129.1723/
+  eca-20261129.1723/eca-api.el
+  eca-20261129.1723/eca-chat-compose.el
+  eca-20261129.1723/eca-chat-context.el
+  eca-20261129.1723/eca-chat-dictation.el
+  eca-20261129.1723/eca-chat-expandable.el
+  eca-20261129.1723/eca-chat-image.el
+  eca-20261129.1723/eca-chat-inline.el
+  eca-20261129.1723/eca-chat.el
+  eca-20261129.1723/eca-completion.el
+  eca-20261129.1723/eca-config.el
+  eca-20261129.1723/eca-diff.el
+  eca-20261129.1723/eca-doom.el
+  eca-20261129.1723/eca-editor.el
+  eca-20261129.1723/eca-jobs.el
+  eca-20261129.1723/eca-mcp.el
+  eca-20261129.1723/eca-pkg.el
+  eca-20261129.1723/eca-process.el
+  eca-20261129.1723/eca-providers.el
+  eca-20261129.1723/eca-rewrite.el
+  eca-20261129.1723/eca-settings.el
+  eca-20261129.1723/eca-table.el
+  eca-20261129.1723/eca-util.el
+  eca-20261129.1723/eca-workspaces.el
+  eca-20261129.1723/eca.el
+Built eca in 5.797s, finished at 2026-11-30T00:21:34+0000
