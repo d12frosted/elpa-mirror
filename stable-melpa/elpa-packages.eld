@@ -3445,6 +3445,7 @@
   (lte :url "https://github.com/fredericgiquel/lte.el")
   (lua-mode :url "https://github.com/immerrr/lua-mode")
   (luarocks :url "https://github.com/emacs-pe/luarocks.el")
+  (lucide-toolbar :url "https://github.com/shogi-dojo/lucide-toolbar")
   (lumos-mode :url "https://github.com/getlumos/lumos-mode")
   (lurk-mode :url "https://github.com/lurk-lab/lurk-emacs")
   (lush-theme :url "https://github.com/andre-richter/emacs-lush-theme")
