@@ -514,12 +514,12 @@
        ("Clément Pit-Claudel" . "clement.pitclaudel@live.com"))
       (:commit . "3b2233120d33943b8af65fec6257f0c16ad3c6fd"))])
  (company
-  . [(1 3 1 0 20261127 2) ((emacs (26 1)) (posframe (1 5 1)))
+  . [(1 3 1 0 20261130 5) ((emacs (26 1)) (posframe (1 5 1)))
      "Modular text completion framework" tar
      ((:url . "http://company-mode.github.io/")
       (:keywords "abbrev" "convenience" "matching")
       (:maintainer "Dmitry Gutov" . "dmitry@gutov.dev")
-      (:commit . "5d7219f10fec6f3de37e05b606ef92269505aeed"))])
+      (:commit . "c3acb31650ad00777bbe98edbcd54d2a6b7f8980"))])
  (company-ebdb
   . [(1 1 0 20221221 74915) ((company (0 9 4)) (ebdb (0 2)))
      "company-mode completion backend for EBDB in message-mode" tar
@@ -576,13 +576,13 @@
       (:maintainer "Daniel Mendler" . "mail@daniel-mendler.de")
       (:commit . "a64569f377b8bc0f62e1d2ae0f3ee48ba4a7cc1c"))])
  (consult-denote
-  . [(0 5 1 0 20261120 8)
+  . [(0 5 1 0 20261130 12)
      ((emacs (28 1)) (denote (4 0 0)) (consult (2 2)))
      "Use Consult in tandem with Denote" tar
      ((:url . "https://github.com/protesilaos/consult-denote")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "f0a84094d6c67fbdc260c3d089bd12ec304668e0"))])
+      (:commit . "75e8c0608c6d05665144203972e9e1849384a30a"))])
  (consult-hoogle
   . [(0 8 1 0 20261108 0) ((emacs (28 1)) (consult (2 0)))
      "Hoogle frontend using consult" tar
@@ -1721,7 +1721,7 @@
       (:authors ("Oleh Krehel" . "ohwoeowho@gmail.com"))
       (:commit . "84a9db01eff1fcc52ad054c5ad3c22316739573f"))])
  (hyperbole
-  . [(9 3 2 0 20261129 32) ((emacs (28)))
+  . [(9 3 2 0 20261129 36) ((emacs (28)))
      "GNU Hyperbole: The Everyday Hypertextual Information Manager"
      tar
      ((:url . "http://www.gnu.org/software/hyperbole")
@@ -1731,7 +1731,7 @@
       (:maintainer ("Robert Weiner" . "rsw@gnu.org")
 		   ("Mats Lidell" . "matsl@gnu.org"))
       (:authors ("Robert Weiner" . "rsw@gnu.org"))
-      (:commit . "fd7e3dc5acc48f4feb097a3054feaafb1be50cde"))])
+      (:commit . "4dedac9b9c2dda77ea46f9c3e26cc12b5e297f0e"))])
  (ibuffer-sidebar
   . [(1 0 0 0 20260718 2) ((emacs (29 1))) "Sidebar for `ibuffer'" tar
      ((:url . "https://github.com/jojojames/ibuffer-sidebar")
@@ -2499,13 +2499,13 @@
       (:authors ("Omar Antolín Camarena" . "omar@matem.unam.mx"))
       (:commit . "4ca773f20884ce49d142bd9f45da067edb415473"))])
  (org
-  . [(10 0 -1 0 20261129 1141) ((emacs (28 2)) (compat (31)))
+  . [(10 0 -1 0 20261129 1142) ((emacs (28 2)) (compat (31)))
      "Outline-based notes management and organizer" tar
      ((:url . "https://orgmode.org")
       (:keywords "outlines" "hypermedia" "calendar" "text")
       (:maintainer "Ihor Radchenko" . "yantar92@posteo.net")
       (:authors ("Carsten Dominik" . "carsten.dominik@gmail.com"))
-      (:commit . "5363ca27e1bd2850832ed6a8e2368bf0b387f4d0"))])
+      (:commit . "50ffa7e1a5cb187c72ded6c2c47f7c9774f699fb"))])
  (org-contacts
   . [(1 3 0 20260924 20) ((emacs (29 1)) (org (9 7)))
      "Contacts management system for Org mode" tar
@@ -3847,13 +3847,12 @@
       (:url . "https://elpa.gnu.org/packages/validate.html")
       (:commit . "90a6d213870bd13a15cb9e00606aea6983167e34"))])
  (valign
-  . [(3 1 1 0 20260416 235856) ((emacs (26 0)))
-     "Visually align tables" tar
+  . [(3 1 1 0 20261129 8) ((emacs (26 0))) "Visually align tables" tar
      ((:url . "https://github.com/casouri/valign")
       (:keywords "convenience" "text" "table")
       (:maintainer "Yuan Fu" . "casouri@gmail.com")
       (:authors ("Yuan Fu" . "casouri@gmail.com"))
-      (:commit . "c63faceba523f22f73df152cffcd54c41f997acd"))])
+      (:commit . "2cbf734a8818607cf8826dd402f4239434879b74"))])
  (vc-backup
   . [(1 1 1 0 20251018 163124) ((emacs (24 3)) (compat (28 1 1 0)))
      "VC backend for versioned backups" tar
