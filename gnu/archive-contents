@@ -1528,13 +1528,13 @@
        ("Michelangelo Rodriguez" . "michelangelo.rodriguez@gmail.com"))
       (:commit . "f5deabe3b490fa72365922ce76f6df3dd0b5a27c"))])
  (greenbar
-  . [(1 2 261121) ((emacs (27 1)))
+  . [(1 2 261130) ((emacs (27 1)))
      "Mark comint output with \"greenbar\" background" tar
      ((:keywords "faces" "terminals")
       (:maintainer "Michael R. Mauger" . "michael@mauger.com")
       (:authors ("Michael R. Mauger" . "michael@mauger.com"))
       (:url . "https://elpa.gnu.org/packages/greenbar.html")
-      (:commit . "0bc2ee574cfe92f8981e2570f8adc3f8b1007b6f"))])
+      (:commit . "2b0741945723dab89cfeee936df93b9060104a6e"))])
  (gtags-mode
   . [(1 9 5) ((emacs (28)))
      "GNU Global integration with xref, project and imenu." tar

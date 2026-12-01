@@ -1227,7 +1227,7 @@
       (:authors ("Jorgen Schäfer" . "forcer@forcix.cx"))
       (:commit . "6f704fd3c12f35e059700aaeb43ae64c35ad81b2"))])
  (emureader
-  . [(0 4 0 0 20261130 21) ((emacs (26 1)))
+  . [(0 4 0 0 20261201 22) ((emacs (26 1)))
      "General-purpose document reader" tar
      ((:url . "https://codeberg.org/MonadicSheep/emureader")
       (:keywords "lisp" "files" "tools")
@@ -1235,7 +1235,7 @@
 		   ("Tushar" . "tusharhero@sdf.org"))
       (:authors ("Divya Ranjan Pattanaik" . "divya@dialetheia.xyz")
 		("Tushar" . "tusharhero@sdf.org"))
-      (:commit . "d3fda4e087971e3bdcf2df48d3359e214e24f737"))])
+      (:commit . "f2bad41ff53da5566ed69587d14c18a16164f3a7"))])
  (engrave-faces
   . [(0 3 1 0 20240421 82802) ((emacs (27 1)))
      "Convert font-lock faces to other formats" tar
@@ -1629,13 +1629,13 @@
        ("Michelangelo Rodriguez" . "michelangelo.rodriguez@gmail.com"))
       (:commit . "f5deabe3b490fa72365922ce76f6df3dd0b5a27c"))])
  (greenbar
-  . [(1 2 261121 0 20261121 0) ((emacs (27 1)))
+  . [(1 2 261130 0 20261130 0) ((emacs (27 1)))
      "Mark comint output with \"greenbar\" background" tar
      ((:keywords "faces" "terminals")
       (:maintainer "Michael R. Mauger" . "michael@mauger.com")
       (:authors ("Michael R. Mauger" . "michael@mauger.com"))
       (:url . "https://elpa.gnu.org/packages/greenbar.html")
-      (:commit . "0bc2ee574cfe92f8981e2570f8adc3f8b1007b6f"))])
+      (:commit . "2b0741945723dab89cfeee936df93b9060104a6e"))])
  (gtags-mode
   . [(2 0 0 0 20261120 1) ((emacs (30)))
      "GNU Global integration with xref, project and imenu" tar
@@ -2290,13 +2290,13 @@
       (:maintainer "Nicolas P. Rougier" . "Nicolas.Rougier@inria.fr")
       (:commit . "dc0bd20750f34340448ba1c7be4ed2b62af0f78c"))])
  (modus-themes
-  . [(5 3 0 0 20261129 73) ((emacs (28 1)))
+  . [(5 3 0 0 20261201 74) ((emacs (28 1)))
      "Elegant, highly legible and customizable themes" tar
      ((:url . "https://github.com/protesilaos/modus-themes")
       (:keywords "faces" "theme" "accessibility")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "11ad2668253cbec89ab9b0e61d98b7db3c62f380"))])
+      (:commit . "5e42eed1cc004ea82395314670857bb5419d24c9"))])
  (modus-vague
   . [(0 2 4 0 20261110 2) ((emacs (30 1)) (modus-themes (5 3 0)))
      "Emacs port of the popular vague theme" tar

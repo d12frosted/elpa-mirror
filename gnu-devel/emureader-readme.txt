@@ -156,10 +156,29 @@ effectively a *drop-in replacement* for them.
 <https://codeberg.org/monadicsheep/emureader/issues/142#issuecomment-8854941>
 
 
-3.3 Manual
+3.3 Windows
+───────────
+
+  Install the needed files in a working MSYS2 environment.  Open a
+  `UCRT64' shell and insert:
+  ┌────
+  │ pacman -S --needed base-devel   \
+  │ mingw-w64-ucrt-x86_64-toolchain \
+  │ mingw-w64-ucrt-x86_64-git       \
+  │ mingw-w64-ucrt-x86_64-libmupdf
+  └────
+
+  Note that the MSYS2 project doesn't provide `libmupdf' for the
+  `MINGW64' environment.  Hence, your Emacs must be built for the
+  `UCRT64' environment as well.
+
+  Now proceed with the steps described in section.
+
+
+3.4 Manual
 ──────────
 
-3.3.1 User lisp directory (recommended)
+3.4.1 User lisp directory (recommended)
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   1. Clone the repository into `~/.emacs.d/user-lisp/',
@@ -175,7 +194,7 @@ effectively a *drop-in replacement* for them.
      yourself.
 
 
-3.3.2 package-vc
+3.4.2 package-vc
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   You can also utilize `use-package' to do the same, put the following
@@ -187,7 +206,7 @@ effectively a *drop-in replacement* for them.
   └────
 
 
-3.3.3 In `emacs -Q'
+3.4.3 In `emacs -Q'
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   To test emureader in a default Emacs config, first generate the auto

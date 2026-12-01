@@ -212,14 +212,14 @@
 		("Damien Doligez" . "damien.doligez@inria.fr"))
       (:commit . "744333dc4c4bd8b93e037efa8f7362b0903b96a2"))])
  (casual
-  . [(3 1 0 0 20261111 0)
+  . [(3 2 0 0 20261130 0)
      ((emacs (30 1)) (transient (0 9 0)) (org (9 3)) (csv-mode (1 27)))
      "Transient user interfaces for various modes" tar
      ((:url . "https://github.com/kickingvegas/casual")
       (:keywords "tools" "wp")
       (:maintainer "Charles Choi" . "kickingvegas@gmail.com")
       (:authors ("Charles Choi" . "kickingvegas@gmail.com"))
-      (:commit . "d5166240f23e4481a32672cd952f7d117c647a0f"))])
+      (:commit . "5dbb07c51534ca7002784d44c578a1d4ff1511af"))])
  (cdlatex
   . [(4 18 5 0 20241007 162342) nil
      "Fast input methods for LaTeX environments and math" tar
@@ -1351,7 +1351,7 @@
       (:authors ("Jon Oddie" . "j.j.oddie@gmail.com"))
       (:commit . "d0928626b4711dcf9f8f90439d23701118724199"))])
  (magit
-  . [(4 7 2 0 20261121 7)
+  . [(4 7 2 0 20261130 8)
      ((emacs (28 1)) (compat (31 1)) (cond-let (1 1)) (llama (1 0))
       (magit-section (4 7)) (seq (2 24)) (transient (0 13))
       (with-editor (3 6)))
@@ -1363,9 +1363,9 @@
        ("Kyle Meyer" . "kyle@kyleam.com"))
       (:authors ("Marius Vollmer" . "marius.vollmer@gmail.com")
 		("Jonas Bernoulli" . "emacs.magit@jonas.bernoulli.dev"))
-      (:commit . "7a05d472033fdb1786640e6571d2601d98d90b60"))])
+      (:commit . "9829b14d4c138cdf5f804a9fccdc329994cdd37e"))])
  (magit-section
-  . [(4 7 2 0 20261121 7)
+  . [(4 7 2 0 20261130 8)
      ((emacs (28 1)) (compat (31 1)) (cond-let (1 1)) (llama (1 0))
       (seq (2 24)))
      "Sections for read-only buffers" tar
@@ -1374,7 +1374,7 @@
 		   . "emacs.magit@jonas.bernoulli.dev")
       (:authors
        ("Jonas Bernoulli" . "emacs.magit@jonas.bernoulli.dev"))
-      (:commit . "7a05d472033fdb1786640e6571d2601d98d90b60"))])
+      (:commit . "9829b14d4c138cdf5f804a9fccdc329994cdd37e"))])
  (markdown-mode
   . [(2 9 -3 0 20261125 30) ((emacs (28 1)))
      "Major mode for Markdown-formatted text" tar
@@ -1732,28 +1732,28 @@
       (:authors ("Frédéric Perrin" . "fredericperrinreselfr"))
       (:commit . "ae60e11c96cc1767f05ce0cab6a917240ce2e37a"))])
  (project-nix-store
-  . [(0 13 0 0 20261130 10) ((emacs (29 1)))
+  . [(0 13 0 0 20261201 11) ((emacs (29 1)))
      "Project backend for Nix store" tar
      ((:url . "https://github.com/jian-lin/project-nix-store")
       (:keywords "nix" "nix-store" "project" "tools")
       (:maintainer "Lin Jian" . "me@linj.tech")
       (:authors ("Lin Jian" . "me@linj.tech"))
-      (:commit . "58d2ac2192f91661aa78525bc1c07b85d91280e0"))])
+      (:commit . "da42b0f0a79160732fb3be05526857d61002b4d7"))])
  (projectile
-  . [(3 6 0 -4 0 20261129 0) ((emacs (28 1)) (compat (30)))
+  . [(3 6 0 -4 0 20261130 1) ((emacs (28 1)) (compat (30)))
      "Manage and navigate projects in Emacs easily" tar
      ((:url . "https://github.com/bbatsov/projectile")
       (:keywords "project" "convenience")
       (:maintainer "Bozhidar Batsov" . "bozhidar@batsov.dev")
       (:authors ("Bozhidar Batsov" . "bozhidar@batsov.dev"))
-      (:commit . "ae9d936d1a249a60723e25d13a5d8902780472f3"))])
+      (:commit . "00eec4c06afd6fef0eabc3c2b48d8fecb079f609"))])
  (proof-general
-  . [(4 6 -4 0 20261129 446) ((emacs (25 2)))
+  . [(4 6 -4 0 20261130 448) ((emacs (25 2)))
      "A generic Emacs interface for proof assistants" tar
      ((:url . "https://proofgeneral.github.io/")
       (:maintainer nil
 		   . "proof-general-maintainers@groupes.renater.fr")
-      (:commit . "6a1ba40935208dab0cac3db2ef93b0c5beaa1e4d"))])
+      (:commit . "f3c1b36cd0f95a0dfe3fb67ba4ab2b0c5f30d4cc"))])
  (prop-menu
   . [(0 1 2 0 20150728 51803) ((emacs (24 3)) (cl-lib (0 5)))
      "Create and display a context menu based on text and overlay properties"
@@ -2277,7 +2277,7 @@
       (:authors ("Akib Azmain Turja" . "akib@disroot.org"))
       (:commit . "5203d9379afaf6703746823a580c804e1dd98e08"))])
  (with-editor
-  . [(3 6 0 0 20261109 2)
+  . [(3 6 0 0 20261130 3)
      ((emacs (28 1)) (compat (31 1)) (cond-let (1 1)) (llama (1 0)))
      "Use the Emacsclient as $EDITOR" tar
      ((:url . "https://github.com/magit/with-editor")
@@ -2286,7 +2286,7 @@
 		   . "emacs.with-editor@jonas.bernoulli.dev")
       (:authors
        ("Jonas Bernoulli" . "emacs.with-editor@jonas.bernoulli.dev"))
-      (:commit . "254c54189e26ed9223a55cba8bbd08b51c4b83c0"))])
+      (:commit . "af3162ee9a996f415db10bf2ce8f79a1cd42f022"))])
  (with-simulated-input
   . [(3 0 0 20210602 224623) ((emacs (24 4)))
      "A macro to simulate user input non-interactively" tar
