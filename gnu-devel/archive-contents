@@ -635,14 +635,14 @@
       (:authors ("Oleh Krehel" . "ohwoeowho@gmail.com"))
       (:commit . "6f06e2e3d0bdb0b3ce51429bd9b71a8ba49e9132"))])
  (cperl-mode
-  . [(33 0 0 0 20260828 0) ((emacs (26 1)))
+  . [(33 0 0 0 20261130 1) ((emacs (26 1)))
      "Perl code editing commands" tar
      ((:url . "https://elpa.gnu.org/packages/cperl-mode.html")
       (:keywords "languages")
       (:maintainer nil . "emacs-devel@gnu.org")
       (:authors ("Ilya Zakharevich" . "ilyaz@cpan.org")
 		("Jonathan Rockway" . "jon@jrock.us"))
-      (:commit . "07c786f8618b2847f7951ed0de3ccb45377e2bf8"))])
+      (:commit . "9bf212f7a51f1130c323a9b90a256e622d825027"))])
  (cpio-mode
   . [(0 17 0 20241101 133717) ((emacs (24 5)))
      "Handle cpio archives in the style of dired" tar
@@ -1227,7 +1227,7 @@
       (:authors ("Jorgen Schäfer" . "forcer@forcix.cx"))
       (:commit . "6f704fd3c12f35e059700aaeb43ae64c35ad81b2"))])
  (emureader
-  . [(0 4 0 0 20261128 18) ((emacs (26 1)))
+  . [(0 4 0 0 20261130 21) ((emacs (26 1)))
      "General-purpose document reader" tar
      ((:url . "https://codeberg.org/MonadicSheep/emureader")
       (:keywords "lisp" "files" "tools")
@@ -1235,7 +1235,7 @@
 		   ("Tushar" . "tusharhero@sdf.org"))
       (:authors ("Divya Ranjan Pattanaik" . "divya@dialetheia.xyz")
 		("Tushar" . "tusharhero@sdf.org"))
-      (:commit . "7da7e24e3e44cf14d892c387b3bddaec48f63d5b"))])
+      (:commit . "d3fda4e087971e3bdcf2df48d3359e214e24f737"))])
  (engrave-faces
   . [(0 3 1 0 20240421 82802) ((emacs (27 1)))
      "Convert font-lock faces to other formats" tar
@@ -1721,7 +1721,7 @@
       (:authors ("Oleh Krehel" . "ohwoeowho@gmail.com"))
       (:commit . "84a9db01eff1fcc52ad054c5ad3c22316739573f"))])
  (hyperbole
-  . [(9 3 2 0 20261129 36) ((emacs (28)))
+  . [(9 3 3 0 20261130 0) ((emacs (28)))
      "GNU Hyperbole: The Everyday Hypertextual Information Manager"
      tar
      ((:url . "http://www.gnu.org/software/hyperbole")
@@ -1731,7 +1731,7 @@
       (:maintainer ("Robert Weiner" . "rsw@gnu.org")
 		   ("Mats Lidell" . "matsl@gnu.org"))
       (:authors ("Robert Weiner" . "rsw@gnu.org"))
-      (:commit . "4dedac9b9c2dda77ea46f9c3e26cc12b5e297f0e"))])
+      (:commit . "867159f799361433ac5c5ce91f933a7d0ec1c5da"))])
  (ibuffer-sidebar
   . [(1 0 0 0 20260718 2) ((emacs (29 1))) "Sidebar for `ibuffer'" tar
      ((:url . "https://github.com/jojojames/ibuffer-sidebar")
@@ -2499,13 +2499,13 @@
       (:authors ("Omar Antolín Camarena" . "omar@matem.unam.mx"))
       (:commit . "4ca773f20884ce49d142bd9f45da067edb415473"))])
  (org
-  . [(10 0 -1 0 20261129 1142) ((emacs (28 2)) (compat (31)))
+  . [(10 0 -1 0 20261130 1152) ((emacs (28 2)) (compat (31)))
      "Outline-based notes management and organizer" tar
      ((:url . "https://orgmode.org")
       (:keywords "outlines" "hypermedia" "calendar" "text")
       (:maintainer "Ihor Radchenko" . "yantar92@posteo.net")
       (:authors ("Carsten Dominik" . "carsten.dominik@gmail.com"))
-      (:commit . "50ffa7e1a5cb187c72ded6c2c47f7c9774f699fb"))])
+      (:commit . "52862c24e30ab6d5e8ab7f8466642d5211dcf9e9"))])
  (org-contacts
   . [(1 3 0 20260924 20) ((emacs (29 1)) (org (9 7)))
      "Contacts management system for Org mode" tar
@@ -2895,13 +2895,13 @@
       (:authors ("Feng Shu" . "tumashu@163.com"))
       (:commit . "55d9b324831b0fc79ff62f1c6f21aad72341a114"))])
  (python
-  . [(0 30 0 20261120 57) ((emacs (29 1)) (compat (29 1 1 0)))
+  . [(0 30 0 20261130 58) ((emacs (29 1)) (compat (29 1 1 0)))
      "Python's flying circus support for Emacs" tar
      ((:url . "https://github.com/fgallina/python.el")
       (:keywords "languages")
       (:maintainer nil . "emacs-devel@gnu.org")
       (:authors ("Fabián E. Gallina" . "fgallina@gnu.org"))
-      (:commit . "0f36c102a857239f4d04364b64d48f800215bbbe"))])
+      (:commit . "9bf212f7a51f1130c323a9b90a256e622d825027"))])
  (qrencode
   . [(1 7 -2 2 0 20261105 1) ((emacs (25 1))) "QRCode encoder" tar
      ((:url . "https://github.com/ruediger/qrencode-el")
@@ -3701,7 +3701,7 @@
       (:url . "https://elpa.gnu.org/packages/transcribe.html")
       (:commit . "2c2d493d5488f3b444d2a771ab443589fcc72c13"))])
  (transient
-  . [(0 13 9 0 20261121 9)
+  . [(0 13 9 0 20261130 10)
      ((emacs (28 1)) (compat (31 1)) (cond-let (1 1)) (llama (1 0))
       (seq (2 24)))
      "Transient commands" tar
@@ -3711,7 +3711,7 @@
 		   . "emacs.transient@jonas.bernoulli.dev")
       (:authors
        ("Jonas Bernoulli" . "emacs.transient@jonas.bernoulli.dev"))
-      (:commit . "168066e21e77edf5b14d30ebf8b0d81bc710c352"))])
+      (:commit . "c2f20c45e7c2aee97d7279f287e8a6ad798a2cfd"))])
  (transient-cycles
   . [(2 1 0 20260625 0) ((emacs (29 1)))
      "Define command variants with transient cycling" tar
@@ -3829,14 +3829,14 @@
       (:authors ("Stefan Kangas" . "stefankangas@gmail.com"))
       (:commit . "0f20f8b59011471523b650cf1a3478a04362083d"))])
  (use-package
-   . [(2 4 6 0 20260924 48) ((emacs (25)) (bind-key (2 4)))
+   . [(2 4 6 0 20261130 49) ((emacs (25)) (bind-key (2 4)))
       "A configuration macro for simplifying your .emacs" tar
       ((:url . "https://github.com/jwiegley/use-package")
        (:keywords "dotemacs" "startup" "speed" "config" "package"
 		  "extensions")
        (:maintainer "John Wiegley" . "johnw@newartisans.com")
        (:authors ("John Wiegley" . "johnw@newartisans.com"))
-       (:commit . "6ea7a4c0d4739ac4a5083e0445076f43e4203ab8"))])
+       (:commit . "9bf212f7a51f1130c323a9b90a256e622d825027"))])
  (validate
   . [(1 0 4 0 20180215 204244)
      ((emacs (24 1)) (cl-lib (0 5)) (seq (2 16)))
@@ -3924,14 +3924,14 @@
       (:authors ("Andrew Hyatt" . "ahyatt@gmail.com"))
       (:commit . "57dfaf751f9d71e921cdbeaa34b9aafa3c502ba3"))])
  (verilog-mode
-  . [(2026 8 31 185049335 0 20260929 1) nil
+  . [(2026 8 31 185049335 0 20261130 2) nil
      "major mode for editing verilog source in Emacs" tar
      ((:url . "https://www.veripool.org") (:keywords "languages")
       (:maintainer ("Michael McNamara" . "mac@verilog.com")
 		   ("Wilson Snyder" . "wsnyder@wsnyder.org"))
       (:authors ("Michael McNamara" . "mac@verilog.com")
 		("Wilson Snyder" . "wsnyder@wsnyder.org"))
-      (:commit . "240ea4d15c654808823c7188d7ecba5c219a8c1f"))])
+      (:commit . "9bf212f7a51f1130c323a9b90a256e622d825027"))])
  (vertico
   . [(2 15 0 20261128 3) ((emacs (29 1)) (compat (31)))
      "VERTical Interactive COmpletion" tar
