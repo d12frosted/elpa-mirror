@@ -53,6 +53,8 @@ Features:
 - Optional archiving of the web pages notes link to, as WARC files
   next to the notes, with a built-in viewer for them.  Off by
   default; turn it on with (setq tiles-archive-urls t).
+- Attached files (PDFs, images...): kept in attach/, next to the notes,
+  listed below the note, never written into it (tiles-attach)
 
 Global keybindings (under C-c m):
   C-c m m   - Dashboard (tiles-show-notes)
@@ -85,6 +87,7 @@ Dashboard keybindings:
   l         - New note (same as C-c m n)
   w         - Copy note to the kill ring (markup kept)
   W         - Copy note to the kill ring as plain text
+  a         - Attach a file to the note (tiles-attach)
   g         - Refresh
   G         - Rescan all notes from disk (tiles-rescan)
   q         - Quit
@@ -129,6 +132,7 @@ Other commands (M-x):
   tiles-list-rename - Rename keyword under cursor across all notes (R in keyword list)
   tiles-clear-cache - Force reload of all note data from disk
   tiles-rescan      - Re-read every note and rebuild the indices (G)
+  tiles-attach      - Attach a file to the note (a in the dashboard)
   tiles-warc-open   - Open a WARC web archive in the viewer
   tiles-warc-capture - Save a web page in a new WARC archive
   tiles-show-notes  - Open the dashboard (also C-c m m)
