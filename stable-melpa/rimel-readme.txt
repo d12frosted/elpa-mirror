@@ -1,6 +1,6 @@
 Rimel is a lightweight Chinese input method for Emacs based on liberime.
 It directly uses Emacs' built-in `input-method-function' interface with
-a read-event loop (similar to quail), providing a native Emacs experience.
+a read-key loop (similar to quail), providing a native Emacs experience.
 
 Features:
 - Candidate display in input prompt
