@@ -1057,7 +1057,7 @@
       (:authors ("Pranshu Sharma" . "pranshu@bauherren.ovh"))
       (:commit . "673c27eb86ced050c6b3f46920d081fcb257fee4"))])
  (helm
-  . [(4 0 9 0 20261129 27) ((helm-core (4 0 9)) (wfnames (1 2)))
+  . [(4 0 9 0 20261130 28) ((helm-core (4 0 9)) (wfnames (1 2)))
      "Helm is an Emacs incremental and narrowing framework" tar
      ((:url . "https://emacs-helm.github.io/helm/")
       (:keywords "helm" "convenience" "files" "buffers" "grep"
@@ -1065,14 +1065,14 @@
 		 "package")
       (:maintainer "Thierry Volpiatto" . "thievol@posteo.net")
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
-      (:commit . "b850bc45c3870d7586cdc877676b76437caf8858"))])
+      (:commit . "65706d4314866ec7f9ef91501cf29f1a8bf33ce5"))])
  (helm-core
-  . [(4 0 9 0 20261129 27) ((emacs (25 1)) (async (2 0)))
+  . [(4 0 9 0 20261130 28) ((emacs (25 1)) (async (2 0)))
      "Development files for Helm" tar
      ((:url . "https://emacs-helm.github.io/helm/")
       (:maintainer "Thierry Volpiatto" . "thievol@posteo.net")
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
-      (:commit . "b850bc45c3870d7586cdc877676b76437caf8858"))])
+      (:commit . "65706d4314866ec7f9ef91501cf29f1a8bf33ce5"))])
  (hermes
   . [(0 9 5 0 20261125 0)
      ((emacs (29 1)) (keymap-popup (0 4 0)) (websocket (1 15))
@@ -1748,12 +1748,12 @@
       (:authors ("Bozhidar Batsov" . "bozhidar@batsov.dev"))
       (:commit . "00eec4c06afd6fef0eabc3c2b48d8fecb079f609"))])
  (proof-general
-  . [(4 6 -4 0 20261130 448) ((emacs (25 2)))
+  . [(4 6 -4 0 20261201 450) ((emacs (25 2)))
      "A generic Emacs interface for proof assistants" tar
      ((:url . "https://proofgeneral.github.io/")
       (:maintainer nil
 		   . "proof-general-maintainers@groupes.renater.fr")
-      (:commit . "f3c1b36cd0f95a0dfe3fb67ba4ab2b0c5f30d4cc"))])
+      (:commit . "a371c1f18045fd1a56c2df5c6a20fc031c10b805"))])
  (prop-menu
   . [(0 1 2 0 20150728 51803) ((emacs (24 3)) (cl-lib (0 5)))
      "Create and display a context menu based on text and overlay properties"

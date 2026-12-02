@@ -87,7 +87,7 @@ effectively a *drop-in replacement* for them.
   └────
 
   ⁃ Dependencies
-    • `mupdf' @ `v1.26.0'
+    • `mupdf' ≥ `v1.26.0'
     • `gcc'
     • `GNU Make'
 
@@ -156,16 +156,16 @@ effectively a *drop-in replacement* for them.
 <https://codeberg.org/monadicsheep/emureader/issues/142#issuecomment-8854941>
 
 
-3.3 Windows
-───────────
+3.3 MS Windows
+──────────────
 
-  Install the needed files in a working MSYS2 environment.  Open a
+  Install the needed files in a working [MSYS2] environment.  Open a
   `UCRT64' shell and insert:
+
   ┌────
-  │ pacman -S --needed base-devel   \
-  │ mingw-w64-ucrt-x86_64-toolchain \
-  │ mingw-w64-ucrt-x86_64-git       \
-  │ mingw-w64-ucrt-x86_64-libmupdf
+  │ pacman -S --needed \
+  │        mingw-w64-ucrt-x86_64-pkgconf   \
+  │        mingw-w64-ucrt-x86_64-libmupdf
   └────
 
   Note that the MSYS2 project doesn't provide `libmupdf' for the
@@ -173,6 +173,9 @@ effectively a *drop-in replacement* for them.
   `UCRT64' environment as well.
 
   Now proceed with the steps described in section.
+
+
+[MSYS2] <https://www.msys2.org/>
 
 
 3.4 Manual

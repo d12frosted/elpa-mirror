@@ -227,7 +227,7 @@ Table of Contents
   │ (use-package orderless
   │   :custom
   │   ;; (orderless-style-dispatchers '(orderless-affix-dispatch))
-  │   ;; (orderless-component-separator #'orderless-escapable-split-on-space)
+  │   ;; (orderless-component-separator #'orderless-escapable-split)
   │   (completion-styles '(orderless basic))
   │   (completion-category-overrides '((file (styles partial-completion))))
   │   (completion-category-defaults nil) ;; Disable defaults, use our settings
