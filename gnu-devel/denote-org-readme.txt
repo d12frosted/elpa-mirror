@@ -762,7 +762,7 @@ section 5
   Contributions to code or the manual
         Peter Prevos, Vedang Manerikar, morivan.
   Ideas and user feedback
-        GCamp6, Jung Han, Matt Nolan, Tonus.
+        GCamp6, Jung Han, Matt Nolan, Tonus, knelby.
 
 
 10 GNU Free Documentation License

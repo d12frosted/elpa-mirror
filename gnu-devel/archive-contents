@@ -796,12 +796,12 @@
       (:authors ("Mohamed Suliman" . "sulimanm@tcd.ie"))
       (:commit . "9bf3bed5e0f59621a98169bbbd4b359d3a039b22"))])
  (denote-org
-  . [(0 3 0 0 20261016 7) ((emacs (28 1)) (denote (4 0 0)))
+  . [(0 3 1 0 20261203 0) ((emacs (28 1)) (denote (4 0 0)))
      "Denote extensions for Org mode" tar
      ((:url . "https://github.com/protesilaos/denote-org")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "bf72744331f8bc3d565d1e23ebc200174cd88bb4"))])
+      (:commit . "a2e41458a014ebeefa19b197801ab7792b2ae05a"))])
  (denote-review
   . [(1 0 7 0 20260409 90040) ((emacs (28 1)) (denote (4 1 3)))
      "implements review process for denote notes" tar
