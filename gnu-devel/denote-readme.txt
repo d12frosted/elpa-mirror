@@ -716,13 +716,13 @@ section 10.2
     `denote-history-completion-in-prompts' option]).
 
   • `keywords': Prompts with completion for the keywords of the new
-    note.  Available candidates are those specified in the user option
-    `denote-known-keywords'.  If the user option `denote-infer-keywords'
+    note. Available candidates are those specified in the user option
+    `denote-known-keywords'. If the user option `denote-infer-keywords'
     is non-nil, keywords in existing note file names are included in the
-    list of candidates.  The `keywords' prompt uses
-    `completing-read-multiple', meaning that it can accept multiple
-    keywords separated by a comma (or whatever the value of
-    `crm-separator' is).
+    list of candidates. Internall, the `keywords' prompt uses the
+    function `completing-read-multiple', meaning that it can accept
+    multiple keywords ([Input multiple keywords at the minibuffer
+    prompt]).
 
   • `file-type': Prompts with completion for the file type of the new
     note.  Available candidates are those specified in the user option
@@ -802,6 +802,8 @@ section 10.2
 
 [The `denote-history-completion-in-prompts' option] See section 6.1.3
 
+[Input multiple keywords at the minibuffer prompt] See section 6.1.2.1
+
 [The `denote-directory' option] See section 6.1.1
 
 [The denote-date-prompt-use-org-read-date option] See section 6.1.8
@@ -814,6 +816,39 @@ time] See section 8.5.2
 [Write sequence notes or “folgezettel”] See section 21.3
 
 [The file-naming scheme] See section 8
+
+◊ 6.1.2.1 Input multiple keywords at the minibuffer prompt
+
+  Users can input more than one keyword at the relevant prompt by adding
+  a comma or whatever is the default value of the `crm-separator'
+  variable is ([The `denote-prompts' option]). As soon as the comma is
+  added, the minibuffer will start a new completion to fill in the next
+  keyword.
+
+  Users of Org mode may be used to input the colon (`:') as a separator
+  for tags, such as when invoking the command `org-set-tags-command'.
+  Internally, Org achieves this by binding the `crm-separator' to a
+  specific value, whereas Denote does not touch that variable.
+
+  Users who want Denote to use the colon in addition to the comma can
+  add this to their configuration:
+
+  ┌────
+  │ (define-advice denote-keywords-prompt (:around (&rest args) prot)
+  │   (let ((crm-separator (propertize "[ \t]*[,:][ \t]*" 'separator "[,:]" 'description "comma or colon separated list")))
+  │     (apply args)))
+  └────
+
+  More generally, the occurence of the text `[,:]' in the above snippet
+  can be updated to use the desired characters. In Emacs Lisp regular
+  expression notation the `[abc]' represents a set of the characters,
+  `a', `b', and `c'.
+
+  When in doubt, use the Denote defaults: they are designed to work with
+  Emacs conventions.
+
+
+  [The `denote-prompts' option] See section 6.1.2
 
 
 6.1.3 The `denote-history-completion-in-prompts' option
@@ -8252,29 +8287,30 @@ section 22.14
         Aaron Jensen, Abin Simon, Aditya Yadav, Alan Schmitt, Aleksandr
         Vityazev, Alex Griffin, Alex Hirschfeld, Alexis Purslane,
         Alfredo Borrás, Ali Bozorgzadeh, Alp Eren Kose, André Bering,
-        Ashton Wiersdorf, Bhargav Kulkarni, Benjamin Kästner, Claudio
-        Migliorelli, Claudiu Tănăselia, Colin McLear, Cosmin-Octavian C,
-        Damien Cassou, Davi Ramos, Elias Storms, Federico Stilman,
-        Florian, Frédéric Willem Frank Ehmsen, Glenna D., Guo Yong,
-        Hanspeter Gisler Harold Ollivier, Honza Pokorný, IceAsteroid,
-        Jack Baty, Jay Rajput, Jean-Charles Bagneris, Jeff Valk, Jens
-        Östlund, Jeremy Friesen, Jonathan Sahar, Johan Bolmsjö, Jonas
-        Großekathöfer, Jousimies, Juanjo Presa, Julian Hoch, Kai von
-        Fintel, Kaushal Modi, Kevin Izevbigie, Kolmas, Lukas C. Bossert,
-        M.  Hadi Timachi, Maikol Solis, Mark Olson, Michael Jones, Mirko
-        Hernandez, Morten Kjeldgaard, Niall Dooley, Nick Bell, Nicola
-        Gnecco, Oliver Epper, Paul van Gelder, Peter Prevos, Peter
-        Smith, Riccardo Giannitrapani, Rory Molinari, Samuel W. Flint,
-        Sergio Rey, Suhail Singh, Shreyas Ragavan, Stefan Thesing,
-        Summer Emacs, Sven Seebeck, Taoufik, TJ Stankus, Vick (VicZz),
-        Viktor Haag, Vineet C.  Kulkarni, Wade Mealing, Wilf, Yi Liu,
-        Ypot, 82Kang, atanasj, azegas, babusri, bdillahu, coherentstate,
-        doolio, duli, drcxd, elge70, elliottw, fingerknight, GuutBoy,
-        hayata, hpgisler, hyperfocus1337,johkneisl, jtpavlock, juh,
-        leafarbelm, mentalisttraceur, mjkalyan, o-rxw, oatmealm,
-        potchie-maker, Pratik-Mishra-4979, pRot0ta1p, rbenit68,
-        relict007, sarcom-sar, sienic, skissue, sundar bp, wuzhihao,
-        yetanotherfossman, zadca123
+        Ashish Panigrahi, Ashton Wiersdorf, Bhargav Kulkarni, Benjamin
+        Kästner, Claudio Migliorelli, Claudiu Tănăselia, Colin McLear,
+        Cosmin-Octavian C, Damien Cassou, Davi Ramos, Elias Storms,
+        Federico Stilman, Florian, Frédéric Willem Frank Ehmsen, Glenna
+        D., Guo Yong, Hanspeter Gisler Harold Ollivier, Honza Pokorný,
+        IceAsteroid, Jack Baty, Jay Rajput, Jean-Charles Bagneris, Jeff
+        Valk, Jens Östlund, Jeremy Friesen, Jonathan Sahar, Johan
+        Bolmsjö, Jonas Großekathöfer, Jousimies, Juanjo Presa, Julian
+        Hoch, Kai von Fintel, Kaushal Modi, Kevin Izevbigie, Kolmas,
+        Lukas C.  Bossert, M. Hadi Timachi, Maikol Solis, Mark Olson,
+        Michael Jones, Mirko Hernandez, Morten Kjeldgaard, Niall Dooley,
+        Nick Bell, Nicola Gnecco, Oliver Epper, Paul van Gelder, Peter
+        Prevos, Peter Smith, Riccardo Giannitrapani, Rory Molinari,
+        Samuel W. Flint, Sergio Rey, Suhail Singh, Shreyas Ragavan,
+        Stefan Thesing, Summer Emacs, Sven Seebeck, Taoufik, TJ Stankus,
+        Vick (VicZz), Viktor Haag, Vineet C.  Kulkarni, Wade Mealing,
+        Wilf, Yi Liu, Ypot, 82Kang, atanasj, azegas, babusri, bdillahu,
+        coherentstate, doolio, duli, drcxd, elge70, elliottw,
+        fingerknight, GuutBoy, hayata, hpgisler,
+        hyperfocus1337,johkneisl, jtpavlock, juh, leafarbelm,
+        mentalisttraceur, mjkalyan, o-rxw, oatmealm, potchie-maker,
+        Pratik-Mishra-4979, pRot0ta1p, rbenit68, relict007, sarcom-sar,
+        sienic, skissue, sundar bp, wuzhihao, yetanotherfossman,
+        zadca123
 
   Special thanks to Peter Povinec who helped refine the file-naming
   scheme, which is the cornerstone of this project.
