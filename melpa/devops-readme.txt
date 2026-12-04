@@ -36,6 +36,11 @@ Commands, on the heading at point:
 - `devops-drift'              (if loaded) report diff between blocks
                               and tangled files
 
+Links:
+
+- [[target:TAG:PATH]]         PATH under TAG's target: a file, or a
+                              page when the target is a URL
+
 If async is enabled (recommended)
 - `devops-goto-session'       show the target's shell session
 - `devops-restart-session'    kill the target's sessions
@@ -46,7 +51,9 @@ Options:
 
 For packages that build on it:
 
-- `devops-resolving-target'  (TAG . REF) while a dynamic target resolves
+- `devops-tangle-at'         tangle a heading, noninteractively
+- `devops-tangle-plan'       what a tangle would write, running nothing
+- `devops-command-functions' called after each tangle and drift check
 
 Please report issues at
 https://github.com/kpassapk/devops.el/issues
