@@ -3,21 +3,15 @@ OAuth2 request package interface.
 Sample usage:
 
   (setq token
-        (let ((auth-url "https://accounts.google.com/o/oauth2/auth")
-              (token-url "https://www.googleapis.com/oauth2/v3/token")
+        (let ((auth-url "https://login.example.com/authorize")
+              (token-url "https://login.example.com/token")
               (client-id "YOUR_CLIENT_ID")
-              (client-secret "xxxxxxxxxxxxxxxxxxxxxxxx")
-              (scope "https://www.googleapis.com/auth/calendar"))
+              (client-secret (getenv "OAUTH_CLIENT_SECRET"))
+              (scope "read"))
           (oauth2-auth-and-store
-           auth-url token-url scope client-id client-secret)))
+           auth-url token-url scope client-id client-secret
+           "https://app.example.com/callback" nil nil "api.example.com" t)))
 
-  (oauth2-request token
-      "https://www.googleapis.com/calendar/v3/users/me/calendarList"
-    :complete (cl-function
-               (lambda (&key response &allow-other-keys)
-                 (with-current-buffer
-                     (generate-new-buffer "*oauth2-request*")
-                   (insert (pp-to-string response))
-                   (newline)
-                   (insert (request-response-data response))
-                   (display-buffer (current-buffer))))))
+  (oauth2-request token "https://api.example.com/endpoint"
+    :success (lambda (&rest result)
+               (message "%s" (plist-get result :data))))

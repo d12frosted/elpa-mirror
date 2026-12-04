@@ -1,6 +1,2 @@
-To enable, use something like this:
-
-  (eval-after-load 'flycheck
-    '(flycheck-indent-setup))
-
-Indent-lint frontend for flycheck
+Call `flycheck-indent-setup' to add indentation checks to Flycheck's
+Emacs Lisp checker chains.

@@ -1,9 +1,2 @@
-Well-designed, eye-friendly, dark blue color scheme.
-
-Sample configure
-
-  (leaf iceberg-theme
-    :ensure t
-    :config
-    (iceberg-theme-create-theme-file)
-    (load-theme 'solarized-iceberg-dark t))
+Load the theme with (load-theme 'iceberg t).
+For a manual installation, add this directory to `custom-theme-load-path'.

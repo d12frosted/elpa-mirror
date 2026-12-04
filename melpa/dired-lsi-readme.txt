@@ -1,4 +1,4 @@
-Add memo to directory and show it in dired.
+Show directory descriptions in Dired.
 
 To use this package, simply add this to your init.el:
   (add-hook 'dired-mode-hook 'dired-lsi-mode)

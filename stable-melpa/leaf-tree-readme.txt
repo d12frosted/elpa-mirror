@@ -1,3 +1,3 @@
-Interactive side-bar feature for init.el using leaf.el.
+Browse leaf forms in your Emacs initialization file.
 
 To use this package, just invoke `M-x leaf-tree-mode'.

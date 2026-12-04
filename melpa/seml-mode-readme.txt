@@ -6,7 +6,7 @@ the major mode and utility for that file.
 SEML is *short* and *easy to understand* for Lisp hacker.
 
 #+begin_src seml
-  (html ((lang . "en"))
+  '(html ((lang . "en"))
     (head nil
       (meta ((charset . "utf-8")))
       (title nil "sample page")
