@@ -2,10 +2,10 @@
  • Building package magnus
 From https://github.com/hrishikeshs/magnus
 Updating /mnt/store/melpa/working/magnus/
-Checking out 38c70884b9a4ff6e5ab45f2dfd84335508e077ff
+Checking out 7c7472ead3b0a8a90ea297578b2bef5eeaeac61f
 Copying files (->) and directories (=>)
   from /mnt/store/melpa/working/magnus/
-  to /tmp/magnus-oaYfVy/magnus-20261112.937/
+  to /tmp/magnus-KTopgV/magnus-20261204.1115/
     lint.el -> lint.el
     magnus-attention.el -> magnus-attention.el
     magnus-background.el -> magnus-background.el
@@ -17,11 +17,14 @@ Copying files (->) and directories (=>)
     magnus-headless.el -> magnus-headless.el
     magnus-health.el -> magnus-health.el
     magnus-instances.el -> magnus-instances.el
+    magnus-migrate.el -> magnus-migrate.el
     magnus-onboarding.el -> magnus-onboarding.el
     magnus-persistence.el -> magnus-persistence.el
     magnus-process.el -> magnus-process.el
+    magnus-provider-agy.el -> magnus-provider-agy.el
     magnus-provider-claude.el -> magnus-provider-claude.el
     magnus-provider-codex.el -> magnus-provider-codex.el
+    magnus-provider-tui.el -> magnus-provider-tui.el
     magnus-provider.el -> magnus-provider.el
     magnus-review-controller.el -> magnus-review-controller.el
     magnus-review-ui.el -> magnus-review-ui.el
@@ -31,32 +34,35 @@ Copying files (->) and directories (=>)
     magnus-trace.el -> magnus-trace.el
     magnus-transient.el -> magnus-transient.el
     magnus.el -> magnus.el
-Created magnus-20261112.937.tar containing:
-  magnus-20261112.937/
-  magnus-20261112.937/lint.el
-  magnus-20261112.937/magnus-attention.el
-  magnus-20261112.937/magnus-background.el
-  magnus-20261112.937/magnus-context.el
-  magnus-20261112.937/magnus-coord.el
-  magnus-20261112.937/magnus-doctor.el
-  magnus-20261112.937/magnus-environment.el
-  magnus-20261112.937/magnus-forget.el
-  magnus-20261112.937/magnus-headless.el
-  magnus-20261112.937/magnus-health.el
-  magnus-20261112.937/magnus-instances.el
-  magnus-20261112.937/magnus-onboarding.el
-  magnus-20261112.937/magnus-persistence.el
-  magnus-20261112.937/magnus-pkg.el
-  magnus-20261112.937/magnus-process.el
-  magnus-20261112.937/magnus-provider-claude.el
-  magnus-20261112.937/magnus-provider-codex.el
-  magnus-20261112.937/magnus-provider.el
-  magnus-20261112.937/magnus-review-controller.el
-  magnus-20261112.937/magnus-review-ui.el
-  magnus-20261112.937/magnus-review.el
-  magnus-20261112.937/magnus-status.el
-  magnus-20261112.937/magnus-terminal.el
-  magnus-20261112.937/magnus-trace.el
-  magnus-20261112.937/magnus-transient.el
-  magnus-20261112.937/magnus.el
-Built magnus in 5.973s, finished at 2026-12-04T07:24:20+0000
+Created magnus-20261204.1115.tar containing:
+  magnus-20261204.1115/
+  magnus-20261204.1115/lint.el
+  magnus-20261204.1115/magnus-attention.el
+  magnus-20261204.1115/magnus-background.el
+  magnus-20261204.1115/magnus-context.el
+  magnus-20261204.1115/magnus-coord.el
+  magnus-20261204.1115/magnus-doctor.el
+  magnus-20261204.1115/magnus-environment.el
+  magnus-20261204.1115/magnus-forget.el
+  magnus-20261204.1115/magnus-headless.el
+  magnus-20261204.1115/magnus-health.el
+  magnus-20261204.1115/magnus-instances.el
+  magnus-20261204.1115/magnus-migrate.el
+  magnus-20261204.1115/magnus-onboarding.el
+  magnus-20261204.1115/magnus-persistence.el
+  magnus-20261204.1115/magnus-pkg.el
+  magnus-20261204.1115/magnus-process.el
+  magnus-20261204.1115/magnus-provider-agy.el
+  magnus-20261204.1115/magnus-provider-claude.el
+  magnus-20261204.1115/magnus-provider-codex.el
+  magnus-20261204.1115/magnus-provider-tui.el
+  magnus-20261204.1115/magnus-provider.el
+  magnus-20261204.1115/magnus-review-controller.el
+  magnus-20261204.1115/magnus-review-ui.el
+  magnus-20261204.1115/magnus-review.el
+  magnus-20261204.1115/magnus-status.el
+  magnus-20261204.1115/magnus-terminal.el
+  magnus-20261204.1115/magnus-trace.el
+  magnus-20261204.1115/magnus-transient.el
+  magnus-20261204.1115/magnus.el
+Built magnus in 5.385s, finished at 2026-12-04T11:54:21+0000
