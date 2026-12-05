@@ -94,14 +94,14 @@
       (:maintainer "stardiviner" . "numbchild@gmail.com")
       (:commit . "b2ffd8441851659cb1cc844156073967729585e5"))])
  (au-themes
-  . [(0 4 4 0 20261127 0) ((emacs (29 1)) (modus-themes (5 2 0)))
+  . [(0 5 1 0 20261204 0) ((emacs (29 1)) (modus-themes (5 2 0)))
      "Sensory-safe themes for autism and neurodivergence" tar
      ((:url . "https://github.com/szymonwilczek/au-themes")
       (:keywords "faces" "themes" "accessibility" "autism"
 		 "neurodivergence")
       (:maintainer "Szymon Wilczek" . "swilczek.lx@gmail.com")
       (:authors ("Szymon Wilczek" . "swilczek.lx@gmail.com"))
-      (:commit . "d42e42436ecb4990e6462704ebf3ab234820d5c9"))])
+      (:commit . "b1d4d057b3fdfbb23ba02e9d50ee71033e1b4851"))])
  (auto-dim-other-buffers
   . [(2 2 3 0 20260731 2) ((emacs (27 1)))
      "Makes windows without focus less prominent" tar
@@ -229,7 +229,7 @@
       (:url . "https://elpa.nongnu.org/nongnu/cdlatex.html")
       (:commit . "fac070f0164ac9f5859cb4cccba7d29a65c337f3"))])
  (cider
-  . [(2 1 0 -4 0 20261129 230)
+  . [(2 1 0 -4 0 20261204 236)
      ((emacs (28)) (clojure-mode (5 19)) (compat (30))
       (parseedn (1 2 1)) (queue (0 2)) (spinner (1 7)) (seq (2 22))
       (sesman (0 3 2)) (transient (0 4 1)))
@@ -243,7 +243,7 @@
 		("Artur Malabarba" . "bruce.connor.am@gmail.com")
 		("Hugo Duncan" . "hugo@hugoduncan.org")
 		("Steve Purcell" . "steve@sanityinc.com"))
-      (:commit . "fe42618f0c3861b5da76adac876ebb9a23e6f08b"))])
+      (:commit . "04914297673e522f7f6d74c2bf07f215c2984c73"))])
  (clojure-mode
   . [(5 24 0 0 20261107 0) ((emacs (27 1)))
      "Major mode for Clojure code" tar
@@ -1057,7 +1057,7 @@
       (:authors ("Pranshu Sharma" . "pranshu@bauherren.ovh"))
       (:commit . "673c27eb86ced050c6b3f46920d081fcb257fee4"))])
  (helm
-  . [(4 0 9 0 20261130 28) ((helm-core (4 0 9)) (wfnames (1 2)))
+  . [(4 0 9 0 20261204 29) ((helm-core (4 0 9)) (wfnames (1 2)))
      "Helm is an Emacs incremental and narrowing framework" tar
      ((:url . "https://emacs-helm.github.io/helm/")
       (:keywords "helm" "convenience" "files" "buffers" "grep"
@@ -1065,14 +1065,14 @@
 		 "package")
       (:maintainer "Thierry Volpiatto" . "thievol@posteo.net")
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
-      (:commit . "65706d4314866ec7f9ef91501cf29f1a8bf33ce5"))])
+      (:commit . "7a4c42ed4cdb18baa99566534ce36a93d33f487a"))])
  (helm-core
-  . [(4 0 9 0 20261130 28) ((emacs (25 1)) (async (2 0)))
+  . [(4 0 9 0 20261204 29) ((emacs (25 1)) (async (2 0)))
      "Development files for Helm" tar
      ((:url . "https://emacs-helm.github.io/helm/")
       (:maintainer "Thierry Volpiatto" . "thievol@posteo.net")
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
-      (:commit . "65706d4314866ec7f9ef91501cf29f1a8bf33ce5"))])
+      (:commit . "7a4c42ed4cdb18baa99566534ce36a93d33f487a"))])
  (hermes
   . [(0 9 6 0 20261203 0)
      ((emacs (29 1)) (keymap-popup (0 4 0)) (websocket (1 15))

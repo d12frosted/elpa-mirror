@@ -186,6 +186,7 @@ Themes
    Salina        `night', `day'             the coast: salt flats, sand, deep ocean, driftwood and coral 
    Herbarium     `night', `day'             pressed sage, dried lavender, oak-gall ink, chamomile        
    Perseida      `night', `day'             an August meteor night and its dawn, star-coloured syntax    
+   Bruma         `night', `day'             a snowy winter day and the same snow by moonlight            
    Yerba         `night', `day'             a yerba mate gourd: dried leaf, Ilex berries and steam       
    Pluvia        `night', `day'             rain behind the window of a quiet home, by night and by day  
    Mysterium     one dark theme             Halloween: an old painted van outside a haunted mansion      
