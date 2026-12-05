@@ -1348,14 +1348,14 @@
       (:authors ("Lawrence Mitchell" . "wence@gmx.li"))
       (:commit . "4e192f6e03bc96f996923b307248b7d5b1d398fa"))])
  (ffs
-  . [(0 2 3 0 20261127 3) ((emacs (27 1)))
+  . [(0 2 4 0 20261204 0) ((emacs (27 1)))
      "Form feed-separated plain text presentations" tar
      ((:url . "https://www.shemshak.org/~amin/ffs")
       (:keywords "convenience" "focus" "narrowing" "outlines"
 		 "presentation" "text")
       (:maintainer "Amin Bandali" . "bandali@gnu.org")
       (:authors ("Amin Bandali" . "bandali@gnu.org"))
-      (:commit . "6c1e840354f357fa1fcea89c00ceaba2267524a8"))])
+      (:commit . "ef7d6831760d9474ad3ea215349c41f118c425a0"))])
  (filechooser
   . [(0 3 0 0 20261108 1) ((emacs (28 1)) (compat (29 1)))
      "An xdg-desktop-portal filechooser" tar
@@ -1721,7 +1721,7 @@
       (:authors ("Oleh Krehel" . "ohwoeowho@gmail.com"))
       (:commit . "84a9db01eff1fcc52ad054c5ad3c22316739573f"))])
  (hyperbole
-  . [(9 3 3 0 20261130 0) ((emacs (28)))
+  . [(9 3 3 0 20261204 1) ((emacs (28)))
      "GNU Hyperbole: The Everyday Hypertextual Information Manager"
      tar
      ((:url . "http://www.gnu.org/software/hyperbole")
@@ -1731,7 +1731,7 @@
       (:maintainer ("Robert Weiner" . "rsw@gnu.org")
 		   ("Mats Lidell" . "matsl@gnu.org"))
       (:authors ("Robert Weiner" . "rsw@gnu.org"))
-      (:commit . "867159f799361433ac5c5ce91f933a7d0ec1c5da"))])
+      (:commit . "7f0a0ab62e4d0f651fc2ef05708150a03ccc9111"))])
  (ibuffer-sidebar
   . [(1 0 0 0 20260718 2) ((emacs (29 1))) "Sidebar for `ibuffer'" tar
      ((:url . "https://github.com/jojojames/ibuffer-sidebar")

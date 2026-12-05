@@ -2,10 +2,10 @@
  • Building package pr-review
 From https://github.com/blahgeek/emacs-pr-review
 Updating /mnt/store/melpa/working/pr-review/
-Checking out 938db766007f3444a2899b2457d9e2f4b4ffbebf
+Checking out a1ebd83ab0bbd6de6187a70a79895e49e46b784d
 Copying files (->) and directories (=>)
   from /mnt/store/melpa/working/pr-review/
-  to /tmp/pr-review-3ZBJOU/pr-review-20260509.1433/
+  to /tmp/pr-review-fRcKnF/pr-review-20261205.850/
     pr-review-action.el -> pr-review-action.el
     pr-review-api.el -> pr-review-api.el
     pr-review-common.el -> pr-review-common.el
@@ -21,55 +21,55 @@ Copying files (->) and directories (=>)
     pr-review-search.el -> pr-review-search.el
     pr-review.el -> pr-review.el
     graphql => graphql
-Created pr-review-20260509.1433.tar containing:
-  pr-review-20260509.1433/
-  pr-review-20260509.1433/graphql/
-  pr-review-20260509.1433/graphql/add-comment.graphql
-  pr-review-20260509.1433/graphql/add-labels.graphql
-  pr-review-20260509.1433/graphql/add-review-comment-reply.graphql
-  pr-review-20260509.1433/graphql/add-review.graphql
-  pr-review-20260509.1433/graphql/clear-labels.graphql
-  pr-review-20260509.1433/graphql/close-pr.graphql
-  pr-review-20260509.1433/graphql/convert-pr-to-draft.graphql
-  pr-review-20260509.1433/graphql/get-assignable-users.graphql
-  pr-review-20260509.1433/graphql/get-pull-request-for-notification.inc.graphql
-  pr-review-20260509.1433/graphql/get-pull-request.graphql
-  pr-review-20260509.1433/graphql/gitlab/
-  pr-review-20260509.1433/graphql/gitlab/create-diff-note.graphql
-  pr-review-20260509.1433/graphql/gitlab/create-note.graphql
-  pr-review-20260509.1433/graphql/gitlab/discussion-toggle-resolve.graphql
-  pr-review-20260509.1433/graphql/gitlab/get-merge-request.graphql
-  pr-review-20260509.1433/graphql/gitlab/get-todos.graphql
-  pr-review-20260509.1433/graphql/gitlab/todo-mark-done.graphql
-  pr-review-20260509.1433/graphql/gitlab/update-merge-request.graphql
-  pr-review-20260509.1433/graphql/gitlab/update-note.graphql
-  pr-review-20260509.1433/graphql/mark-pr-ready-for-review.graphql
-  pr-review-20260509.1433/graphql/merge-pr.graphql
-  pr-review-20260509.1433/graphql/reopen-pr.graphql
-  pr-review-20260509.1433/graphql/request-reviews.graphql
-  pr-review-20260509.1433/graphql/resolve-review-thread.graphql
-  pr-review-20260509.1433/graphql/search-prs.graphql
-  pr-review-20260509.1433/graphql/submit-review.graphql
-  pr-review-20260509.1433/graphql/unresolve-review-thread.graphql
-  pr-review-20260509.1433/graphql/update-comment.graphql
-  pr-review-20260509.1433/graphql/update-pr.graphql
-  pr-review-20260509.1433/graphql/update-review-comment.graphql
-  pr-review-20260509.1433/graphql/update-review.graphql
-  pr-review-20260509.1433/graphql/update-subscription.graphql
-  pr-review-20260509.1433/graphql/whoami.graphql
-  pr-review-20260509.1433/pr-review-action.el
-  pr-review-20260509.1433/pr-review-api.el
-  pr-review-20260509.1433/pr-review-common.el
-  pr-review-20260509.1433/pr-review-glab-action.el
-  pr-review-20260509.1433/pr-review-glab-api.el
-  pr-review-20260509.1433/pr-review-glab-notification-render.el
-  pr-review-20260509.1433/pr-review-glab-render.el
-  pr-review-20260509.1433/pr-review-input.el
-  pr-review-20260509.1433/pr-review-listview.el
-  pr-review-20260509.1433/pr-review-notification-render.el
-  pr-review-20260509.1433/pr-review-notification.el
-  pr-review-20260509.1433/pr-review-pkg.el
-  pr-review-20260509.1433/pr-review-render.el
-  pr-review-20260509.1433/pr-review-search.el
-  pr-review-20260509.1433/pr-review.el
-Built pr-review in 4.136s, finished at 2026-12-05T05:55:34+0000
+Created pr-review-20261205.850.tar containing:
+  pr-review-20261205.850/
+  pr-review-20261205.850/graphql/
+  pr-review-20261205.850/graphql/add-comment.graphql
+  pr-review-20261205.850/graphql/add-labels.graphql
+  pr-review-20261205.850/graphql/add-review-comment-reply.graphql
+  pr-review-20261205.850/graphql/add-review.graphql
+  pr-review-20261205.850/graphql/clear-labels.graphql
+  pr-review-20261205.850/graphql/close-pr.graphql
+  pr-review-20261205.850/graphql/convert-pr-to-draft.graphql
+  pr-review-20261205.850/graphql/get-assignable-users.graphql
+  pr-review-20261205.850/graphql/get-pull-request-for-notification.inc.graphql
+  pr-review-20261205.850/graphql/get-pull-request.graphql
+  pr-review-20261205.850/graphql/gitlab/
+  pr-review-20261205.850/graphql/gitlab/create-diff-note.graphql
+  pr-review-20261205.850/graphql/gitlab/create-note.graphql
+  pr-review-20261205.850/graphql/gitlab/discussion-toggle-resolve.graphql
+  pr-review-20261205.850/graphql/gitlab/get-merge-request.graphql
+  pr-review-20261205.850/graphql/gitlab/get-todos.graphql
+  pr-review-20261205.850/graphql/gitlab/todo-mark-done.graphql
+  pr-review-20261205.850/graphql/gitlab/update-merge-request.graphql
+  pr-review-20261205.850/graphql/gitlab/update-note.graphql
+  pr-review-20261205.850/graphql/mark-pr-ready-for-review.graphql
+  pr-review-20261205.850/graphql/merge-pr.graphql
+  pr-review-20261205.850/graphql/reopen-pr.graphql
+  pr-review-20261205.850/graphql/request-reviews.graphql
+  pr-review-20261205.850/graphql/resolve-review-thread.graphql
+  pr-review-20261205.850/graphql/search-prs.graphql
+  pr-review-20261205.850/graphql/submit-review.graphql
+  pr-review-20261205.850/graphql/unresolve-review-thread.graphql
+  pr-review-20261205.850/graphql/update-comment.graphql
+  pr-review-20261205.850/graphql/update-pr.graphql
+  pr-review-20261205.850/graphql/update-review-comment.graphql
+  pr-review-20261205.850/graphql/update-review.graphql
+  pr-review-20261205.850/graphql/update-subscription.graphql
+  pr-review-20261205.850/graphql/whoami.graphql
+  pr-review-20261205.850/pr-review-action.el
+  pr-review-20261205.850/pr-review-api.el
+  pr-review-20261205.850/pr-review-common.el
+  pr-review-20261205.850/pr-review-glab-action.el
+  pr-review-20261205.850/pr-review-glab-api.el
+  pr-review-20261205.850/pr-review-glab-notification-render.el
+  pr-review-20261205.850/pr-review-glab-render.el
+  pr-review-20261205.850/pr-review-input.el
+  pr-review-20261205.850/pr-review-listview.el
+  pr-review-20261205.850/pr-review-notification-render.el
+  pr-review-20261205.850/pr-review-notification.el
+  pr-review-20261205.850/pr-review-pkg.el
+  pr-review-20261205.850/pr-review-render.el
+  pr-review-20261205.850/pr-review-search.el
+  pr-review-20261205.850/pr-review.el
+Built pr-review in 6.228s, finished at 2026-12-05T10:17:15+0000
