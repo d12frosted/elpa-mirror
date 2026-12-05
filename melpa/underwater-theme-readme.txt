@@ -1,10 +1,8 @@
-This is an Emacs 24 port of underwater-mod.vim by Mario Gutierrez
-from URL `http://www.vim.org/scripts/script.php?script_id=3132'.
+An Emacs theme inspired by the underwater-mod.vim colorscheme by
+Mario Gutierrez (https://www.vim.org/scripts/script.php?script_id=3132).
+Updated for Emacs 29+/30 with comprehensive face coverage including
+tree-sitter font-lock faces, tab-bar, eglot, flymake, and modern
+org/magit/diff faces.
 
-To use this theme, download it to ~/.emacs.d/themes. In your `.emacs'
-or `init.el', add this line:
-
-  (add-to-list 'custom-theme-load-path "~/.emacs.d/themes")
-
-Once you have reloaded your configuration (`eval-buffer'), do `M-x
-load-theme' and select "underwater".
+Installation: place this file in a directory on
+`custom-theme-load-path' and call `M-x load-theme RET underwater'.
