@@ -22,7 +22,7 @@ M-x filetree-show-recentf-files
 M-x filetree-show-cur-dir
 M-x filetree-show-cur-dir-recursively
 M-x filetree-show-cur-buffers
-M-x filetree-show-vc-dir-recursively
+M-x filetree-show-vc-root-dir-recursively
 
 Use the following command to pull up the help transient for available commands
 M-x filetree-command-help

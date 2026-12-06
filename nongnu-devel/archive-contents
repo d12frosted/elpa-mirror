@@ -666,13 +666,13 @@
       (:authors ("Sylvain Benner" . "sylvain.benner@gmail.com"))
       (:commit . "3c65fecd9917a41eaf6460f22187e2323821f3ce"))])
  (evil-matchit
-  . [(5 0 3 0 20261202 0) ((emacs (27 1)))
+  . [(5 0 6 0 20261205 0) ((emacs (28 1)))
      "Vim matchit ported to Evil" tar
      ((:url . "http://github.com/redguardtoo/evil-matchit")
       (:keywords "matchit" "vim" "evil")
       (:maintainer "Chen Bin" . "chenbin.sh@gmail.com")
       (:authors ("Chen Bin" . "chenbin.sh@gmail.com"))
-      (:commit . "0c56a09621703c67676bf8602b3122290444e24c"))])
+      (:commit . "d88ee98e5e609daa37fa68ed9c1ffd3a5abb8f2f"))])
  (evil-nerd-commenter
   . [(3 6 1 0 20260507 41457) ((emacs (26 1)))
      "Comment/uncomment lines efficiently. Like Nerd Commenter in Vim"
@@ -1164,12 +1164,12 @@
       (:authors ("Victor Ren" . "victorhge@gmail.com"))
       (:commit . "b4bffe2abbd021c6fd3f2e361ca89dd211080b1d"))])
  (inf-clojure
-  . [(3 4 0 0 20260507 60144) ((emacs (28 1)) (clojure-mode (5 11)))
+  . [(3 4 0 0 20261205 6) ((emacs (28 1)) (clojure-mode (5 11)))
      "Basic interaction with a Clojure REPL" tar
      ((:url . "https://github.com/clojure-emacs/inf-clojure")
       (:keywords "processes" "comint" "clojure")
       (:maintainer "Bozhidar Batsov" . "bozhidar@batsov.dev")
-      (:commit . "8fff36b7cb2919ca2b64f2cfb0caf6406511d3af"))])
+      (:commit . "d0fe4f825ce2d816406a27736afb7284f9431b4c"))])
  (inf-ruby
   . [(2 9 0 0 20251224 21617) ((emacs (26 1)))
      "Run a Ruby process in a buffer" tar
