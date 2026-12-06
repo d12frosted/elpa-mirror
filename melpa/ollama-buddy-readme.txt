@@ -10,19 +10,38 @@ GitHub Copilot, Codestral, DeepSeek, and OpenRouter.
 (use-package ollama-buddy
   :ensure t
   :bind
-  ("C-c o" . ollama-buddy-role-transient-menu)
+  ("C-c R" . ollama-buddy-role-transient-menu)
   ("C-c O" . ollama-buddy-transient-menu))
 
 ; Usage
 
-C-c o  Role-based transient menu (main entry point)
-C-c O  Main transient menu (all settings and actions)
+C-c R  Role-based transient menu (main entry point)
+C-c O  Ollama Buddy transient menu (all settings and actions)
 
 From the chat buffer:
 
   C-c C-c / C-c RET  Send prompt
   C-c C-k            Cancel request
-  C-c m              Change model
+  ?                  Open the transient menu
+  C-c M              Model menu
+  C-c m              Model menu (favourite alias)
+  C-c P              Prompts menu
+  C-c C              Context menu
+  C-c H              History menu
+  C-c S              Sessions menu
+  C-c T              Tools menu
+  C-c G              Parameters menu
+  C-c +              Settings menu
+  C-c A              Authentication menu
+  M-p / M-n          Previous/next prompt history
+  M-r                Search prompt history
+
+Send, cancel, the transient menu, and prompt-history search intentionally
+keep their familiar keys even though some overlap Org mode.  The
+remaining direct bindings use Org-free sequences.
+
+Set `ollama-buddy-legacy-keybindings' to t to restore the previous
+chat keymap.
 
 ; Remote Providers (optional)
 
