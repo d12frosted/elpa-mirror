@@ -666,13 +666,13 @@
       (:authors ("Sylvain Benner" . "sylvain.benner@gmail.com"))
       (:commit . "3c65fecd9917a41eaf6460f22187e2323821f3ce"))])
  (evil-matchit
-  . [(5 0 6 0 20261205 0) ((emacs (28 1)))
+  . [(5 0 7 0 20261206 0) ((emacs (28 1)))
      "Vim matchit ported to Evil" tar
      ((:url . "http://github.com/redguardtoo/evil-matchit")
       (:keywords "matchit" "vim" "evil")
       (:maintainer "Chen Bin" . "chenbin.sh@gmail.com")
       (:authors ("Chen Bin" . "chenbin.sh@gmail.com"))
-      (:commit . "d88ee98e5e609daa37fa68ed9c1ffd3a5abb8f2f"))])
+      (:commit . "9b5218f3ec7f3387ecbc975384e99626b7583688"))])
  (evil-nerd-commenter
   . [(3 6 1 0 20260507 41457) ((emacs (26 1)))
      "Comment/uncomment lines efficiently. Like Nerd Commenter in Vim"
@@ -1057,7 +1057,7 @@
       (:authors ("Pranshu Sharma" . "pranshu@bauherren.ovh"))
       (:commit . "673c27eb86ced050c6b3f46920d081fcb257fee4"))])
  (helm
-  . [(4 0 9 0 20261204 29) ((helm-core (4 0 9)) (wfnames (1 2)))
+  . [(4 0 9 0 20261204 31) ((helm-core (4 0 9)) (wfnames (1 2)))
      "Helm is an Emacs incremental and narrowing framework" tar
      ((:url . "https://emacs-helm.github.io/helm/")
       (:keywords "helm" "convenience" "files" "buffers" "grep"
@@ -1065,14 +1065,14 @@
 		 "package")
       (:maintainer "Thierry Volpiatto" . "thievol@posteo.net")
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
-      (:commit . "7a4c42ed4cdb18baa99566534ce36a93d33f487a"))])
+      (:commit . "9c7a28602a9571aff2ae43d07cd250a0c0f18404"))])
  (helm-core
-  . [(4 0 9 0 20261204 29) ((emacs (25 1)) (async (2 0)))
+  . [(4 0 9 0 20261204 31) ((emacs (25 1)) (async (2 0)))
      "Development files for Helm" tar
      ((:url . "https://emacs-helm.github.io/helm/")
       (:maintainer "Thierry Volpiatto" . "thievol@posteo.net")
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
-      (:commit . "7a4c42ed4cdb18baa99566534ce36a93d33f487a"))])
+      (:commit . "9c7a28602a9571aff2ae43d07cd250a0c0f18404"))])
  (hermes
   . [(0 9 6 0 20261203 0)
      ((emacs (29 1)) (keymap-popup (0 4 0)) (websocket (1 15))

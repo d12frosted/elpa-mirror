@@ -1227,7 +1227,7 @@
       (:authors ("Jorgen Schäfer" . "forcer@forcix.cx"))
       (:commit . "6f704fd3c12f35e059700aaeb43ae64c35ad81b2"))])
  (emureader
-  . [(0 4 0 0 20261205 31) ((emacs (26 1)))
+  . [(0 4 0 0 20261206 34) ((emacs (26 1)))
      "General-purpose document reader" tar
      ((:url . "https://codeberg.org/MonadicSheep/emureader")
       (:keywords "lisp" "files" "tools")
@@ -1235,7 +1235,7 @@
 		   ("Tushar" . "tusharhero@sdf.org"))
       (:authors ("Divya Ranjan Pattanaik" . "divya@dialetheia.xyz")
 		("Tushar" . "tusharhero@sdf.org"))
-      (:commit . "e6869d47d0684801046791caaa039b34c41d0eef"))])
+      (:commit . "d7735772b6469f979137edcb01f3e7dba41d42b7"))])
  (engrave-faces
   . [(0 3 1 0 20240421 82802) ((emacs (27 1)))
      "Convert font-lock faces to other formats" tar
@@ -2499,13 +2499,13 @@
       (:authors ("Omar Antolín Camarena" . "omar@matem.unam.mx"))
       (:commit . "4ca773f20884ce49d142bd9f45da067edb415473"))])
  (org
-  . [(10 0 -1 0 20261204 1179) ((emacs (28 2)) (compat (31)))
+  . [(10 0 -1 0 20261206 1213) ((emacs (28 2)) (compat (31)))
      "Outline-based notes management and organizer" tar
      ((:url . "https://orgmode.org")
       (:keywords "outlines" "hypermedia" "calendar" "text")
       (:maintainer "Ihor Radchenko" . "yantar92@posteo.net")
       (:authors ("Carsten Dominik" . "carsten.dominik@gmail.com"))
-      (:commit . "559da652f2f13d72176614dce35562c0cf1e2794"))])
+      (:commit . "f76bd01894bc054b27e6a8168c27de099d98c5d0"))])
  (org-contacts
   . [(1 3 0 20260924 20) ((emacs (29 1)) (org (9 7)))
      "Contacts management system for Org mode" tar
