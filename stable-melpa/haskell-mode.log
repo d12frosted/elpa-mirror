@@ -2,10 +2,10 @@
  • Building package haskell-mode
 From https://github.com/haskell/haskell-mode
 Updating /mnt/store/melpa/working/haskell-mode/
-Checking out 4bdd38c22d8a54d3284b517e889863a1d3971998
+Checking out 8fe60e6bb8c80d05aea30c6254aecb3ca74b3fe8
 Copying files (->) and directories (=>)
   from /mnt/store/melpa/working/haskell-mode/
-  to /tmp/haskell-mode-KGoXux/haskell-mode-20260904.1042/
+  to /tmp/haskell-mode-rjai2L/haskell-mode-20261206.1716/
     ghc-core.el -> ghc-core.el
     ghci-script-mode.el -> ghci-script-mode.el
     haskell-align-imports.el -> haskell-align-imports.el
@@ -51,52 +51,52 @@ Copying files (->) and directories (=>)
     NEWS -> NEWS
     logo.svg -> logo.svg
 Generating haskell-mode.info
-Created haskell-mode-20260904.1042.tar containing:
-  haskell-mode-20260904.1042/
-  haskell-mode-20260904.1042/NEWS
-  haskell-mode-20260904.1042/dir
-  haskell-mode-20260904.1042/ghc-core.el
-  haskell-mode-20260904.1042/ghci-script-mode.el
-  haskell-mode-20260904.1042/haskell-align-imports.el
-  haskell-mode-20260904.1042/haskell-c2hs.el
-  haskell-mode-20260904.1042/haskell-cabal.el
-  haskell-mode-20260904.1042/haskell-collapse.el
-  haskell-mode-20260904.1042/haskell-commands.el
-  haskell-mode-20260904.1042/haskell-compile.el
-  haskell-mode-20260904.1042/haskell-complete-module.el
-  haskell-mode-20260904.1042/haskell-completions.el
-  haskell-mode-20260904.1042/haskell-customize.el
-  haskell-mode-20260904.1042/haskell-debug.el
-  haskell-mode-20260904.1042/haskell-decl-scan.el
-  haskell-mode-20260904.1042/haskell-doc.el
-  haskell-mode-20260904.1042/haskell-font-lock.el
-  haskell-mode-20260904.1042/haskell-ghc-support.el
-  haskell-mode-20260904.1042/haskell-hoogle.el
-  haskell-mode-20260904.1042/haskell-indent.el
-  haskell-mode-20260904.1042/haskell-indentation.el
-  haskell-mode-20260904.1042/haskell-interactive-mode.el
-  haskell-mode-20260904.1042/haskell-lexeme.el
-  haskell-mode-20260904.1042/haskell-load.el
-  haskell-mode-20260904.1042/haskell-menu.el
-  haskell-mode-20260904.1042/haskell-mode-pkg.el
-  haskell-mode-20260904.1042/haskell-mode.el
-  haskell-mode-20260904.1042/haskell-mode.info
-  haskell-mode-20260904.1042/haskell-modules.el
-  haskell-mode-20260904.1042/haskell-move-nested.el
-  haskell-mode-20260904.1042/haskell-navigate-imports.el
-  haskell-mode-20260904.1042/haskell-presentation-mode.el
-  haskell-mode-20260904.1042/haskell-process.el
-  haskell-mode-20260904.1042/haskell-repl.el
-  haskell-mode-20260904.1042/haskell-sandbox.el
-  haskell-mode-20260904.1042/haskell-session.el
-  haskell-mode-20260904.1042/haskell-sort-imports.el
-  haskell-mode-20260904.1042/haskell-string.el
-  haskell-mode-20260904.1042/haskell-svg.el
-  haskell-mode-20260904.1042/haskell-unicode-input-method.el
-  haskell-mode-20260904.1042/haskell-utils.el
-  haskell-mode-20260904.1042/haskell.el
-  haskell-mode-20260904.1042/highlight-uses-mode.el
-  haskell-mode-20260904.1042/inf-haskell.el
-  haskell-mode-20260904.1042/logo.svg
-  haskell-mode-20260904.1042/w3m-haddock.el
-Built haskell-mode in 7.487s, finished at 2026-12-06T15:07:29+0000
+Created haskell-mode-20261206.1716.tar containing:
+  haskell-mode-20261206.1716/
+  haskell-mode-20261206.1716/NEWS
+  haskell-mode-20261206.1716/dir
+  haskell-mode-20261206.1716/ghc-core.el
+  haskell-mode-20261206.1716/ghci-script-mode.el
+  haskell-mode-20261206.1716/haskell-align-imports.el
+  haskell-mode-20261206.1716/haskell-c2hs.el
+  haskell-mode-20261206.1716/haskell-cabal.el
+  haskell-mode-20261206.1716/haskell-collapse.el
+  haskell-mode-20261206.1716/haskell-commands.el
+  haskell-mode-20261206.1716/haskell-compile.el
+  haskell-mode-20261206.1716/haskell-complete-module.el
+  haskell-mode-20261206.1716/haskell-completions.el
+  haskell-mode-20261206.1716/haskell-customize.el
+  haskell-mode-20261206.1716/haskell-debug.el
+  haskell-mode-20261206.1716/haskell-decl-scan.el
+  haskell-mode-20261206.1716/haskell-doc.el
+  haskell-mode-20261206.1716/haskell-font-lock.el
+  haskell-mode-20261206.1716/haskell-ghc-support.el
+  haskell-mode-20261206.1716/haskell-hoogle.el
+  haskell-mode-20261206.1716/haskell-indent.el
+  haskell-mode-20261206.1716/haskell-indentation.el
+  haskell-mode-20261206.1716/haskell-interactive-mode.el
+  haskell-mode-20261206.1716/haskell-lexeme.el
+  haskell-mode-20261206.1716/haskell-load.el
+  haskell-mode-20261206.1716/haskell-menu.el
+  haskell-mode-20261206.1716/haskell-mode-pkg.el
+  haskell-mode-20261206.1716/haskell-mode.el
+  haskell-mode-20261206.1716/haskell-mode.info
+  haskell-mode-20261206.1716/haskell-modules.el
+  haskell-mode-20261206.1716/haskell-move-nested.el
+  haskell-mode-20261206.1716/haskell-navigate-imports.el
+  haskell-mode-20261206.1716/haskell-presentation-mode.el
+  haskell-mode-20261206.1716/haskell-process.el
+  haskell-mode-20261206.1716/haskell-repl.el
+  haskell-mode-20261206.1716/haskell-sandbox.el
+  haskell-mode-20261206.1716/haskell-session.el
+  haskell-mode-20261206.1716/haskell-sort-imports.el
+  haskell-mode-20261206.1716/haskell-string.el
+  haskell-mode-20261206.1716/haskell-svg.el
+  haskell-mode-20261206.1716/haskell-unicode-input-method.el
+  haskell-mode-20261206.1716/haskell-utils.el
+  haskell-mode-20261206.1716/haskell.el
+  haskell-mode-20261206.1716/highlight-uses-mode.el
+  haskell-mode-20261206.1716/inf-haskell.el
+  haskell-mode-20261206.1716/logo.svg
+  haskell-mode-20261206.1716/w3m-haddock.el
+Built haskell-mode in 11.464s, finished at 2026-12-06T19:18:10+0000
