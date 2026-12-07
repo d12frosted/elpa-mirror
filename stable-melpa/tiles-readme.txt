@@ -48,6 +48,8 @@ Features:
 - Tag-line fontification: tag line shown in red when editing notes
 - Unicode box-drawing dashboard separators (tiles-fancy-separators)
 - In-memory cache with mtime invalidation for fast repeated access
+- Persistent cache, and the notes read in the background a few
+  seconds after startup (tiles-preload)
 - Subfolders for new notes (tiles-year-subfolders), e.g. YYYY/MM/
 - Org dynamic blocks for embedding note lists/contents in org files
 - Optional archiving of the web pages notes link to, as WARC files
@@ -55,6 +57,11 @@ Features:
   default; turn it on with (setq tiles-archive-urls t).
 - Attached files (PDFs, images...): kept in attach/, next to the notes,
   listed below the note, never written into it (tiles-attach)
+- A web page archived with a note without linking to it
+  (tiles-attach-url), and the note's missing links archived on
+  request (tiles-archive-links); both need archiving on
+- References from DOIs: a doi: line and the DOI's reference (APA),
+  added as a private && paragraph (tiles-attach-doi)
 
 Global keybindings (under C-c m):
   C-c m m   - Dashboard (tiles-show-notes)
@@ -133,6 +140,9 @@ Other commands (M-x):
   tiles-clear-cache - Force reload of all note data from disk
   tiles-rescan      - Re-read every note and rebuild the indices (G)
   tiles-attach      - Attach a file to the note (a in the dashboard)
+  tiles-attach-url  - Archive a web page with the note, not linking to it
+  tiles-attach-doi  - Add a DOI's reference to the note, as an && paragraph
+  tiles-archive-links - Archive the note's links not archived yet, now
   tiles-warc-open   - Open a WARC web archive in the viewer
   tiles-warc-capture - Save a web page in a new WARC archive
   tiles-show-notes  - Open the dashboard (also C-c m m)
@@ -156,6 +166,22 @@ Update blocks with C-c C-x C-u, insert with C-c C-x x.
 
 Changelog:
 
+  0.7   - Attached files: tiles-attach (a in the dashboard) copies a
+          file into the note's own folder in attach/, next to the
+          notes; the files are listed below the note's tag line, open
+          with RET, follow the note when its date changes and are
+          deleted with it.  The note file is never changed.
+          tiles-attach-doi adds a DOI's reference (APA, from doi.org)
+          as a private && paragraph under a doi: line.  With archiving
+          on, tiles-attach-url archives a page with a note without
+          linking to it, and tiles-archive-links retries a note's
+          missing links without editing it.  The lines listed below a
+          note say what they are (URL:, FILE:).  tiles-preload
+          (default 5): the notes are read in the background a few idle
+          seconds after startup, in slices that stop when you type.
+          Fix: the saved cache no longer loses most of its notes after
+          a session that only opened the dashboard; it is saved after
+          30 s of idle time as well as on exit, written atomically.
   0.6   - Optional archiving of linked web pages: with
           (setq tiles-archive-urls t), saving a note downloads the
           pages it links to into WARC files in warc/ next to the
