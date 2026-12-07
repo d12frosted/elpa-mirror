@@ -2936,7 +2936,7 @@
   (inline-docs :url "https://repo.or.cz/inline-docs.git")
   (inlineR :url "https://github.com/emacsattic/inlineR")
   (inputrc-mode :url "https://github.com/nverno/inputrc-mode")
-  (insecure-lock :url "https://github.com/kchanqvq/insecure-lock")
+  (insecure-lock :url "https://github.com/kparen/insecure-lock")
   (insert-char-preview :url "https://gitlab.com/matsievskiysv/insert-char-preview")
   (insert-esv :url "https://github.com/sam030820/insert-esv")
   (insert-kaomoji :url "https://codeberg.org/pkal/insert-kaomoji.el")
