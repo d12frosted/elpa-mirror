@@ -2,15 +2,16 @@
  • Building package slack
 From https://github.com/emacs-slack/emacs-slack
 Updating /mnt/store/melpa/working/slack/
-Checking out cb067d2fe5ebd4fb004bee2c4810153f2d229d81
+Checking out b99fa5917d4431ed4ab50903d5ac8b5a24b188ab
 Copying files (->) and directories (=>)
   from /mnt/store/melpa/working/slack/
-  to /tmp/slack-PD3ekh/slack-20261207.1424/
+  to /tmp/slack-Vv6qCa/slack-20261208.1848/
     emacs-slack.el -> emacs-slack.el
     slack-action.el -> slack-action.el
     slack-activity-feed-buffer.el -> slack-activity-feed-buffer.el
     slack-all-threads-buffer.el -> slack-all-threads-buffer.el
     slack-attachment.el -> slack-attachment.el
+    slack-auth-extract.el -> slack-auth-extract.el
     slack-authorize.el -> slack-authorize.el
     slack-block-composition.el -> slack-block-composition.el
     slack-block-element.el -> slack-block-element.el
@@ -100,101 +101,102 @@ Copying files (->) and directories (=>)
     slack-vip.el -> slack-vip.el
     slack-websocket.el -> slack-websocket.el
     slack.el -> slack.el
-Created slack-20261207.1424.tar containing:
-  slack-20261207.1424/
-  slack-20261207.1424/emacs-slack.el
-  slack-20261207.1424/slack-action.el
-  slack-20261207.1424/slack-activity-feed-buffer.el
-  slack-20261207.1424/slack-all-threads-buffer.el
-  slack-20261207.1424/slack-attachment.el
-  slack-20261207.1424/slack-authorize.el
-  slack-20261207.1424/slack-block-composition.el
-  slack-20261207.1424/slack-block-element.el
-  slack-20261207.1424/slack-block-layout.el
-  slack-20261207.1424/slack-block-plan.el
-  slack-20261207.1424/slack-block-rich-text-element.el
-  slack-20261207.1424/slack-block-rich-text.el
-  slack-20261207.1424/slack-block-table.el
-  slack-20261207.1424/slack-block-timeline.el
-  slack-20261207.1424/slack-block-util.el
-  slack-20261207.1424/slack-block-video.el
-  slack-20261207.1424/slack-block.el
-  slack-20261207.1424/slack-bot-message.el
-  slack-20261207.1424/slack-bot.el
-  slack-20261207.1424/slack-buffer.el
-  slack-20261207.1424/slack-channel.el
-  slack-20261207.1424/slack-company.el
-  slack-20261207.1424/slack-conversations.el
-  slack-20261207.1424/slack-counts.el
-  slack-20261207.1424/slack-create-message.el
-  slack-20261207.1424/slack-defcustoms.el
-  slack-20261207.1424/slack-dialog-buffer.el
-  slack-20261207.1424/slack-dialog-edit-element-buffer.el
-  slack-20261207.1424/slack-dialog.el
-  slack-20261207.1424/slack-dnd-status.el
-  slack-20261207.1424/slack-emoji.el
-  slack-20261207.1424/slack-event.el
-  slack-20261207.1424/slack-export.el
-  slack-20261207.1424/slack-file-info-buffer.el
-  slack-20261207.1424/slack-file-list-buffer.el
-  slack-20261207.1424/slack-file.el
-  slack-20261207.1424/slack-group.el
-  slack-20261207.1424/slack-im.el
-  slack-20261207.1424/slack-image.el
-  slack-20261207.1424/slack-log.el
-  slack-20261207.1424/slack-message-attachment-preview-buffer.el
-  slack-20261207.1424/slack-message-buffer.el
-  slack-20261207.1424/slack-message-compose-buffer.el
-  slack-20261207.1424/slack-message-edit-buffer.el
-  slack-20261207.1424/slack-message-editor.el
-  slack-20261207.1424/slack-message-event.el
-  slack-20261207.1424/slack-message-faces.el
-  slack-20261207.1424/slack-message-fold.el
-  slack-20261207.1424/slack-message-formatter.el
-  slack-20261207.1424/slack-message-notification.el
-  slack-20261207.1424/slack-message-reaction.el
-  slack-20261207.1424/slack-message-sender.el
-  slack-20261207.1424/slack-message-share-buffer.el
-  slack-20261207.1424/slack-message.el
-  slack-20261207.1424/slack-modeline.el
-  slack-20261207.1424/slack-mrkdwn.el
-  slack-20261207.1424/slack-org-alert.el
-  slack-20261207.1424/slack-org-link.el
-  slack-20261207.1424/slack-pinned-item.el
-  slack-20261207.1424/slack-pinned-items-buffer.el
-  slack-20261207.1424/slack-pkg.el
-  slack-20261207.1424/slack-reaction-event.el
-  slack-20261207.1424/slack-reaction.el
-  slack-20261207.1424/slack-reminder.el
-  slack-20261207.1424/slack-reply-event.el
-  slack-20261207.1424/slack-request.el
-  slack-20261207.1424/slack-room-buffer.el
-  slack-20261207.1424/slack-room-event.el
-  slack-20261207.1424/slack-room-info-buffer.el
-  slack-20261207.1424/slack-room-message-compose-buffer.el
-  slack-20261207.1424/slack-room.el
-  slack-20261207.1424/slack-scheduled-messages-buffer.el
-  slack-20261207.1424/slack-search-result-buffer.el
-  slack-20261207.1424/slack-search.el
-  slack-20261207.1424/slack-selectable.el
-  slack-20261207.1424/slack-slash-commands.el
-  slack-20261207.1424/slack-star-event.el
-  slack-20261207.1424/slack-star.el
-  slack-20261207.1424/slack-stars-buffer.el
-  slack-20261207.1424/slack-team-ws.el
-  slack-20261207.1424/slack-team.el
-  slack-20261207.1424/slack-thread-event.el
-  slack-20261207.1424/slack-thread-message-buffer.el
-  slack-20261207.1424/slack-thread-message-compose-buffer.el
-  slack-20261207.1424/slack-thread.el
-  slack-20261207.1424/slack-typing.el
-  slack-20261207.1424/slack-unescape.el
-  slack-20261207.1424/slack-user-message.el
-  slack-20261207.1424/slack-user-profile-buffer.el
-  slack-20261207.1424/slack-user.el
-  slack-20261207.1424/slack-usergroup.el
-  slack-20261207.1424/slack-util.el
-  slack-20261207.1424/slack-vip.el
-  slack-20261207.1424/slack-websocket.el
-  slack-20261207.1424/slack.el
-Built slack in 5.099s, finished at 2026-12-08T15:02:50+0000
+Created slack-20261208.1848.tar containing:
+  slack-20261208.1848/
+  slack-20261208.1848/emacs-slack.el
+  slack-20261208.1848/slack-action.el
+  slack-20261208.1848/slack-activity-feed-buffer.el
+  slack-20261208.1848/slack-all-threads-buffer.el
+  slack-20261208.1848/slack-attachment.el
+  slack-20261208.1848/slack-auth-extract.el
+  slack-20261208.1848/slack-authorize.el
+  slack-20261208.1848/slack-block-composition.el
+  slack-20261208.1848/slack-block-element.el
+  slack-20261208.1848/slack-block-layout.el
+  slack-20261208.1848/slack-block-plan.el
+  slack-20261208.1848/slack-block-rich-text-element.el
+  slack-20261208.1848/slack-block-rich-text.el
+  slack-20261208.1848/slack-block-table.el
+  slack-20261208.1848/slack-block-timeline.el
+  slack-20261208.1848/slack-block-util.el
+  slack-20261208.1848/slack-block-video.el
+  slack-20261208.1848/slack-block.el
+  slack-20261208.1848/slack-bot-message.el
+  slack-20261208.1848/slack-bot.el
+  slack-20261208.1848/slack-buffer.el
+  slack-20261208.1848/slack-channel.el
+  slack-20261208.1848/slack-company.el
+  slack-20261208.1848/slack-conversations.el
+  slack-20261208.1848/slack-counts.el
+  slack-20261208.1848/slack-create-message.el
+  slack-20261208.1848/slack-defcustoms.el
+  slack-20261208.1848/slack-dialog-buffer.el
+  slack-20261208.1848/slack-dialog-edit-element-buffer.el
+  slack-20261208.1848/slack-dialog.el
+  slack-20261208.1848/slack-dnd-status.el
+  slack-20261208.1848/slack-emoji.el
+  slack-20261208.1848/slack-event.el
+  slack-20261208.1848/slack-export.el
+  slack-20261208.1848/slack-file-info-buffer.el
+  slack-20261208.1848/slack-file-list-buffer.el
+  slack-20261208.1848/slack-file.el
+  slack-20261208.1848/slack-group.el
+  slack-20261208.1848/slack-im.el
+  slack-20261208.1848/slack-image.el
+  slack-20261208.1848/slack-log.el
+  slack-20261208.1848/slack-message-attachment-preview-buffer.el
+  slack-20261208.1848/slack-message-buffer.el
+  slack-20261208.1848/slack-message-compose-buffer.el
+  slack-20261208.1848/slack-message-edit-buffer.el
+  slack-20261208.1848/slack-message-editor.el
+  slack-20261208.1848/slack-message-event.el
+  slack-20261208.1848/slack-message-faces.el
+  slack-20261208.1848/slack-message-fold.el
+  slack-20261208.1848/slack-message-formatter.el
+  slack-20261208.1848/slack-message-notification.el
+  slack-20261208.1848/slack-message-reaction.el
+  slack-20261208.1848/slack-message-sender.el
+  slack-20261208.1848/slack-message-share-buffer.el
+  slack-20261208.1848/slack-message.el
+  slack-20261208.1848/slack-modeline.el
+  slack-20261208.1848/slack-mrkdwn.el
+  slack-20261208.1848/slack-org-alert.el
+  slack-20261208.1848/slack-org-link.el
+  slack-20261208.1848/slack-pinned-item.el
+  slack-20261208.1848/slack-pinned-items-buffer.el
+  slack-20261208.1848/slack-pkg.el
+  slack-20261208.1848/slack-reaction-event.el
+  slack-20261208.1848/slack-reaction.el
+  slack-20261208.1848/slack-reminder.el
+  slack-20261208.1848/slack-reply-event.el
+  slack-20261208.1848/slack-request.el
+  slack-20261208.1848/slack-room-buffer.el
+  slack-20261208.1848/slack-room-event.el
+  slack-20261208.1848/slack-room-info-buffer.el
+  slack-20261208.1848/slack-room-message-compose-buffer.el
+  slack-20261208.1848/slack-room.el
+  slack-20261208.1848/slack-scheduled-messages-buffer.el
+  slack-20261208.1848/slack-search-result-buffer.el
+  slack-20261208.1848/slack-search.el
+  slack-20261208.1848/slack-selectable.el
+  slack-20261208.1848/slack-slash-commands.el
+  slack-20261208.1848/slack-star-event.el
+  slack-20261208.1848/slack-star.el
+  slack-20261208.1848/slack-stars-buffer.el
+  slack-20261208.1848/slack-team-ws.el
+  slack-20261208.1848/slack-team.el
+  slack-20261208.1848/slack-thread-event.el
+  slack-20261208.1848/slack-thread-message-buffer.el
+  slack-20261208.1848/slack-thread-message-compose-buffer.el
+  slack-20261208.1848/slack-thread.el
+  slack-20261208.1848/slack-typing.el
+  slack-20261208.1848/slack-unescape.el
+  slack-20261208.1848/slack-user-message.el
+  slack-20261208.1848/slack-user-profile-buffer.el
+  slack-20261208.1848/slack-user.el
+  slack-20261208.1848/slack-usergroup.el
+  slack-20261208.1848/slack-util.el
+  slack-20261208.1848/slack-vip.el
+  slack-20261208.1848/slack-websocket.el
+  slack-20261208.1848/slack.el
+Built slack in 5.764s, finished at 2026-12-08T19:18:16+0000
