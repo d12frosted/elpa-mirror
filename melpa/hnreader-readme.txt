@@ -23,6 +23,7 @@ hnreader-view-comments-in-same-window: if nil then will not create new window
 when viewing comments
 
 ; Changelog
+0.3.0 2026-12-07 support toptext fix owner and hn-comment as a browser-url-handler
 0.2.9 2026-08-24 add user agent
 0.2.8 2025-07-02 Show title in all pages
 0.2.7 2025-07-01 update title capture for page and item
