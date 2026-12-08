@@ -2,10 +2,10 @@
  • Building package org-special-block-extras
 From https://github.com/alhassy/org-special-block-extras
 Updating /mnt/store/melpa/working/org-special-block-extras/
-Checking out 96b0424e34e2ad9037463937ed37ddb9d59a7104
+Checking out c0d89b2f2cb0781f9fa8398f41c1a3fab8f0818a
 Copying files (->) and directories (=>)
   from /mnt/store/melpa/working/org-special-block-extras/
-  to /tmp/org-special-block-extras-WiHgvK/org-special-block-extras-20261207.1512/
+  to /tmp/org-special-block-extras-Lm683c/org-special-block-extras-20261207.1833/
   ! lisp/org-block-export.el -> org-block-export.el
   ! lisp/org-block-fontify.el -> org-block-fontify.el
   ! lisp/org-block-header-args.el -> org-block-header-args.el
@@ -52,53 +52,53 @@ Copying files (->) and directories (=>)
   ! lisp/org-spoiler-block.el -> org-spoiler-block.el
   ! lisp/org-substitution-blocks.el -> org-substitution-blocks.el
   ! lisp/org-thread-blockcall.el -> org-thread-blockcall.el
-Created org-special-block-extras-20261207.1512.tar containing:
-  org-special-block-extras-20261207.1512/
-  org-special-block-extras-20261207.1512/org-block-export.el
-  org-special-block-extras-20261207.1512/org-block-fontify.el
-  org-special-block-extras-20261207.1512/org-block-header-args.el
-  org-special-block-extras-20261207.1512/org-block-nav.el
-  org-special-block-extras-20261207.1512/org-block-switches.el
-  org-special-block-extras-20261207.1512/org-box-block.el
-  org-special-block-extras-20261207.1512/org-callout-blocks.el
-  org-special-block-extras-20261207.1512/org-color-links.el
-  org-special-block-extras-20261207.1512/org-ctrl-c-ctrl-c-for-special-block.el
-  org-special-block-extras-20261207.1512/org-defblock-tag.el
-  org-special-block-extras-20261207.1512/org-defblock.el
-  org-special-block-extras-20261207.1512/org-deflink.el
-  org-special-block-extras-20261207.1512/org-deftag.el
-  org-special-block-extras-20261207.1512/org-demo.el
-  org-special-block-extras-20261207.1512/org-details-block.el
-  org-special-block-extras-20261207.1512/org-display-switches.el
-  org-special-block-extras-20261207.1512/org-graph-attributes.el
-  org-special-block-extras-20261207.1512/org-graph-block.el
-  org-special-block-extras-20261207.1512/org-graph-dot.el
-  org-special-block-extras-20261207.1512/org-graph-edit.el
-  org-special-block-extras-20261207.1512/org-graph-parse.el
-  org-special-block-extras-20261207.1512/org-graph-read.el
-  org-special-block-extras-20261207.1512/org-image-block.el
-  org-special-block-extras-20261207.1512/org-links.el
-  org-special-block-extras-20261207.1512/org-margin-blocks.el
-  org-special-block-extras-20261207.1512/org-markup-links.el
-  org-special-block-extras-20261207.1512/org-math-block.el
-  org-special-block-extras-20261207.1512/org-math-hints.el
-  org-special-block-extras-20261207.1512/org-math-markup.el
-  org-special-block-extras-20261207.1512/org-math-refs.el
-  org-special-block-extras-20261207.1512/org-math-structure.el
-  org-special-block-extras-20261207.1512/org-parallel-block.el
-  org-special-block-extras-20261207.1512/org-proof-block.el
-  org-special-block-extras-20261207.1512/org-quote-block.el
-  org-special-block-extras-20261207.1512/org-remark-block.el
-  org-special-block-extras-20261207.1512/org-smartdiagram-block.el
-  org-special-block-extras-20261207.1512/org-solution-block.el
-  org-special-block-extras-20261207.1512/org-special-block-at-point.el
-  org-special-block-extras-20261207.1512/org-special-block-extras-pkg.el
-  org-special-block-extras-20261207.1512/org-special-block-extras.el
-  org-special-block-extras-20261207.1512/org-special-block-indirect-edit.el
-  org-special-block-extras-20261207.1512/org-special-block-insert-arg.el
-  org-special-block-extras-20261207.1512/org-special-block-parse.el
-  org-special-block-extras-20261207.1512/org-special-block-split.el
-  org-special-block-extras-20261207.1512/org-spoiler-block.el
-  org-special-block-extras-20261207.1512/org-substitution-blocks.el
-  org-special-block-extras-20261207.1512/org-thread-blockcall.el
-Built org-special-block-extras in 5.932s, finished at 2026-12-07T17:24:53+0000
+Created org-special-block-extras-20261207.1833.tar containing:
+  org-special-block-extras-20261207.1833/
+  org-special-block-extras-20261207.1833/org-block-export.el
+  org-special-block-extras-20261207.1833/org-block-fontify.el
+  org-special-block-extras-20261207.1833/org-block-header-args.el
+  org-special-block-extras-20261207.1833/org-block-nav.el
+  org-special-block-extras-20261207.1833/org-block-switches.el
+  org-special-block-extras-20261207.1833/org-box-block.el
+  org-special-block-extras-20261207.1833/org-callout-blocks.el
+  org-special-block-extras-20261207.1833/org-color-links.el
+  org-special-block-extras-20261207.1833/org-ctrl-c-ctrl-c-for-special-block.el
+  org-special-block-extras-20261207.1833/org-defblock-tag.el
+  org-special-block-extras-20261207.1833/org-defblock.el
+  org-special-block-extras-20261207.1833/org-deflink.el
+  org-special-block-extras-20261207.1833/org-deftag.el
+  org-special-block-extras-20261207.1833/org-demo.el
+  org-special-block-extras-20261207.1833/org-details-block.el
+  org-special-block-extras-20261207.1833/org-display-switches.el
+  org-special-block-extras-20261207.1833/org-graph-attributes.el
+  org-special-block-extras-20261207.1833/org-graph-block.el
+  org-special-block-extras-20261207.1833/org-graph-dot.el
+  org-special-block-extras-20261207.1833/org-graph-edit.el
+  org-special-block-extras-20261207.1833/org-graph-parse.el
+  org-special-block-extras-20261207.1833/org-graph-read.el
+  org-special-block-extras-20261207.1833/org-image-block.el
+  org-special-block-extras-20261207.1833/org-links.el
+  org-special-block-extras-20261207.1833/org-margin-blocks.el
+  org-special-block-extras-20261207.1833/org-markup-links.el
+  org-special-block-extras-20261207.1833/org-math-block.el
+  org-special-block-extras-20261207.1833/org-math-hints.el
+  org-special-block-extras-20261207.1833/org-math-markup.el
+  org-special-block-extras-20261207.1833/org-math-refs.el
+  org-special-block-extras-20261207.1833/org-math-structure.el
+  org-special-block-extras-20261207.1833/org-parallel-block.el
+  org-special-block-extras-20261207.1833/org-proof-block.el
+  org-special-block-extras-20261207.1833/org-quote-block.el
+  org-special-block-extras-20261207.1833/org-remark-block.el
+  org-special-block-extras-20261207.1833/org-smartdiagram-block.el
+  org-special-block-extras-20261207.1833/org-solution-block.el
+  org-special-block-extras-20261207.1833/org-special-block-at-point.el
+  org-special-block-extras-20261207.1833/org-special-block-extras-pkg.el
+  org-special-block-extras-20261207.1833/org-special-block-extras.el
+  org-special-block-extras-20261207.1833/org-special-block-indirect-edit.el
+  org-special-block-extras-20261207.1833/org-special-block-insert-arg.el
+  org-special-block-extras-20261207.1833/org-special-block-parse.el
+  org-special-block-extras-20261207.1833/org-special-block-split.el
+  org-special-block-extras-20261207.1833/org-spoiler-block.el
+  org-special-block-extras-20261207.1833/org-substitution-blocks.el
+  org-special-block-extras-20261207.1833/org-thread-blockcall.el
+Built org-special-block-extras in 10.030s, finished at 2026-12-07T21:43:58+0000

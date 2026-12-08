@@ -229,7 +229,7 @@
       (:url . "https://elpa.nongnu.org/nongnu/cdlatex.html")
       (:commit . "fac070f0164ac9f5859cb4cccba7d29a65c337f3"))])
  (cider
-  . [(2 1 0 -4 0 20261204 236)
+  . [(2 1 0 -4 0 20261207 248)
      ((emacs (28)) (clojure-mode (5 19)) (compat (30))
       (parseedn (1 2 1)) (queue (0 2)) (spinner (1 7)) (seq (2 22))
       (sesman (0 3 2)) (transient (0 4 1)))
@@ -243,7 +243,7 @@
 		("Artur Malabarba" . "bruce.connor.am@gmail.com")
 		("Hugo Duncan" . "hugo@hugoduncan.org")
 		("Steve Purcell" . "steve@sanityinc.com"))
-      (:commit . "04914297673e522f7f6d74c2bf07f215c2984c73"))])
+      (:commit . "de45c8df1a7652ba4d8d4e59708edc15748c4d42"))])
  (clojure-mode
   . [(5 24 0 0 20261107 0) ((emacs (27 1)))
      "Major mode for Clojure code" tar
@@ -545,6 +545,13 @@
       (:maintainer "Tim Vaughan" . "plugd@thelambdalab.xyz")
       (:authors ("Tim Vaughan" . "plugd@thelambdalab.xyz"))
       (:commit . "d799c467a1f35934f96d33960d638ddf796f01ba"))])
+ (elspell
+  . [(0 0 20261124 19) ((emacs (28 1)) (compat (31 1)))
+     "Hunspell-compatible spell checker" tar
+     ((:url . "https://github.com/astoff/elspell") (:keywords "text")
+      (:maintainer "Augusto Stoffel" . "arstoffel@gmail.com")
+      (:authors ("Augusto Stoffel" . "arstoffel@gmail.com"))
+      (:commit . "69d3d796b68e2e0001904cab7137f02dd1a8be05"))])
  (emacsql
   . [(4 4 2 0 20261001 0) ((emacs (28 1)))
      "High-level SQL database front-end" tar
@@ -1037,11 +1044,11 @@
       (:keywords "markup" "languages" "html")
       (:commit . "3bb4a96535eb5c81dbe6a43bfa8d67a778d449c0"))])
  (haskell-mode
-  . [(17 5 0 20261124 74) ((emacs (25 1))) "A Haskell editing mode"
+  . [(17 5 0 20261206 76) ((emacs (25 1))) "A Haskell editing mode"
      tar
      ((:url . "https://github.com/haskell/haskell-mode")
       (:keywords "haskell" "cabal" "ghc" "repl" "languages")
-      (:commit . "f8309349a87c14150a4dfec4171db7c22dc6fda3"))])
+      (:commit . "8fe60e6bb8c80d05aea30c6254aecb3ca74b3fe8"))])
  (haskell-tng-mode
   . [(0 0 1 0 20230522 221126) ((emacs (27 1)) (popup (0 5 3)))
      "Major mode for editing Haskell" tar
@@ -1804,14 +1811,14 @@
       (:authors ("Campbell Barton" . "ideasman42@gmail.com"))
       (:commit . "d8e2b35a65910fee40cebee39153c1e6bc462cc1"))])
  (reformatter
-  . [(0 8 0 20260619 30) ((emacs (24 3)))
+  . [(0 8 0 20261206 32) ((emacs (24 3)))
      "Define commands which run reformatters on the current buffer"
      tar
      ((:url . "https://github.com/purcell/emacs-reformatter")
       (:keywords "convenience" "tools")
       (:maintainer "Steve Purcell" . "steve@sanityinc.com")
       (:authors ("Steve Purcell" . "steve@sanityinc.com"))
-      (:commit . "2bd8818f3f2119a3876e574a437495214c87bc81"))])
+      (:commit . "284a5e6df7d700082f96eac83a6cab9c2677dfa3"))])
  (request
   . [(0 3 3 0 20250219 185201) ((emacs (24 4)))
      "Compatible layer for URL request" tar
