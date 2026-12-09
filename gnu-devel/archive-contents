@@ -173,13 +173,13 @@
       (:authors ("John Wiegley" . "jwiegley@gmail.com"))
       (:commit . "93be69563f6f25ee48977878110de3912b1d6d72"))])
  (auctex
-  . [(14 2 0 0 20261206 52) ((emacs (28 1)))
+  . [(14 2 0 0 20261208 54) ((emacs (28 1)))
      "Integrated environment for *TeX*" tar
      ((:url . "https://www.gnu.org/software/auctex/")
       (:keywords "tex" "latex" "texinfo" "context" "doctex"
 		 "preview-latex")
       (:maintainer nil . "auctex-devel@gnu.org")
-      (:commit . "8cd544494d6a2e1e2cc8f5709990597b4978ae03"))])
+      (:commit . "68e9fe594f9f461e0c3ba28d21a0c8bd4c6a3c5c"))])
  (auctex-cont-latexmk
   . [(0 3 0 20261024 11) ((emacs (29 3)) (auctex (14 0 5)))
      "run latexmk continuously, report errors via Flymake" tar
@@ -1348,14 +1348,14 @@
       (:authors ("Lawrence Mitchell" . "wence@gmx.li"))
       (:commit . "4e192f6e03bc96f996923b307248b7d5b1d398fa"))])
  (ffs
-  . [(0 2 4 0 20261204 0) ((emacs (27 1)))
+  . [(0 2 5 0 20261208 0) ((emacs (27 1)))
      "Form feed-separated plain text presentations" tar
      ((:url . "https://www.shemshak.org/~amin/ffs")
       (:keywords "convenience" "focus" "narrowing" "outlines"
 		 "presentation" "text")
       (:maintainer "Amin Bandali" . "bandali@gnu.org")
       (:authors ("Amin Bandali" . "bandali@gnu.org"))
-      (:commit . "ef7d6831760d9474ad3ea215349c41f118c425a0"))])
+      (:commit . "8236293fc1914f3baee4c6fe1438d887c44d91e9"))])
  (filechooser
   . [(0 3 0 0 20261108 1) ((emacs (28 1)) (compat (29 1)))
      "An xdg-desktop-portal filechooser" tar

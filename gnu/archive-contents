@@ -1264,14 +1264,14 @@
       (:maintainer "Lawrence Mitchell" . "wence@gmx.li")
       (:url . "http://github.com/wence-/f90-iface/"))])
  (ffs
-  . [(0 2 4) ((emacs (27 1)))
+  . [(0 2 5) ((emacs (27 1)))
      "Form feed-separated plain text presentations" tar
      ((:url . "https://www.shemshak.org/~amin/ffs")
       (:keywords "convenience" "focus" "narrowing" "outlines"
 		 "presentation" "text")
       (:maintainer "Amin Bandali" . "bandali@gnu.org")
       (:authors ("Amin Bandali" . "bandali@gnu.org"))
-      (:commit . "ef7d6831760d9474ad3ea215349c41f118c425a0"))])
+      (:commit . "8236293fc1914f3baee4c6fe1438d887c44d91e9"))])
  (filechooser
   . [(0 3 0) ((emacs (28 1)) (compat (29 1)))
      "An xdg-desktop-portal filechooser" tar
