@@ -229,7 +229,7 @@
       (:url . "https://elpa.nongnu.org/nongnu/cdlatex.html")
       (:commit . "fac070f0164ac9f5859cb4cccba7d29a65c337f3"))])
  (cider
-  . [(2 1 0 -4 0 20261207 248)
+  . [(2 1 0 -4 0 20261208 249)
      ((emacs (28)) (clojure-mode (5 19)) (compat (30))
       (parseedn (1 2 1)) (queue (0 2)) (spinner (1 7)) (seq (2 22))
       (sesman (0 3 2)) (transient (0 4 1)))
@@ -243,7 +243,7 @@
 		("Artur Malabarba" . "bruce.connor.am@gmail.com")
 		("Hugo Duncan" . "hugo@hugoduncan.org")
 		("Steve Purcell" . "steve@sanityinc.com"))
-      (:commit . "de45c8df1a7652ba4d8d4e59708edc15748c4d42"))])
+      (:commit . "ebc9946e87f4bc3c7e8457edfa94bd4475e30f5f"))])
  (clojure-mode
   . [(5 24 0 0 20261107 0) ((emacs (27 1)))
      "Major mode for Clojure code" tar
@@ -1936,11 +1936,11 @@
       (:authors ("Christopher Wellons" . "wellons@nullprogram.com"))
       (:commit . "f3bf2c85149a316f6f806198ba1f560a04031b87"))])
  (slime
-  . [(2 32 -4 0 20261124 84) ((emacs (24 3)) (macrostep (0 9)))
+  . [(2 32 -4 0 20261208 86) ((emacs (24 3)) (macrostep (0 9)))
      "Superior Lisp Interaction Mode for Emacs" tar
      ((:url . "https://github.com/slime/slime")
       (:keywords "languages" "lisp" "slime")
-      (:commit . "77e704daee0931afcb137a525c7d011f97f22e0e"))])
+      (:commit . "6234c9d378f41ca074b273d45351a26b544a1435"))])
  (sly
   . [(1 0 43 0 20261028 155) ((emacs (24 5)))
      "Sylvester the Cat's Common Lisp IDE" tar
