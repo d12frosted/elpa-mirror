@@ -1612,7 +1612,7 @@
       (:authors ("Oleh Krehel" . "ohwoeowho@gmail.com"))
       (:commit . "7081ee6d443dbf2b58e77fa7357c90e495173a2f"))])
  (hyperbole
-  . [(9 3 3) ((emacs (28)))
+  . [(9 3 4) ((emacs (28)))
      "GNU Hyperbole: The Everyday Hypertextual Information Manager"
      tar
      ((:url . "http://www.gnu.org/software/hyperbole")
@@ -1622,7 +1622,7 @@
       (:maintainer ("Robert Weiner" . "rsw@gnu.org")
 		   ("Mats Lidell" . "matsl@gnu.org"))
       (:authors ("Robert Weiner" . "rsw@gnu.org"))
-      (:commit . "867159f799361433ac5c5ce91f933a7d0ec1c5da"))])
+      (:commit . "75c7beec3b97d311e59257f49292ec160eae24a2"))])
  (ibuffer-sidebar
   . [(1 0 0) ((emacs (29 1))) "Sidebar for `ibuffer'" tar
      ((:url . "https://github.com/jojojames/ibuffer-sidebar")
@@ -1811,6 +1811,14 @@
       (:authors ("Ivan Kanis" . "ivan@kanis.fr"))
       (:url . "https://elpa.gnu.org/packages/jumpc.html")
       (:commit . "ab83a2a5416f83405361e25df8cbd8aab35cb8b3"))])
+ (key-game
+  . [(1 2 0) ((emacs (25 1)) (compat (29)))
+     "Create key-based tutorial games" tar
+     ((:url . "https://codeberg.org/strawburster/key-game.git")
+      (:keywords "games")
+      (:maintainer "Amy Pillow" . "amypillow@lavache.com")
+      (:authors ("Amy Pillow" . "amypillow@lavache.com"))
+      (:commit . "eae485a3f8e5185ea0dc6bcd4fa064b8ca3bb36a"))])
  (keymap-popup
   . [(0 4 5) ((emacs (29 1))) "Described keymaps with popup help" tar
      ((:url . "https://git.thanosapollo.org/emacs-keymap-popup/")
