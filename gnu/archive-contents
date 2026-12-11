@@ -1116,6 +1116,12 @@
       (:authors ("David Arroyo Menéndez" . "davidam@gmail.com"))
       (:url . "https://elpa.gnu.org/packages/emacs-lisp-intro-es.html")
       (:commit . "a2c2c167837cef08a1b8f86f5eb9864f93699300"))])
+ (emacs-lisp-intro-nl
+  . [(1 0) nil "ELisp intro manual in NL" tar
+     ((:maintainer "Matto Fransen" . "matto@matto.nl")
+      (:authors ("Matto Fransen" . "matto@matto.nl"))
+      (:url . "https://elpa.gnu.org/packages/emacs-lisp-intro-nl.html")
+      (:commit . "411e06c432b3d75aff34e3821a13b20c3c4fb662"))])
  (embark
   . [(1 2) ((emacs (29 1)) (compat (30)))
      "Conveniently act on minibuffer completions" tar

@@ -1391,13 +1391,13 @@
       (:authors ("Jason R. Blevins" . "jblevins@xbeta.org"))
       (:commit . "6a3ba88f18e0b3d4a736e2490d795a9b03967d85"))])
  (markdown-ts-appear
-  . [(0 4 1 0 20261127 9) ((emacs (31 1)))
+  . [(0 4 2 0 20261211 0) ((emacs (31 1)))
      "Reveal Markdown source at point" tar
      ((:url . "https://github.com/Thysrael/markdown-ts-appear")
       (:keywords "text" "convenience")
       (:maintainer "Thysrael" . "thysrael@163.com")
       (:authors ("Thysrael" . "thysrael@163.com"))
-      (:commit . "2e8fc1c80ba5b7fe20efd7ecdf3b9002b23413c5"))])
+      (:commit . "61c31361e13d93ba280a297ff899ef7cc8b15ec0"))])
  (mastodon
   . [(2 1 9 0 20261129 85)
      ((emacs (29 1)) (compat (31)) (persist (0 8)) (tp (0 8)))
