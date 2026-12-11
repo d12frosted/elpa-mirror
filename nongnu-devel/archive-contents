@@ -16,16 +16,16 @@
       (:authors ("Ozan Sener" . "ozan@ozansener.com"))
       (:commit . "89b1d778a1f8b385775c122f2bd1c62f0fbf931a"))])
  (age
-  . [(0 1 9 0 20261209 11) ((emacs (28 1)))
+  . [(0 1 10 0 20261210 1) ((emacs (28 1)))
      "The Age Encryption Library" tar
      ((:url . "https://github.com/anticomputer/age.el")
       (:keywords "data")
       (:maintainer "Bas Alberts" . "bas@anti.computer")
       (:authors ("Daiki Ueno" . "ueno@unixuser.org")
 		("Bas Alberts" . "bas@anti.computer"))
-      (:commit . "9cb64912d0f62cc4ba85e6b2d394808a53cf88c7"))])
+      (:commit . "164f64bb4de9b9481a76bcfaf726b2176066e81a"))])
  (aidermacs
-  . [(1 13 0 20261120 7)
+  . [(1 13 0 20261210 8)
      ((emacs (26 1)) (transient (0 3 0)) (compat (30 0 2 0))
       (markdown-mode (2 7)))
      "AI pair programming with Aider" tar
@@ -34,7 +34,7 @@
 		 "tools")
       (:maintainer "Mingde Zeng" . "matthewzmd@posteo.net")
       (:authors ("Mingde Zeng" . "matthewzmd@posteo.net"))
-      (:commit . "e362cb00219f9813df589c663861111824833832"))])
+      (:commit . "68f55244b2013afe090c9b78c61c38177ea38d63"))])
  (alect-themes
   . [(0 11 0 20260928 15) ((emacs (25 0)))
      "Configurable light, dark and black themes" tar
@@ -1771,12 +1771,12 @@
       (:authors ("David Christiansen" . "david@davidchristiansen.dk"))
       (:commit . "50b102c1c0935fd3e0c465feed7f27d66b21cdf3"))])
  (racket-mode
-  . [(1 0 20261128 0) ((emacs (25 1)) (compat (30 0 2 0)))
+  . [(1 0 20261210 0) ((emacs (25 1)) (compat (30 0 2 0)))
      "Racket editing, REPL, and more" tar
      ((:url . "https://www.racket-mode.com/")
       (:authors
        ("Greg Hendershott" . "racket-mode-author@greghendershott.com"))
-      (:commit . "e129a55709d5a00dbb13af72ba296061920c93aa"))])
+      (:commit . "a2369d523345e91607da543b675d6535b640092d"))])
  (radio
   . [(0 4 4 0 20261113 0) ((emacs (29 1))) "Listen to Internet radio"
      tar

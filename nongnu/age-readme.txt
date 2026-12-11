@@ -68,6 +68,53 @@
 
 [melpa] <https://melpa.org/#/age>
 
+2.1 Post-quantum keys
+─────────────────────
+
+  age v1.4.0 and rage v0.13.0 generate post-quantum keys by default and
+  warn whenever a file is encrypted to, or decrypted with, a classic
+  X25519 or SSH key. The default `~/.ssh/id_rsa' keys are classic
+  keys. age.el shows each distinct warning once per Emacs session in the
+  `*Warnings*' buffer. See [age and post-quantum cryptography] for why
+  you should move to post-quantum keys.
+
+  To create a post-quantum identity and recipient:
+
+  ┌────
+  │ age-keygen -o ~/.config/age/identity.txt
+  │ age-keygen -y ~/.config/age/identity.txt > ~/.config/age/recipients.txt
+  └────
+
+  Then point age.el at them, keeping your old identity so you can still
+  open files that were encrypted to it:
+
+  ┌────
+  │ (use-package age
+  │   :ensure t
+  │   :demand t
+  │   :custom
+  │   (age-default-identity '("~/.config/age/identity.txt" "~/.ssh/id_rsa"))
+  │   (age-default-recipient "~/.config/age/recipients.txt")
+  │   :config
+  │   (age-file-enable))
+  └────
+
+  By default age.el encrypts to `age-default-recipient' on every save,
+  so saving an old file re-encrypts it to your new key. age and rage
+  refuse to mix post-quantum and classic recipients in one file, so
+  `age-default-recipient' should contain only one kind.
+
+  If you can't move off classic keys yet, you can keep the warnings from
+  popping up with:
+
+  ┌────
+  │ (add-to-list 'warning-suppress-types '(age))
+  └────
+
+
+[age and post-quantum cryptography]
+<https://age-encryption.org/pq-warning>
+
 
 3 Example configuration
 ═══════════════════════

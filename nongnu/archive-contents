@@ -16,13 +16,13 @@
       (:authors ("Ozan Sener" . "ozan@ozansener.com"))
       (:commit . "b58731c3b0bbaac9d3ed8d5ae900063df5db090d"))])
  (age
-  . [(0 1 9) ((emacs (28 1))) "The Age Encryption Library" tar
+  . [(0 1 10) ((emacs (28 1))) "The Age Encryption Library" tar
      ((:url . "https://github.com/anticomputer/age.el")
       (:keywords "data")
       (:maintainer "Bas Alberts" . "bas@anti.computer")
       (:authors ("Daiki Ueno" . "ueno@unixuser.org")
 		("Bas Alberts" . "bas@anti.computer"))
-      (:commit . "e99165ef5274bc4512b8d77ba2ac208c59b5d456"))])
+      (:commit . "0d84bc2abe6372df1b009aa10417636bfda8b349"))])
  (aidermacs
   . [(1 13)
      ((emacs (26 1)) (transient (0 3 0)) (compat (30 0 2 0))
@@ -1672,7 +1672,7 @@
       (:authors ("David Christiansen" . "david@davidchristiansen.dk"))
       (:commit . "1edda80e2e32b72e77f4f16ae5b83c312c68ee95"))])
  (racket-mode
-  . [(1 0 20261128 0) ((emacs (25 1)) (compat (30 0 2 0)))
+  . [(1 0 20261210 0) ((emacs (25 1)) (compat (30 0 2 0)))
      "Racket editing, REPL, and more" tar
      ((:url . "https://www.racket-mode.com/")
       (:authors
