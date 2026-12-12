@@ -2508,13 +2508,13 @@
       (:authors ("Omar Antolín Camarena" . "omar@matem.unam.mx"))
       (:commit . "4ca773f20884ce49d142bd9f45da067edb415473"))])
  (org
-  . [(10 0 -1 0 20261209 1233) ((emacs (28 2)) (compat (31)))
+  . [(10 0 -1 0 20261211 1236) ((emacs (28 2)) (compat (31)))
      "Outline-based notes management and organizer" tar
      ((:url . "https://orgmode.org")
       (:keywords "outlines" "hypermedia" "calendar" "text")
       (:maintainer "Ihor Radchenko" . "yantar92@posteo.net")
       (:authors ("Carsten Dominik" . "carsten.dominik@gmail.com"))
-      (:commit . "546821a45b66736cebf8428934f51c396686be26"))])
+      (:commit . "7e2b99413700881584f26be4d2543f8eb963254b"))])
  (org-contacts
   . [(1 3 0 20260924 20) ((emacs (29 1)) (org (9 7)))
      "Contacts management system for Org mode" tar
@@ -2839,13 +2839,13 @@
       (:url . "https://elpa.gnu.org/packages/prefixed-core.html")
       (:commit . "61eee53583d5ab3680c2201ed4a1de48688aa7c7"))])
  (preview-auto
-  . [(0 5 0 0 20260708 0) ((emacs (29 3)) (auctex (14 0 5)))
+  . [(0 5 0 0 20261108 2) ((emacs (29 3)) (auctex (14 0 5)))
      "Automatic previews in AUCTeX" tar
      ((:url . "https://github.com/ultronozm/preview-auto.el")
       (:keywords "tex" "convenience")
       (:maintainer "Paul D. Nelson" . "nelson.paul.david@gmail.com")
       (:authors ("Paul D. Nelson" . "nelson.paul.david@gmail.com"))
-      (:commit . "a16168a7c9547d262589608b7757de0f83d0cff3"))])
+      (:commit . "e232a053aa1ad9d3398230b1fe67ba20d273eb97"))])
  (preview-tailor
   . [(0 2 1 0 20251201 82034) ((emacs (29 1)) (auctex (0)))
      "Tailor AUCTeX preview scale to monitor/text scale" tar
@@ -3632,7 +3632,7 @@
       (:authors ("Oleh Krehel" . "ohwoeowho@gmail.com"))
       (:commit . "c107480fca7e42737c51b2afaa33ac31e92a7290"))])
  (tmr
-  . [(1 4 0 0 20261016 3) ((emacs (29 1)))
+  . [(1 4 0 0 20261211 4) ((emacs (29 1)))
      "Set timers using a convenient notation" tar
      ((:url . "https://github.com/protesilaos/tmr")
       (:keywords "convenience" "timer")
@@ -3641,7 +3641,7 @@
 		("Damien Cassou" . "damien@cassou.me")
 		("Daniel Mendler" . "mail@daniel-mendler.de")
 		("Steven Allen" . "steven@stebalien.com"))
-      (:commit . "d0867636f6cd231e142b9550a73ad6ab0a1d095a"))])
+      (:commit . "b54ce6966470dd374bcf68ddc21c5f12b075b8a6"))])
  (tomelr
   . [(0 4 3 0 20220511 213722)
      ((emacs (26 3)) (map (3 2 1)) (seq (2 23)))
