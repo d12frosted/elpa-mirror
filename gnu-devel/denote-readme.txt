@@ -3117,9 +3117,13 @@ section 8.3.2
   arrangement, even if they have no knowledge of regular expressions.
   One thing to consider, for maximum effect, is to avoid using
   multi-word keywords as those can get hyphenated like the title and
-  will thus interfere with the above: either set the user option
-  `denote-allow-multi-word-keywords' to nil or simply insert single
-  words at the relevant prompts.
+  will thus interfere with the above: either alter the user option
+  `denote-file-name-slug-functions' ([User-defined sluggification of
+  file name components]), or simply insert single words at the relevant
+  prompts.
+
+
+[User-defined sluggification of file name components] See section 8.3
 
 
 8.5 Define a completely custom identifier scheme
@@ -8271,13 +8275,13 @@ section 22.14
         Kierin Bell, Kostas Andreadis, Kristoffer Balintona, Kyle Meyer,
         Laurent Gatto, Lucas Quintana, Maikol Solis, Marc Fargas, Marco
         Baringer, Matthew Batson, Matthew Lemon, Matthieu Muller, Matto
-        Fransen, Michael Korat, Noboru Ota (nobiot), Norwid Behrnd,
-        Octavian, Pavlo V. Lysov, Peter Prevos, Philip Kaludercic,
-        Ryota, Samuel W. Flint, Quiliro Ordóñez, Stephen R. Kifer,
-        Stefan Monnier, Stefan Thesing, Thibaut Benjamin, Tobias
-        Lidman-Strauss, Tomasz Hołubowicz, TomoeMami , Vedang Manerikar,
-        Wesley Harvey, Yann Dutrieux, Zhenxu Xu, alvmts, andsy10,
-        arsaber101, bplubell, bryanrinders, dulikiles, eum3l,
+        Fransen, Michael Korat, Morgan Perry, Noboru Ota (nobiot),
+        Norwid Behrnd, Octavian, Pavlo V. Lysov, Peter Prevos, Philip
+        Kaludercic, Ryota, Samuel W.  Flint, Quiliro Ordóñez, Stephen
+        R. Kifer, Stefan Monnier, Stefan Thesing, Thibaut Benjamin,
+        Tobias Lidman-Strauss, Tomasz Hołubowicz, TomoeMami , Vedang
+        Manerikar, Wesley Harvey, Yann Dutrieux, Zhenxu Xu, alvmts,
+        andsy10, arsaber101, bplubell, bryanrinders, dulikiles, eum3l,
         experimental-code-86, ezchi, gnuhack, gvalson, jarofromel,
         kimsaram32, leinfink (Henrik), l-o-l-h (Lincoln), mattyonweb,
         maxbrieiev, mentalisttraceur, nescias, pmenair, relict007,

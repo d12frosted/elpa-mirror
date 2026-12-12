@@ -27,11 +27,11 @@
       • `rgb' / `rgba'
       • `hsl' / `hsla'
       • `oklab' / `oklch'
-      • `@define-color' CSS-specific variables /(used only in gtk's CSS
-        files)/
+      • `@define-color' gtk's CSS-specific variables
       • `var()' CSS-specific variables
-    • LaTeX colors: `gray', `rbg', `RGB', `HTML'
+    • LaTeX colors: `gray', `rgb', `RGB', `HTML'
     • ANSI Shell color codes /(partially)/
+    • LSP's documentColor (via eglot)
   • Convert current color at point or in the current region to other
     formats such as hexadecimal or color names *(only available for some
     colors)* with mouse click support.
@@ -67,8 +67,9 @@
 
   • `colorful-allow-mouse-clicks (default: t)' If non-nil, allow using
     mouse buttons for change color.
-  • `colorful-use-prefix (default: nil)' If non-nil, use prefix for
-    preview color instead highlight them.
+  • `colorful-use-indicator (default: nil)' If non-nil, use prefix for
+    preview color instead highlight them.  If the value is `image', then
+    an image is used instead of a string.
 
         [!WARNING]
 
@@ -76,12 +77,12 @@
         box, this may interfere with colorful prefix, you can
         disable this setting 'css-fontify-colors' to nil
 
-  • `colorful-prefix-string (default: "●")' String to be used in
-    highlights.
-  • `colorful-prefix-alignment (default: 'left)' The position to put
-    prefix string.
-  • `colorful-extra-color-keyword-functions' List of functions to add
-    color highlighting to colorful-color-keywords.
+  • `colorful-indicator-string (default: "●")' String to be used as
+    indicator.
+  • `colorful-indicator-alignment (default: 'left)' The position to
+    place the indicator string.
+  • `colorful-color-functions' List of functions to add color
+    highlighting to colorful-color-keywords.
   • `colorful-exclude-colors (default: '("#define"))' List of keywords
     not to highlight.
   • `colorful-short-hex-conversions (default: t)' If non-nil, colorful
@@ -114,6 +115,8 @@
   • `colorfu-convert-and-copy-color' Convert color at point to another
     format and copy it to the kill ring.
   • `colorful-mode' Buffer-local minor mode.
+  • `colorful-lsp-mode' Buffer-local minor mode for highlighting LSP
+    server's documentColor colors.
   • `global-colorful-mode' Global minor mode.
 
 
@@ -129,15 +132,33 @@
 4 Setups and Guides
 ═══════════════════
 
-4.1 Enabling colors to specifics major-modes
+4.1 Enabling highlighting with LSP
+──────────────────────────────────
+
+  Starting v1.3.0, `colorful-mode' supports highlighting colors using
+  LSP's `textDocument/documentColor' via eglot (asynchronously), to
+  enable it turn on `colorful-lsp-mode' in a buffer with eglot enabled
+  and colorful-mode will use LSP highlighting when the current server
+  supports it, otherwise it will fallback to the default regexp
+  highlighting.
+
+  Also you can use hooks in `colorful-lsp-mode' to enable it when eglot
+  is used:
+
+  ┌────
+  │ (add-hook 'eglot-managed-mode-hook #'colorful-lsp-mode)
+  └────
+
+
+4.2 Enabling colors to specifics major-modes
 ────────────────────────────────────────────
 
   If you want to use CSS rgb() colors outside CSS-mode derived modes,
-  you can add them to the user-option
-  `colorful-extra-color-keyword-functions' in your configuration.
+  you can add them to the user-option `colorful-color-functions' in your
+  configuration.
 
   ┌────
-  │ (add-to-list 'colorful-extra-color-keyword-functions '(<<your-major-mode>> . colorful-add-rgb-colors))
+  │ (add-to-list 'colorful-color-functions '(<<your-major-mode>> . colorful-add-rgb-colors))
   └────
 
   This will add CSS's rgb highlighting to `<<your-major-mode>>' mode and
@@ -147,7 +168,7 @@
   major-mode (e.g. CSS's HSL and RGB together) you can use this format:
 
   ┌────
-  │ (add-to-list 'colorful-extra-color-keyword-functions '(<<your-major-mode>> . (colorful-add-rgb-colors colorful-add-hsl-colors)))
+  │ (add-to-list 'colorful-color-functions '(<<your-major-mode>> . (colorful-add-rgb-colors colorful-add-hsl-colors)))
   └────
 
   colorful provides extra functions out-the-box that enable additional
@@ -169,8 +190,7 @@
   • `colorful-add-ansi-shell-colors': Enable ANSI shell color codes
     highlighting.
 
-  (See: `colorful-extra-color-keyword-functions' user-option for more
-  details.)
+  (See: `colorful-color-functions' user-option for more details.)
 
 
 5 Usage and Installation
@@ -196,7 +216,7 @@
   │   ;; :diminish
   │   ;; :ensure t ; Optional
   │   :custom
-  │   (colorful-use-prefix t)
+  │   (colorful-use-indicator t)
   │   (colorful-only-strings 'only-prog)
   │   (css-fontify-colors nil)
   │   :config

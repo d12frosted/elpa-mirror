@@ -12,16 +12,16 @@ Note file format (TYYYYMMDDHHMMSS.org):
   this] are stripped from previews.  Org Mode format is recommended.
 
   && This is a private paragraph.  It is hidden from previews,
-  stitched views, and dynamic blocks.  Only visible when expanding
-  a note with TAB in the dashboard or editing the file directly.
+  stitched views, and dynamic blocks.  Press TAB in the dashboard
+  or open the note to see it.
 
   tag1/tag2/tag3
 
 The last non-empty line is always the tag line; everything above it
 (separated by a blank line) is content.  Multi-paragraph notes work,
 but they are discouraged and not considered to be in the spirit of
-TILES.  Paragraphs starting with && are private (hidden from all
-views except TAB expansion and direct editing).
+TILES.  Open a note or expand it with TAB to see its private
+paragraphs (those starting with &&).
 
 Features:
 - Atomic notes: one paragraph per file, no titles required
@@ -40,11 +40,11 @@ Features:
 - Stitched view: search results as flowing text
 - Quick capture via minibuffer (tiles-quick, tiles-yank)
 - Touch command to bump a note's timestamp (tiles-touch)
-- Private paragraphs: && prefix hides content from all views
-  except TAB expansion and direct file editing
+- Private paragraphs stay out of previews, keyword searches, stitched
+  views, dynamic blocks and Org exports while TILES is loaded
 - Focus mode: distraction-free editing with centered ~80-char
   body, (tiles-focus-mode, enabled by default)
-- Tag/keyword listing with occurrence counts, sorting, and keyword rename
+- Tag and keyword lists with counts, sorting and recoverable bulk rename
 - Tag-line fontification: tag line shown in red when editing notes
 - Unicode box-drawing dashboard separators (tiles-fancy-separators)
 - In-memory cache with mtime invalidation for fast repeated access
@@ -74,9 +74,10 @@ Global keybindings (under C-c m):
 Dashboard keybindings:
   n/p       - Navigate notes
   SPC       - Open editable preview split (updates on navigation)
-  RET       - Open note file
-  M-RET     - Open note file read-only
+  RET       - Open note read-only
+  M-RET     - Edit note
   TAB       - Toggle expanded view (private &&, keywords, stats)
+  ?         - Show all dashboard keys
   M-up/down - Reorder notes
   d         - Change note date/timestamp
   u         - Touch (update timestamp to now)
@@ -98,6 +99,11 @@ Dashboard keybindings:
   g         - Refresh
   G         - Rescan all notes from disk (tiles-rescan)
   q         - Quit
+
+Read-only note keybindings:
+  e         - Edit the note in place
+  m         - Toggle similar notes
+  q         - Return to the dashboard
 
 Capture keybindings:
   C-c C-c   - Save note (prompts for tags if missing)
@@ -136,8 +142,9 @@ Other commands (M-x):
   tiles-focus-mode  - Toggle distraction-free editing (~80-char centered)
   tiles-list-tags   - Browse all unique tags with occurrence counts
   tiles-list-keywords - Browse all unique keywords with occurrence counts
-  tiles-list-rename - Rename keyword under cursor across all notes (R in keyword list)
-  tiles-clear-cache - Force reload of all note data from disk
+  tiles-list-rename - Rename a tag or keyword across notes (R in either list)
+  tiles-recover-rename - Restore notes after an interrupted bulk rename
+  tiles-clear-cache - Clear the in-memory and saved note caches
   tiles-rescan      - Re-read every note and rebuild the indices (G)
   tiles-attach      - Attach a file to the note (a in the dashboard)
   tiles-attach-url  - Archive a web page with the note, not linking to it
@@ -166,6 +173,20 @@ Update blocks with C-c C-x C-u, insert with C-c C-x x.
 
 Changelog:
 
+  0.8   - Dashboard keys changed.  RET opens a note read-only, e edits
+          it in place and M-RET opens it directly for editing.  Press
+          ? for help.  Resizing preserves selection and expanded rows.
+          TILES resumes unfinished captures.  List selections match
+          exact tags and keywords, including multiword keywords.
+          Private paragraphs stay out of keyword searches and direct
+          Org exports, including asynchronous exports.
+          Bulk renames check for unsaved edits and locks before writing.
+          Run tiles-recover-rename after an interrupted bulk rename.
+          Failed moves roll back notes, attachments and web archives.
+          The saved cache is checksummed and shared across sessions.
+          Reuse rendered previews and avoid accumulating Org timers.
+          Fix dynamic block insertion, command autoloads and incomplete
+          web archive downloads and writes.
   0.7   - Attached files: tiles-attach (a in the dashboard) copies a
           file into the note's own folder in attach/, next to the
           notes; the files are listed below the note's tag line, open
@@ -213,7 +234,7 @@ Changelog:
           underline/strikethrough/code/verbatim; touch logic deduplicated.
   0.5.1 - Similar notes: press m in a read-only tile to list the top
           tiles-similar-count notes most similar to it (TF-IDF over
-          shared content tokens, bold *keywords* boosted). q closes
+          shared content tokens, bold *keywords* boosted).  q closes
           the read-only buffer.
   0.5   - Persistent on-disk cache (tiles-cache-file), reverse tag and
           keyword indices for O(matching) search and dashboard filter,

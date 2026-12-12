@@ -11,11 +11,11 @@ This manual, written by Protesilaos, describes the customization options
 for the Emacs package called `denote' (or `denote.el'), and provides
 every other piece of information pertinent to it.
 
-The documentation furnished herein corresponds to stable version 0.3.0,
-released on 2026-05-20.  Any reference to a newer feature which does not
+The documentation furnished herein corresponds to stable version 0.4.0,
+released on 2026-12-12.  Any reference to a newer feature which does not
 yet form part of the latest tagged commit, is explicitly marked as such.
 
-Current development target is 0.4.0-dev.
+Current development target is 0.5.0-dev.
 
 ⁃ Package name (GNU ELPA): `denote-sequence'
 ⁃ Official manual: <https://protesilaos.com/emacs/denote-sequence>

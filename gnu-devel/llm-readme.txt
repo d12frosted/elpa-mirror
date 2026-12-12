@@ -186,6 +186,10 @@
 3.5 GitHub Models
 ─────────────────
 
+  GitHub retired GitHub Models on 2026-08-09 (see [the announcement]),
+  so this provider no longer works and is obsolete.  The rest of this
+  section describes how it used to be set up.
+
   GitHub now has its own platform for interacting with AI models.  For a
   list of models check the [marketplace].  You can set it up with
   `make-llm-github', with the following parameters:
@@ -195,6 +199,9 @@
   • `:embedding-model', the embedding model, which can be better found
     [through a filter]a.
 
+
+[the announcement]
+<https://github.blog/changelog/2026-08-09-github-models-is-now-retired/>
 
 [marketplace] <https://github.com/marketplace/models>
 
