@@ -725,6 +725,13 @@
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
       (:commit . "0019a310e4a960dc8902213000bea7f738b16134"))])
+ (denote-data
+  . [(0 0 0) ((emacs (28 1)) (denote (4 3 0)))
+     "In-memory cache for Denote" tar
+     ((:url . "https://github.com/protesilaos/denote-data")
+      (:maintainer "Protesilaos" . "info@protesilaos.com")
+      (:authors ("Protesilaos" . "info@protesilaos.com"))
+      (:commit . "7723cdf99e24f419e4f65f95e1ba79d986961a50"))])
  (denote-journal
   . [(0 3 0) ((emacs (28 1)) (denote (4 0 0)))
      "Convenience functions for daily journaling with Denote" tar
@@ -1036,16 +1043,16 @@
       (:authors ("Protesilaos" . "info@protesilaos.com"))
       (:commit . "0682217085244de7b3e8aba81496abe4b70a61bd"))])
  (eglot
-  . [(1 26)
+  . [(1 27)
      ((emacs (26 3)) (eldoc (1 16 0)) (external-completion (0 1))
-      (flymake (1 4 8)) (jsonrpc (1 0 30)) (project (0 11 2))
-      (refactor (0 1 1)) (seq (2 23)) (xref (1 8 0)))
+      (flymake (1 4 8)) (jsonrpc (1 0 31)) (project (0 11 2))
+      (refactor (0 1 2)) (seq (2 23)) (xref (1 8 0)))
      "The Emacs Client for LSP servers" tar
      ((:url . "https://github.com/joaotavora/eglot")
       (:keywords "convenience" "languages")
       (:maintainer "João Távora" . "joaotavora@gmail.com")
       (:authors ("João Távora" . "joaotavora@gmail.com"))
-      (:commit . "02d438541daccf0a9829194601a871c9960dff6e"))])
+      (:commit . "78e8b9ccfe369079b1814985a44440f30845c647"))])
  (el-job
   . [(2 7 4) ((emacs (29 1)))
      "Contrived way to call a function using all CPU cores" tar
@@ -1117,11 +1124,11 @@
       (:url . "https://elpa.gnu.org/packages/emacs-lisp-intro-es.html")
       (:commit . "a2c2c167837cef08a1b8f86f5eb9864f93699300"))])
  (emacs-lisp-intro-nl
-  . [(1 0) nil "ELisp intro manual in NL" tar
+  . [(1 2) nil "ELisp intro manual in NL" tar
      ((:maintainer "Matto Fransen" . "matto@matto.nl")
       (:authors ("Matto Fransen" . "matto@matto.nl"))
       (:url . "https://elpa.gnu.org/packages/emacs-lisp-intro-nl.html")
-      (:commit . "411e06c432b3d75aff34e3821a13b20c3c4fb662"))])
+      (:commit . "deba3870117e7006d2cf3a7284659855fb7ab937"))])
  (embark
   . [(1 2) ((emacs (29 1)) (compat (30)))
      "Conveniently act on minibuffer completions" tar
@@ -1805,12 +1812,12 @@
       (:url . "https://elpa.gnu.org/packages/json-mode.html")
       (:commit . "2eb4b83db23e61fa2112688148aeedbacfc3c18e"))])
  (jsonrpc
-  . [(1 0 30) ((emacs (25 2))) "JSON-RPC library" tar
+  . [(1 0 31) ((emacs (25 2))) "JSON-RPC library" tar
      ((:keywords "processes" "languages" "extensions")
       (:maintainer "João Távora" . "joaotavora@gmail.com")
       (:authors ("João Távora" . "joaotavora@gmail.com"))
       (:url . "https://elpa.gnu.org/packages/jsonrpc.html")
-      (:commit . "434890b61eeee1eedbfb9560ca8572f917db3fa7"))])
+      (:commit . "fae4422057b1ef15b7f98bd54fba456962903b66"))])
  (jumpc
   . [(3 1) nil "jump to previous insertion points" tar
      ((:maintainer "Ivan Kanis" . "ivan@kanis.fr")
@@ -2871,13 +2878,13 @@
       (:authors ("Jose E. Marchesi" . "jemarch@gnu.org"))
       (:commit . "8d9b73870acdd0a282a5c2829b139a93a39366dc"))])
  (refactor
-  . [(0 1 1) ((emacs (26 3)) (eldoc (1 14 0)))
+  . [(0 1 2) ((emacs (26 3)) (eldoc (1 14 0)))
      "Language-agnostic refactoring interface" tar
      ((:keywords "convenience" "languages")
       (:maintainer "João Távora" . "joaotavora@gmail.com")
       (:authors ("João Távora" . "joaotavora@gmail.com"))
       (:url . "https://elpa.gnu.org/packages/refactor.html")
-      (:commit . "e8f81976d0f14f314e7b5241ac9d8b7b98385680"))])
+      (:commit . "0057f199b8adb0d7c842e815315ab4017d877636"))])
  (register-list
   . [(0 1) nil "Interactively list/edit registers" tar
      ((:keywords "register")

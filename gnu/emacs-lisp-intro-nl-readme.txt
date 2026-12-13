@@ -3,30 +3,30 @@
 
   Dutch translation of "An Introduction to Programming in Emacs Lisp"
 
-  This is work in progress.
 
-  It is currently based on the following revision of the English
-  document:
+1.1 Generate a PDF file
+───────────────────────
+
+  To generate a PDF from the texinfo file:
 
   ┌────
-  │ commit 57c5967828f0415604a393b244bd62be93262f30
-  │ Author: Paul Eggert <eggert@cs.ucla.edu>
-  │ Date:   Thu Jul 23 23:02:55 2026 -0700
-  │ 
-  │     current-time-list now defaults to nil
-  │     
-  │     Change the default value from current-time-list from t to nil.
-  │     This continues the transition that was begun in Emacs 29, so
-  │     that functions like current-time generate timestamps in the
-  │     more-efficient and more-consistent (TICKS . HZ) form.
-  │     * src/timefns.c: Default to false.
+  │ makeinfo --pdf --force emacs-lisp-intro-nl.texi
   └────
 
+  If you have cloned the Git repository, see the following.
 
-1.1 Method
-──────────
 
-1.1.1 Creating a po-file
+1.2 Created with `po4a'
+───────────────────────
+
+  The file `emacs-lisp-intro-nl.texi' is created using `po4a'.  The
+  translation is done via the `emacs-lisp-intro-nl.po' file.  `po4a' has
+  to be installed to generate the `emacs-lisp-intro-nl.texi from the
+  `emacs-lisp-intro-nl.po' file, or to generate a new
+  `emacs-lisp-intro-nl.po' file.
+
+
+1.2.1 Creating a po-file
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   The po-file is created with:
@@ -36,7 +36,7 @@
   └────
 
 
-1.1.2 Generate a texinfo file
+1.2.2 Generate a texinfo file
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   To generate a texinfo file from the po-file:
@@ -51,16 +51,6 @@
   └────
 
   This is what is in the Makefile, just run `make'.
-
-
-1.1.3 Generate a PDF file
-╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
-
-  To generate a PDF from the texinfo file:
-
-  ┌────
-  │ makeinfo -D 'EMACSVER x' --pdf emacs-lisp-intro-nl.texi
-  └────
 
   For more information about po-files, see:
   <https://box.matto.nl/translate-texinfo-files-using-po4a.html>

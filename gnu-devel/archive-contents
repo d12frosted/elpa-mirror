@@ -774,6 +774,13 @@
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
       (:commit . "8fe88a8fd0891d5783f3269674f0731f10303a90"))])
+ (denote-data
+  . [(0 0 0 0 20261212 14) ((emacs (28 1)) (denote (4 3 0)))
+     "In-memory cache for Denote" tar
+     ((:url . "https://github.com/protesilaos/denote-data")
+      (:maintainer "Protesilaos" . "info@protesilaos.com")
+      (:authors ("Protesilaos" . "info@protesilaos.com"))
+      (:commit . "1ba499b384b31a9d594564ba5db0255f0aec1483"))])
  (denote-journal
   . [(0 3 0 0 20261113 4) ((emacs (28 1)) (denote (4 0 0)))
      "Convenience functions for daily journaling with Denote" tar
@@ -1011,13 +1018,13 @@
       (:url . "https://elpa.gnu.org/packages/docbook.html")
       (:commit . "9b7c2dbae38b523442f7c1155bc4e3db16a0c49f"))])
  (doric-themes
-  . [(1 4 0 0 20261025 0) ((emacs (29 1)))
+  . [(1 4 0 0 20261212 5) ((emacs (29 1)))
      "Highly legible minimalist themes with precise typography" tar
      ((:url . "https://github.com/protesilaos/doric-themes")
       (:keywords "faces" "theme" "accessibility")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "49e0490e61c6f35d68e485f37636676de1dc2ed0"))])
+      (:commit . "4bb9380535da564a3f8209f568075e4c46d41866"))])
  (drepl
   . [(0 4 0 20260715 8) ((emacs (29 1)) (comint-mime (0 7)))
      "REPL protocol for the dumb terminal" tar
@@ -1100,16 +1107,16 @@
       (:authors ("Protesilaos" . "info@protesilaos.com"))
       (:commit . "0682217085244de7b3e8aba81496abe4b70a61bd"))])
  (eglot
-  . [(1 26 0 20261115 9)
+  . [(1 27 0 20261212 1)
      ((emacs (26 3)) (eldoc (1 16 0)) (external-completion (0 1))
-      (flymake (1 4 8)) (jsonrpc (1 0 30)) (project (0 11 2))
-      (refactor (0 1 1)) (seq (2 23)) (xref (1 8 0)))
+      (flymake (1 4 8)) (jsonrpc (1 0 31)) (project (0 11 2))
+      (refactor (0 1 2)) (seq (2 23)) (xref (1 8 0)))
      "The Emacs Client for LSP servers" tar
      ((:url . "https://github.com/joaotavora/eglot")
       (:keywords "convenience" "languages")
       (:maintainer "João Távora" . "joaotavora@gmail.com")
       (:authors ("João Távora" . "joaotavora@gmail.com"))
-      (:commit . "914e1be467ae466e9e1d12014e402bde136d8f1c"))])
+      (:commit . "93fd5a4af1bcb103be767825f978e990106ed5fa"))])
  (el-job
   . [(2 7 4 0 20260306 64315) ((emacs (29 1)))
      "Contrived way to call a function using all CPU cores" tar
@@ -1184,11 +1191,11 @@
       (:url . "https://elpa.gnu.org/packages/emacs-lisp-intro-es.html")
       (:commit . "a2c2c167837cef08a1b8f86f5eb9864f93699300"))])
  (emacs-lisp-intro-nl
-  . [(1 0 0 20261210 0) nil "ELisp intro manual in NL" tar
+  . [(1 2 0 20261212 0) nil "ELisp intro manual in NL" tar
      ((:maintainer "Matto Fransen" . "matto@matto.nl")
       (:authors ("Matto Fransen" . "matto@matto.nl"))
       (:url . "https://elpa.gnu.org/packages/emacs-lisp-intro-nl.html")
-      (:commit . "411e06c432b3d75aff34e3821a13b20c3c4fb662"))])
+      (:commit . "deba3870117e7006d2cf3a7284659855fb7ab937"))])
  (embark
   . [(1 2 0 20260812 23) ((emacs (29 1)) (compat (31)))
      "Conveniently act on minibuffer completions" tar
@@ -1387,14 +1394,14 @@
       (:url . "https://elpa.gnu.org/packages/flylisp.html")
       (:commit . "7295025f4c0571013142dfb9cc1a893fff79904b"))])
  (flymake
-  . [(1 4 8 0 20261123 1)
+  . [(1 4 8 0 20261212 2)
      ((emacs (26 1)) (eldoc (1 14 0)) (project (0 11 1)))
      "A universal on-the-fly syntax checker" tar
      ((:keywords "c" "languages" "tools")
       (:maintainer "Spencer Baugh" . "sbaugh@janestreet.com")
       (:authors ("Pavel Kobyakov" . "pk_at_work@yahoo.com"))
       (:url . "https://elpa.gnu.org/packages/flymake.html")
-      (:commit . "5c48bd78bdb5666553372b8cebbd7b85170fbca8"))])
+      (:commit . "93fd5a4af1bcb103be767825f978e990106ed5fa"))])
  (flymake-clippy
   . [(1 1 0 0 20250323 141048) ((emacs (27)))
      "Flymake backend for Clippy" tar
@@ -1919,12 +1926,12 @@
       (:url . "https://elpa.gnu.org/packages/json-mode.html")
       (:commit . "2eb4b83db23e61fa2112688148aeedbacfc3c18e"))])
  (jsonrpc
-  . [(1 0 30 0 20261128 5) ((emacs (25 2))) "JSON-RPC library" tar
+  . [(1 0 31 0 20261212 0) ((emacs (25 2))) "JSON-RPC library" tar
      ((:keywords "processes" "languages" "extensions")
       (:maintainer "João Távora" . "joaotavora@gmail.com")
       (:authors ("João Távora" . "joaotavora@gmail.com"))
       (:url . "https://elpa.gnu.org/packages/jsonrpc.html")
-      (:commit . "c2d0638e4277d9de067133ab55594ec90f026857"))])
+      (:commit . "93fd5a4af1bcb103be767825f978e990106ed5fa"))])
  (jumpc
   . [(3 1 0 20231015 14814) nil "jump to previous insertion points"
      tar
@@ -2299,13 +2306,13 @@
       (:maintainer "Nicolas P. Rougier" . "Nicolas.Rougier@inria.fr")
       (:commit . "dc0bd20750f34340448ba1c7be4ed2b62af0f78c"))])
  (modus-themes
-  . [(5 3 0 0 20261212 77) ((emacs (28 1)))
+  . [(5 3 0 0 20261212 78) ((emacs (28 1)))
      "Elegant, highly legible and customizable themes" tar
      ((:url . "https://github.com/protesilaos/modus-themes")
       (:keywords "faces" "theme" "accessibility")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "e5f83cb524e0d7ac06bee86d5b4e8d80fd962097"))])
+      (:commit . "8ef41024a65116d12677a3077901d895cbd210da"))])
  (modus-vague
   . [(0 2 4 0 20261110 2) ((emacs (30 1)) (modus-themes (5 3 0)))
      "Emacs port of the popular vague theme" tar
@@ -3080,13 +3087,13 @@
       (:authors ("Jose E. Marchesi" . "jemarch@gnu.org"))
       (:commit . "504e07da054afd584b205d5e18bd6cbe24707f83"))])
  (refactor
-  . [(0 1 1 0 20261030 0) ((emacs (26 3)) (eldoc (1 14 0)))
+  . [(0 1 2 0 20261212 0) ((emacs (26 3)) (eldoc (1 14 0)))
      "Language-agnostic refactoring interface" tar
      ((:keywords "convenience" "languages")
       (:maintainer "João Távora" . "joaotavora@gmail.com")
       (:authors ("João Távora" . "joaotavora@gmail.com"))
       (:url . "https://elpa.gnu.org/packages/refactor.html")
-      (:commit . "47557cebb4f84553afc43b25c45c912e8b6e14b4"))])
+      (:commit . "93fd5a4af1bcb103be767825f978e990106ed5fa"))])
  (register-list
   . [(0 1 0 20250213 102055) nil "Interactively list/edit registers"
      tar
