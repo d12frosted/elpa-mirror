@@ -2,10 +2,10 @@
  • Building package flex-compile
 From https://github.com/plandes/flex-compile
 Updating /mnt/store/melpa/working/flex-compile/
-Checking out 47f0bbcd24fe63a9c5c8c5c12e188ad3df8d1a41
+Checking out 23b3e81459bc6ea86146ec18dae718390e13e049
 Copying files (->) and directories (=>)
   from /mnt/store/melpa/working/flex-compile/
-  to /tmp/flex-compile-fU6r0X/flex-compile-20261030.2142/
+  to /tmp/flex-compile-TJtyoM/flex-compile-20261213.29/
     flex-compile-base.el -> flex-compile-base.el
     flex-compile-choice-program.el -> flex-compile-choice-program.el
     flex-compile-cli.el -> flex-compile-cli.el
@@ -16,6 +16,7 @@ Copying files (->) and directories (=>)
     flex-compile-lisp.el -> flex-compile-lisp.el
     flex-compile-make.el -> flex-compile-make.el
     flex-compile-manage.el -> flex-compile-manage.el
+    flex-compile-markdown-export.el -> flex-compile-markdown-export.el
     flex-compile-org-export.el -> flex-compile-org-export.el
     flex-compile-python.el -> flex-compile-python.el
     flex-compile-repl.el -> flex-compile-repl.el
@@ -25,26 +26,27 @@ Copying files (->) and directories (=>)
     flex-compile-xml-validate.el -> flex-compile-xml-validate.el
     flex-compile.el -> flex-compile.el
     flex-compiler.el -> flex-compiler.el
-Created flex-compile-20261030.2142.tar containing:
-  flex-compile-20261030.2142/
-  flex-compile-20261030.2142/flex-compile-base.el
-  flex-compile-20261030.2142/flex-compile-choice-program.el
-  flex-compile-20261030.2142/flex-compile-cli.el
-  flex-compile-20261030.2142/flex-compile-clojure.el
-  flex-compile-20261030.2142/flex-compile-command.el
-  flex-compile-20261030.2142/flex-compile-config.el
-  flex-compile-20261030.2142/flex-compile-ess.el
-  flex-compile-20261030.2142/flex-compile-lisp.el
-  flex-compile-20261030.2142/flex-compile-make.el
-  flex-compile-20261030.2142/flex-compile-manage.el
-  flex-compile-20261030.2142/flex-compile-org-export.el
-  flex-compile-20261030.2142/flex-compile-pkg.el
-  flex-compile-20261030.2142/flex-compile-python.el
-  flex-compile-20261030.2142/flex-compile-repl.el
-  flex-compile-20261030.2142/flex-compile-script.el
-  flex-compile-20261030.2142/flex-compile-shell.el
-  flex-compile-20261030.2142/flex-compile-single-buffer.el
-  flex-compile-20261030.2142/flex-compile-xml-validate.el
-  flex-compile-20261030.2142/flex-compile.el
-  flex-compile-20261030.2142/flex-compiler.el
-Built flex-compile in 5.581s, finished at 2026-12-12T21:54:30+0000
+Created flex-compile-20261213.29.tar containing:
+  flex-compile-20261213.29/
+  flex-compile-20261213.29/flex-compile-base.el
+  flex-compile-20261213.29/flex-compile-choice-program.el
+  flex-compile-20261213.29/flex-compile-cli.el
+  flex-compile-20261213.29/flex-compile-clojure.el
+  flex-compile-20261213.29/flex-compile-command.el
+  flex-compile-20261213.29/flex-compile-config.el
+  flex-compile-20261213.29/flex-compile-ess.el
+  flex-compile-20261213.29/flex-compile-lisp.el
+  flex-compile-20261213.29/flex-compile-make.el
+  flex-compile-20261213.29/flex-compile-manage.el
+  flex-compile-20261213.29/flex-compile-markdown-export.el
+  flex-compile-20261213.29/flex-compile-org-export.el
+  flex-compile-20261213.29/flex-compile-pkg.el
+  flex-compile-20261213.29/flex-compile-python.el
+  flex-compile-20261213.29/flex-compile-repl.el
+  flex-compile-20261213.29/flex-compile-script.el
+  flex-compile-20261213.29/flex-compile-shell.el
+  flex-compile-20261213.29/flex-compile-single-buffer.el
+  flex-compile-20261213.29/flex-compile-xml-validate.el
+  flex-compile-20261213.29/flex-compile.el
+  flex-compile-20261213.29/flex-compiler.el
+Built flex-compile in 5.935s, finished at 2026-12-13T01:59:07+0000
