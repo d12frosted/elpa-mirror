@@ -1101,7 +1101,7 @@
       (:url . "https://elpa.gnu.org/packages/elisp-benchmarks.html")
       (:commit . "1a3d97954957a95a179806e0d49ca6d178b097af"))])
  (ellama
-  . [(1 34 2)
+  . [(1 35 0)
      ((emacs (28 1)) (llm (0 33 0)) (plz (0 8)) (transient (0 7))
       (compat (29 1)) (yaml (1 2 3)))
      "Tool for interacting with LLMs" tar
@@ -1109,7 +1109,7 @@
       (:keywords "help" "local" "tools")
       (:maintainer "Sergey Kostyaev" . "sskostyaev@gmail.com")
       (:authors ("Sergey Kostyaev" . "sskostyaev@gmail.com"))
-      (:commit . "4593cf7502e3c01a602b7daa49d512fb55eb5aa3"))])
+      (:commit . "e541503403092bef3c4e2b7dca3c09a3cdf50981"))])
  (emacs-gc-stats
   . [(1 4 2) ((emacs (25 1))) "Collect Emacs GC statistics" tar
      ((:url . "https://git.sr.ht/~yantar92/emacs-gc-stats")
@@ -2103,12 +2103,13 @@
       (:url . "https://elpa.gnu.org/packages/metar.html")
       (:commit . "623639e7d6912c4d71dc8f0aea5ad1e9ede41cf8"))])
  (midi-kbd
-  . [(0 2) ((emacs (25))) "Create keyboard events from Midi input" tar
+  . [(0 27) ((emacs (25))) "Create keyboard events from Midi input"
+     tar
      ((:keywords "convenience" "hardware" "multimedia")
       (:maintainer "David Kastrup" . "dak@gnu.org")
       (:authors ("David Kastrup" . "dak@gnu.org"))
       (:url . "https://elpa.gnu.org/packages/midi-kbd.html")
-      (:commit . "d23eea421486cf94e0282ac0cc43fd9700174c77"))])
+      (:commit . "f4c01625c20158694444047a66fbac421e58d30c"))])
  (mines
   . [(1 6) ((emacs (24 4)) (cl-lib (0 5))) "Minesweeper game" tar
      ((:url . "https://github.com/calancha/Minesweeper")

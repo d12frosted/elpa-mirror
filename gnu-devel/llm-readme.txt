@@ -153,7 +153,16 @@
      the provider.  This is also defaulted to "unset".
 
 
-3.3 OpenRouter
+3.3 Open AI Response API Compatible
+───────────────────────────────────
+
+  Open AI's preferred API is the newer Responses API.  Some APIs are
+  compatible with this version of the Open AI API.  You can set it up
+  just like the Open AI Compatible one, with
+  `make-llm-openai-responses-api-compatible' method.
+
+
+3.4 OpenRouter
 ──────────────
 
   [OpenRouter] is a popular router for different models with an Open AI
@@ -169,7 +178,7 @@
 [OpenRouter] <https://openrouter.ai/>
 
 
-3.4 Azure's Open AI
+3.5 Azure's Open AI
 ───────────────────
 
   Microsoft Azure has an Open AI integration, although it doesn't
@@ -183,7 +192,7 @@
     Azure.
 
 
-3.5 GitHub Models
+3.6 GitHub Models
 ─────────────────
 
   GitHub retired GitHub Models on 2026-08-09 (see [the announcement]),
@@ -209,7 +218,7 @@
 <https://github.com/marketplace?type=models&task=Embeddings>
 
 
-3.6 Gemini (not via Google Cloud)
+3.7 Gemini (not via Google Cloud)
 ─────────────────────────────────
 
   This is Google's AI model.  You can get an API key via their [page on
@@ -227,7 +236,7 @@
 [list] <https://ai.google.dev/models>
 
 
-3.7 Vertex (Gemini via Google Cloud)
+3.8 Vertex (Gemini via Google Cloud)
 ────────────────────────────────────
 
   This is mostly for those who want to use Google Cloud specifically,
@@ -265,7 +274,7 @@
 <https://cloud.google.com/vertex-ai/docs/generative-ai/embeddings/get-text-embeddings#supported_models>
 
 
-3.8 Claude
+3.9 Claude
 ──────────
 
   [Claude] is Anthropic's large language model.  It does not support
@@ -282,8 +291,8 @@
 [Claude models] <https://docs.anthropic.com/claude/docs/models-overview>
 
 
-3.9 Ollama
-──────────
+3.10 Ollama
+───────────
 
   [Ollama] is a way to run large language models locally. There are
   [many different models] you can use with it, and some of them [support
@@ -310,7 +319,7 @@
 [some models] <https://ollama.com/search?q=&c=embedding>
 
 
-3.10 Ollama (authed)
+3.11 Ollama (authed)
 ────────────────────
 
   This is a variant of the Ollama provider, which is set up with the
@@ -320,7 +329,7 @@
   The key is used to send a standard `Authentication' header.
 
 
-3.11 Deepseek
+3.12 Deepseek
 ─────────────
 
   [Deepseek] is a company offers both reasoning and chat high-quality
@@ -339,7 +348,7 @@
 [model list.] <https://api-docs.deepseek.com/quick_start/pricing>
 
 
-3.12 GPT4All
+3.13 GPT4All
 ────────────
 
   [GPT4All] is a way to run large language models locally.  To use it
@@ -359,7 +368,7 @@
 [GPT4All] <https://gpt4all.io/index.html>
 
 
-3.13 llama.cpp
+3.14 llama.cpp
 ──────────────
 
   [llama.cpp] is a way to run large language models locally.  To use it
@@ -378,7 +387,7 @@
 [llama.cpp] <https://github.com/ggerganov/llama.cpp>
 
 
-3.14 Fake
+3.15 Fake
 ─────────
 
   This is a client that makes no call, but it just there for testing and

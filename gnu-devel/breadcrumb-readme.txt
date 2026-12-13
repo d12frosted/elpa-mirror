@@ -12,10 +12,11 @@ functions within multiple C++ nested namespaces).
 
 To use this library:
 
-* `M-x breadcrumb-mode` is a global mode.  Will try to turn itself
-  on conservatively and only if there's a project.
+* `M-x breadcrumb-mode` is a global mode.  Shows breadcrumbs in the
+  header line.  Will try to turn itself on conservatively and only
+  if there's a project.
 
-* `M-x breadcrumb-local-mode` is a buffer-local minor mode, if you
+* `M-x breadcrumb-local-mode` is the buffer-local version, if you
    don't want the default heuristics for turning it on everywhere.
 
 * Manually put the mode-line constructs
