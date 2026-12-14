@@ -1391,13 +1391,13 @@
       (:authors ("Jason R. Blevins" . "jblevins@xbeta.org"))
       (:commit . "6a3ba88f18e0b3d4a736e2490d795a9b03967d85"))])
  (markdown-ts-appear
-  . [(0 4 2 0 20261211 0) ((emacs (31 1)))
+  . [(0 4 2 0 20261213 1) ((emacs (31 1)))
      "Reveal Markdown source at point" tar
      ((:url . "https://github.com/Thysrael/markdown-ts-appear")
       (:keywords "text" "convenience")
       (:maintainer "Thysrael" . "thysrael@163.com")
       (:authors ("Thysrael" . "thysrael@163.com"))
-      (:commit . "61c31361e13d93ba280a297ff899ef7cc8b15ec0"))])
+      (:commit . "d9bf8c6f12094a1574d831cc613c75a6ae7d57db"))])
  (mastodon
   . [(2 1 9 0 20261129 85)
      ((emacs (29 1)) (compat (31)) (persist (0 8)) (tp (0 8)))
@@ -1755,12 +1755,12 @@
       (:authors ("Bozhidar Batsov" . "bozhidar@batsov.dev"))
       (:commit . "00eec4c06afd6fef0eabc3c2b48d8fecb079f609"))])
  (proof-general
-  . [(4 6 -4 0 20261201 450) ((emacs (25 2)))
+  . [(4 6 -4 0 20261213 455) ((emacs (25 2)))
      "A generic Emacs interface for proof assistants" tar
      ((:url . "https://proofgeneral.github.io/")
       (:maintainer nil
 		   . "proof-general-maintainers@groupes.renater.fr")
-      (:commit . "a371c1f18045fd1a56c2df5c6a20fc031c10b805"))])
+      (:commit . "cce95896bcf47187f6de75dc2ddb6c2c67ef8f61"))])
  (prop-menu
   . [(0 1 2 0 20150728 51803) ((emacs (24 3)) (cl-lib (0 5)))
      "Create and display a context menu based on text and overlay properties"

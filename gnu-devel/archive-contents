@@ -173,13 +173,13 @@
       (:authors ("John Wiegley" . "jwiegley@gmail.com"))
       (:commit . "93be69563f6f25ee48977878110de3912b1d6d72"))])
  (auctex
-  . [(14 2 0 0 20261211 56) ((emacs (28 1)))
+  . [(14 2 1 0 20261213 0) ((emacs (28 1)))
      "Integrated environment for *TeX*" tar
      ((:url . "https://www.gnu.org/software/auctex/")
       (:keywords "tex" "latex" "texinfo" "context" "doctex"
 		 "preview-latex")
       (:maintainer nil . "auctex-devel@gnu.org")
-      (:commit . "e4cdc2798eb6e9ddfb9397d8753775a6c89ea12f"))])
+      (:commit . "ec9e1a549cfedfad2e94047dbc90f24e2097d96a"))])
  (auctex-cont-latexmk
   . [(0 3 0 20261024 11) ((emacs (29 3)) (auctex (14 0 5)))
      "run latexmk continuously, report errors via Flymake" tar
@@ -1184,12 +1184,12 @@
       (:authors ("Ihor Radchenko" . "yantar92@posteo.net"))
       (:commit . "05d669e123f411c9582f99a9a6182efa43d01a6b"))])
  (emacs-lisp-intro-es
-  . [(1 0 1 0 20261212 1) nil "ELisp intro manual in Spanish" tar
+  . [(1 0 2 0 20261213 0) nil "ELisp intro manual in Spanish" tar
      ((:keywords "manual" "translation" "spanish" "español")
       (:maintainer "David Arroyo Menéndez" . "davidam@gmail.com")
       (:authors ("David Arroyo Menéndez" . "davidam@gmail.com"))
       (:url . "https://elpa.gnu.org/packages/emacs-lisp-intro-es.html")
-      (:commit . "10fb91672329664b0914ca26795c03deeb3e93d9"))])
+      (:commit . "a4e8a401e8380f41f49b83b5ca34ff384b26f81a"))])
  (emacs-lisp-intro-nl
   . [(1 2 0 20261212 0) nil "ELisp intro manual in NL" tar
      ((:maintainer "Matto Fransen" . "matto@matto.nl")
@@ -1940,14 +1940,14 @@
       (:url . "https://elpa.gnu.org/packages/jumpc.html")
       (:commit . "ab83a2a5416f83405361e25df8cbd8aab35cb8b3"))])
  (key-game
-  . [(1 2 0 0 20261209 5) ((emacs (25 1)) (compat (29)))
+  . [(1 2 0 0 20261213 8) ((emacs (25 1)) (compat (29)))
      "Create key-based tutorial games" tar
      ((:url . "https://codeberg.org/strawburster/key-game.git")
       (:keywords "games")
       (:maintainer "Amy Pillow" . "amypillow@lavache.com")
       (:authors ("Amy Pillow" . "amypillow@lavache.com")
 		("Stefan Monnier" . "monnier@iro.umontreal.ca"))
-      (:commit . "e90d5199d343683942a49cc7098ecc39bd1bd1b7"))])
+      (:commit . "e0af2ecae3c9f5d883ebad3d3c7eb36a492d1810"))])
  (keymap-popup
   . [(0 4 5 0 20261005 0) ((emacs (29 1)))
      "Described keymaps with popup help" tar
@@ -2163,7 +2163,7 @@
       (:url . "https://elpa.gnu.org/packages/map.html")
       (:commit . "1b2a8de314ae7d6cc530884f272e95f64b93e81b"))])
  (marginalia
-  . [(2 13 0 20261010 1) ((emacs (29 1)) (compat (31)))
+  . [(2 13 0 20261213 6) ((emacs (29 1)) (compat (31)))
      "Enrich existing commands with completion annotations" tar
      ((:url . "https://github.com/minad/marginalia")
       (:keywords "docs" "help" "matching" "completion")
@@ -2171,7 +2171,7 @@
 		   ("Daniel Mendler" . "mail@daniel-mendler.de"))
       (:authors ("Omar Antolín Camarena" . "omar@matem.unam.mx")
 		("Daniel Mendler" . "mail@daniel-mendler.de"))
-      (:commit . "381af583d2530796b9955ff2fe0cba3ad3119943"))])
+      (:commit . "9b4e59268028a1e1355d645a5231e427d7fc58f9"))])
  (markchars
   . [(0 2 2 0 20221221 80510) nil
      "Mark chars fitting certain characteristics" tar
@@ -2515,13 +2515,13 @@
       (:authors ("Omar Antolín Camarena" . "omar@matem.unam.mx"))
       (:commit . "4ca773f20884ce49d142bd9f45da067edb415473"))])
  (org
-  . [(10 0 -1 0 20261211 1236) ((emacs (28 2)) (compat (31)))
+  . [(10 0 -1 0 20261213 1237) ((emacs (28 2)) (compat (31)))
      "Outline-based notes management and organizer" tar
      ((:url . "https://orgmode.org")
       (:keywords "outlines" "hypermedia" "calendar" "text")
       (:maintainer "Ihor Radchenko" . "yantar92@posteo.net")
       (:authors ("Carsten Dominik" . "carsten.dominik@gmail.com"))
-      (:commit . "7e2b99413700881584f26be4d2543f8eb963254b"))])
+      (:commit . "8bf91b1cf67ff69212cd79b7710b7facb08c16f1"))])
  (org-contacts
   . [(1 3 0 20260924 20) ((emacs (29 1)) (org (9 7)))
      "Contacts management system for Org mode" tar
