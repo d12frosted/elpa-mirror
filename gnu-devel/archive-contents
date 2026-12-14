@@ -775,12 +775,12 @@
       (:authors ("Protesilaos" . "info@protesilaos.com"))
       (:commit . "8fe88a8fd0891d5783f3269674f0731f10303a90"))])
  (denote-data
-  . [(0 0 0 0 20261212 14) ((emacs (28 1)) (denote (4 3 0)))
+  . [(0 0 0 0 20261214 15) ((emacs (28 1)) (denote (4 3 0)))
      "In-memory cache for Denote" tar
      ((:url . "https://github.com/protesilaos/denote-data")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "1ba499b384b31a9d594564ba5db0255f0aec1483"))])
+      (:commit . "d02a321febe0f851d8f626039a5af2097c6db32d"))])
  (denote-journal
   . [(0 3 0 0 20261113 4) ((emacs (28 1)) (denote (4 0 0)))
      "Convenience functions for daily journaling with Denote" tar
@@ -1090,14 +1090,14 @@
       (:authors ("Markus Triska" . "triska@metalevel.at"))
       (:commit . "2356aa9634361a54c312e4a537199e671f1bc47a"))])
  (eev
-  . [(20260903 0 20260921 4) ((emacs (25 1)))
+  . [(20261214 0 20261214 0) ((emacs (25 1)))
      "Support for e-scripts (eepitch blocks, elisp hyperlinks, etc)"
      tar
      ((:url . "http://anggtwu.net/#eev")
       (:keywords "lisp" "e-scripts")
       (:maintainer "Eduardo Ochs" . "eduardoochs@gmail.com")
       (:authors ("Eduardo Ochs" . "eduardoochs@gmail.com"))
-      (:commit . "4850e9c7a465684a0fdb79a6be83055e0ef9537b"))])
+      (:commit . "99f4aaac913afa786e5aee20713662bb55e5f9f8"))])
  (ef-themes
   . [(2 3 0 0 20261118 0) ((emacs (28 1)) (modus-themes (5 0 0)))
      "Colorful and legible themes" tar
@@ -2306,13 +2306,13 @@
       (:maintainer "Nicolas P. Rougier" . "Nicolas.Rougier@inria.fr")
       (:commit . "dc0bd20750f34340448ba1c7be4ed2b62af0f78c"))])
  (modus-themes
-  . [(5 3 0 0 20261212 78) ((emacs (28 1)))
+  . [(5 3 0 0 20261214 79) ((emacs (28 1)))
      "Elegant, highly legible and customizable themes" tar
      ((:url . "https://github.com/protesilaos/modus-themes")
       (:keywords "faces" "theme" "accessibility")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "8ef41024a65116d12677a3077901d895cbd210da"))])
+      (:commit . "eecc900a7ccb174d9b1eea0af94f8b0da186882d"))])
  (modus-vague
   . [(0 2 4 0 20261110 2) ((emacs (30 1)) (modus-themes (5 3 0)))
      "Emacs port of the popular vague theme" tar

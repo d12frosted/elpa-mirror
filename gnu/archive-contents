@@ -1026,14 +1026,14 @@
       (:authors ("Markus Triska" . "triska@metalevel.at"))
       (:commit . "ea8710335eec483b576c7a800c92b8fd214aa6dd"))])
  (eev
-  . [(20260903) ((emacs (25 1)))
+  . [(20261214) ((emacs (25 1)))
      "Support for e-scripts (eepitch blocks, elisp hyperlinks, etc)"
      tar
      ((:url . "http://anggtwu.net/#eev")
       (:keywords "lisp" "e-scripts")
       (:maintainer "Eduardo Ochs" . "eduardoochs@gmail.com")
       (:authors ("Eduardo Ochs" . "eduardoochs@gmail.com"))
-      (:commit . "9aa4aca967ea30262b50a9510b1bcd0dc400e1b5"))])
+      (:commit . "99f4aaac913afa786e5aee20713662bb55e5f9f8"))])
  (ef-themes
   . [(2 3 0) ((emacs (28 1)) (modus-themes (5 0 0)))
      "Colorful and legible themes" tar
