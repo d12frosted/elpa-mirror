@@ -546,12 +546,12 @@
       (:authors ("Tim Vaughan" . "plugd@thelambdalab.xyz"))
       (:commit . "d799c467a1f35934f96d33960d638ddf796f01ba"))])
  (elspell
-  . [(0 0 20261124 19) ((emacs (28 1)) (compat (31 1)))
+  . [(0 1 0 20261214 0) ((emacs (28 1)) (compat (31 1)))
      "Hunspell-compatible spell checker" tar
      ((:url . "https://github.com/astoff/elspell") (:keywords "text")
       (:maintainer "Augusto Stoffel" . "arstoffel@gmail.com")
       (:authors ("Augusto Stoffel" . "arstoffel@gmail.com"))
-      (:commit . "69d3d796b68e2e0001904cab7137f02dd1a8be05"))])
+      (:commit . "cc5175dbb77dacd1f63b48f1f74f7b3985a64f7c"))])
  (emacsql
   . [(4 4 2 0 20261001 0) ((emacs (28 1)))
      "High-level SQL database front-end" tar

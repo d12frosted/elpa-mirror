@@ -389,13 +389,13 @@
       (:authors ("Artur Malabarba" . "emacs@endlessparentheses.com"))
       (:commit . "3eaaa92f981e034da6ea874420238a1b5058cce6"))])
  (buildbot
-  . [(0 0 1 0 20261122 1) ((emacs (28))) "A Buildbot client for emacs"
+  . [(0 0 1 0 20261214 2) ((emacs (28))) "A Buildbot client for emacs"
      tar
      ((:url . "https://g.ypei.me/buildbot.el.git")
       (:keywords "buildbot" "continuous integration")
       (:maintainer "Yuchen Pei" . "id@ypei.org")
       (:authors ("Yuchen Pei" . "id@ypei.org"))
-      (:commit . "fb0660ee2e8223be1bbedb591ea1ffa27eedd74d"))])
+      (:commit . "bcfb7f6a5881b4d538b3f2e9c135e437bdd24cce"))])
  (calibre
   . [(1 5 2 0 20260313 14906) ((emacs (27 1)) (compat (29 1 4 1)))
      "Interact with Calibre libraries from Emacs" tar
@@ -1728,7 +1728,7 @@
       (:authors ("Oleh Krehel" . "ohwoeowho@gmail.com"))
       (:commit . "84a9db01eff1fcc52ad054c5ad3c22316739573f"))])
  (hyperbole
-  . [(9 3 4 0 20261209 0) ((emacs (28)))
+  . [(9 3 4 0 20261213 1) ((emacs (28)))
      "GNU Hyperbole: The Everyday Hypertextual Information Manager"
      tar
      ((:url . "http://www.gnu.org/software/hyperbole")
@@ -1738,7 +1738,7 @@
       (:maintainer ("Robert Weiner" . "rsw@gnu.org")
 		   ("Mats Lidell" . "matsl@gnu.org"))
       (:authors ("Robert Weiner" . "rsw@gnu.org"))
-      (:commit . "75c7beec3b97d311e59257f49292ec160eae24a2"))])
+      (:commit . "9504707ada97d2519607ec7b1c5b5d8b006277f6"))])
  (ibuffer-sidebar
   . [(1 0 0 0 20260718 2) ((emacs (29 1))) "Sidebar for `ibuffer'" tar
      ((:url . "https://github.com/jojojames/ibuffer-sidebar")
@@ -2515,13 +2515,13 @@
       (:authors ("Omar Antolín Camarena" . "omar@matem.unam.mx"))
       (:commit . "4ca773f20884ce49d142bd9f45da067edb415473"))])
  (org
-  . [(10 0 -1 0 20261213 1237) ((emacs (28 2)) (compat (31)))
+  . [(10 0 -1 0 20261214 1250) ((emacs (28 2)) (compat (31)))
      "Outline-based notes management and organizer" tar
      ((:url . "https://orgmode.org")
       (:keywords "outlines" "hypermedia" "calendar" "text")
       (:maintainer "Ihor Radchenko" . "yantar92@posteo.net")
       (:authors ("Carsten Dominik" . "carsten.dominik@gmail.com"))
-      (:commit . "8bf91b1cf67ff69212cd79b7710b7facb08c16f1"))])
+      (:commit . "fb9d11dc947320ef37e60fb022ceaf8ccebceb27"))])
  (org-contacts
   . [(1 3 0 20260924 20) ((emacs (29 1)) (org (9 7)))
      "Contacts management system for Org mode" tar

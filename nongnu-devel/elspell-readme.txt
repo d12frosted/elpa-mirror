@@ -21,7 +21,7 @@ directories listed in `elspell-dictionary-path', for instance
 `~/.local/share/hunspell/'.
 
 
-[jit-spell] <https://github.com/astoff/jit-spell>
+[jit-spell] <https://elpa.gnu.org/packages/jit-spell.html>
 
 [LibreOffice dictionaries] <https://github.com/LibreOffice/dictionaries>
 
