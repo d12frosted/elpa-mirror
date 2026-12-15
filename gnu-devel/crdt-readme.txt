@@ -55,9 +55,8 @@
   6530), optional password and your display name (default to your
   current `(user-full-name)').
 
-  Experimental settings: "Secure Port" specifies TLS port, and "Command
-  Functions" specifies user permissions. It's ok to just use the default
-  values.
+  Experimental settings: "Command Functions" specifies user
+  permissions. It's ok to just use the default values.
 
 
 2.3 Join a session
@@ -69,7 +68,9 @@
   connected user may also add their buffers to the session via `M-x
   crdt-share-buffer'.
 
-  Connection URLs look like `ein://ipaddress:6530'
+  Connection URLs look like `ein://ipaddress:6530'. Note if you want to
+  connect to a TLS port (for servers configured according to 2.7), the
+  URLs instead look like `eins://ipaddress:6540'.
 
 
 2.4 Navigate through sessions
@@ -146,6 +147,23 @@
         others don't spy into your `.bash_history' and alike.  You can
         customize this behavior using variable
         `crdt-comint-share-input-history'.
+
+  TLS connection
+        Clients need no special configuration but servers need [stunnel]
+        and either an existing TLS certificate, or `certtool' from
+        [GnuTLS] for generating self-signed certificate.
+
+        For servers, configure paths `crdt-tls-certificate' and
+        `crdt-tls-private-key' (ok to leave both as default if you're
+        going to generate self-signed certificate), then set
+        `crdt-use-stunnel' to `t'. The secure port field when starting
+        sessions (`M-x crdt-share-buffer') can then be used to specify a
+        TLS port.
+
+
+[stunnel] <https://www.stunnel.org/>
+
+[GnuTLS] <https://www.gnutls.org/>
 
 
 2.8 What if we don't have a public IP?
