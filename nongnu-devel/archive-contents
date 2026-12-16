@@ -998,7 +998,7 @@
       (:authors ("David Andersson" . "l.david.anderssonsverige.nu"))
       (:commit . "72f556524b88e9d30dc7fc5b0dc32078c166fda7"))])
  (gptel
-  . [(0 9 9 6 0 20261129 51)
+  . [(0 9 9 6 0 20261215 53)
      ((emacs (27 1)) (transient (0 7 8)) (compat (30 1 0 0)))
      "Interact with ChatGPT or other LLMs" tar
      ((:url . "https://github.com/karthink/gptel")
@@ -1007,7 +1007,7 @@
 		   . "karthik.chikmagalur@gmail.com")
       (:authors
        ("Karthik Chikmagalur" . "karthik.chikmagalur@gmail.com"))
-      (:commit . "9fdb9024906797dc650abe00d13305a2bf9bd88d"))])
+      (:commit . "ebb1fa72149996d260e94b521489c3f3bd9d1390"))])
  (graphql-mode
   . [(1 0 0 0 20261031 40) ((emacs (25 1)))
      "Major mode for editing GraphQL schemas" tar
@@ -1855,13 +1855,13 @@
       (:keywords "project" "convenience")
       (:commit . "f5fd18aa810c3d3269188cbbd731ddc09006f8f5"))])
  (rust-mode
-  . [(1 0 6 0 20261002 52) ((emacs (25 1)))
+  . [(1 0 6 0 20261216 53) ((emacs (25 1)))
      "A major-mode for editing Rust source code" tar
      ((:url . "https://github.com/rust-lang/rust-mode")
       (:keywords "languages")
       (:maintainer "Mozilla" . "rust-mode@noreply.github.com")
       (:authors ("Mozilla" . "rust-mode@noreply.github.com"))
-      (:commit . "265e243732761b925e03ebb61930a3aeea034d0e"))])
+      (:commit . "ef4fbf52c2ae523509e748c43632ead0f1688e01"))])
  (sapling
   . [(0 3 2 0 20260830 1) ((emacs (26 1)) (transient (0 3 0)))
      "Fast interface for Sapling" tar
