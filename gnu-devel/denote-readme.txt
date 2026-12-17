@@ -5148,16 +5148,21 @@ section 8.4
 21.1 Use the `denote-data' package to speed up certain operations
 ─────────────────────────────────────────────────────────────────
 
-  [ This package is still in development. ]
+  An optional, in-memory cache that can speed up all sorts of Denote
+  operations, such as for retrieving backlinks and finding the path to a
+  given Denote identifier ([Abstractions for a cache or database]).
 
-  The `denote-data' package by me (Protesilaos) extends Denote to have
-  an optional, in-memory cache ([Abstractions for a cache or database]).
-  This makes it possible to maintain very large collections of files
-  without noticing any performance penalty. It can also help with
-  additional functionality that may be built on top, such as a graph
-  view of all notes.
+  Enable `denote-data-mode' and the rest will happen in the background.
+  Re-enable the mode if you ever need to rebuild the cache.
 
-  ⁃ Package name (GNU ELPA): `denote-data' (⚠️ Coming soon!)
+  If you are happy with your current use of Denote, you do not need
+  `denote-data'.
+
+  This package can open up new possibilities for package developers. Its
+  data can be used to display a graph or other visuals, to perform
+  `completion-at-point-functions', and more.
+
+  ⁃ Package name (GNU ELPA): `denote-data'
   ⁃ Git repository: <https://github.com/protesilaos/denote-data>
   ⁃ Backronym: DENOTE … Data Assiduously Transferred Asynchronously.
 

@@ -9,13 +9,14 @@ is always visible by setting `sticky-shell-get-prompt' to
 
 To enable the mode, run `sticky-shell-mode' in any shell buffer.
 
-To enable the mode globally (for all shell buffers)
+To enable the mode globally for all eligible buffers
 run `sticky-shell-global-mode'.
 
-`sticky-shell-mode' currently supports any mode derived from the following:
-`shell-mode', `eshell-mode', `term-mode', `vterm-mode'.
-It should be easy to add support for additional modes:
-see `sticky-shell-supported-modes'.
+`sticky-shell-mode' currently supports any mode derived from one of
+these modes: `eshell-mode', `comint-mode', `vterm-mode', `term-mode',
+`ghostel-mode'.
+It should be easy to add support for additional modes
+(see `sticky-shell-supported-modes' and `sticky-shell-add-supported-mode').
 
 Because headers have to fit within one line, sometimes the final part of the
 prompt is not visible.  To ensure that the prompt's beginning and end are
@@ -25,7 +26,7 @@ If you'd like this shorten-header mode to be enabled by default, you should
 add `sticky-shell-shorten-header-set-mode' to `sticky-shell-mode-hook'
 
 Note that `sticky-shell-shorten-header-mode' doesn't work properly in
-`term-mode' and `vterm-mode'.  This is not because of an issue with
+`term-mode' `vterm-mode' or `ghostel-mode'.  This is not because of an issue with
 `sticky-shell-shorten-header-mode' itself, but because `sticky-shell-mode'
 uses `(thing-at-point 'line)' to read a prompt: in terminal modes, this
 function returns a line within the borders of a window rather than up to the

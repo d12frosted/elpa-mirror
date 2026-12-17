@@ -266,12 +266,12 @@
       (:authors ("Artur Malabarba" . "emacs@endlessparentheses.com"))
       (:commit . "85261a928ae0ec3b41e639f05291ffd6bf7c231c"))])
  (beframe
-  . [(1 6 0 0 20261016 1) ((emacs (28 1))) "Isolate buffers per frame"
+  . [(1 6 1 0 20261216 0) ((emacs (28 1))) "Isolate buffers per frame"
      tar
      ((:url . "https://github.com/protesilaos/beframe")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "212eb3c09dc396f3ff38011b97b549ce37251ee3"))])
+      (:commit . "d8b55047377b8ee1787fbcac90091aa11b7ae4ff"))])
  (bicep-ts-mode
   . [(0 1 4 0 20261022 89) nil "tree-sitter support for Bicep" tar
      ((:url . "https://github.com/josteink/bicep-ts-mode")
@@ -768,19 +768,19 @@
       (:authors ("Phil Sainty" . "psainty@orcon.net.nz"))
       (:commit . "5a0cd5ccb650d7bba1c1ea02cf67b71d7cfa6e9a"))])
  (denote
-  . [(4 3 1 0 20261212 8) ((emacs (28 1)))
+  . [(4 3 1 0 20261216 9) ((emacs (28 1)))
      "Simple notes with an efficient file-naming scheme" tar
      ((:url . "https://github.com/protesilaos/denote")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "8fe88a8fd0891d5783f3269674f0731f10303a90"))])
+      (:commit . "639f0adf66727c98b9130c76f2732f53e48306aa"))])
  (denote-data
-  . [(0 0 0 0 20261216 16) ((emacs (28 1)) (denote (4 3 0)))
+  . [(0 1 1 0 20261216 0) ((emacs (28 1)) (denote (4 3 0)))
      "In-memory cache for Denote" tar
      ((:url . "https://github.com/protesilaos/denote-data")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "07c7b154ae1574b6ec6b2e38c011067ef532e6c9"))])
+      (:commit . "46e12821a48e3f502aec14b8203298154752495b"))])
  (denote-journal
   . [(0 3 0 0 20261113 4) ((emacs (28 1)) (denote (4 0 0)))
      "Convenience functions for daily journaling with Denote" tar
@@ -1234,7 +1234,7 @@
       (:authors ("Jorgen Schäfer" . "forcer@forcix.cx"))
       (:commit . "6f704fd3c12f35e059700aaeb43ae64c35ad81b2"))])
  (emureader
-  . [(0 4 0 0 20261208 39) ((emacs (26 1)))
+  . [(0 4 1 0 20261216 15) ((emacs (32 0 50)))
      "General-purpose document reader" tar
      ((:url . "https://codeberg.org/MonadicSheep/emureader")
       (:keywords "lisp" "files" "tools")
@@ -1242,7 +1242,7 @@
 		   ("Tushar" . "tusharhero@sdf.org"))
       (:authors ("Divya Ranjan Pattanaik" . "divya@dialetheia.xyz")
 		("Tushar" . "tusharhero@sdf.org"))
-      (:commit . "6340eb96122deb4b5d42d79f2cc77bce6779e090"))])
+      (:commit . "105e8f4add03c75b066806e857e47820a0843dcc"))])
  (engrave-faces
   . [(0 3 1 0 20240421 82802) ((emacs (27 1)))
      "Convert font-lock faces to other formats" tar
@@ -1728,7 +1728,7 @@
       (:authors ("Oleh Krehel" . "ohwoeowho@gmail.com"))
       (:commit . "84a9db01eff1fcc52ad054c5ad3c22316739573f"))])
  (hyperbole
-  . [(9 3 4 0 20261213 1) ((emacs (28)))
+  . [(9 3 4 0 20261216 2) ((emacs (28)))
      "GNU Hyperbole: The Everyday Hypertextual Information Manager"
      tar
      ((:url . "http://www.gnu.org/software/hyperbole")
@@ -1738,7 +1738,7 @@
       (:maintainer ("Robert Weiner" . "rsw@gnu.org")
 		   ("Mats Lidell" . "matsl@gnu.org"))
       (:authors ("Robert Weiner" . "rsw@gnu.org"))
-      (:commit . "9504707ada97d2519607ec7b1c5b5d8b006277f6"))])
+      (:commit . "d75f6b6fea834a48a469f4dc24d1234b274b05c2"))])
  (ibuffer-sidebar
   . [(1 0 0 0 20260718 2) ((emacs (29 1))) "Sidebar for `ibuffer'" tar
      ((:url . "https://github.com/jojojames/ibuffer-sidebar")
@@ -2007,13 +2007,13 @@
       (:authors ("Enrico Flor" . "enrico@eflor.net"))
       (:commit . "7e30b492ec594e641727fb31d07291e767d0897a"))])
  (leaf
-  . [(4 5 7 0 20261210 1) ((emacs (24 1)))
+  . [(4 5 7 0 20261216 4) ((emacs (24 1)))
      "Simplify your init.el configuration, extended use-package" tar
      ((:url . "https://github.com/conao3/leaf.el")
       (:keywords "lisp" "settings")
       (:maintainer "Naoya Yamashita" . "conao3@gmail.com")
       (:authors ("Naoya Yamashita" . "conao3@gmail.com"))
-      (:commit . "45fcec3e49811f29da0f959eea935ce0bdb00ca1"))])
+      (:commit . "e8fb339b9a5ae69ab20c87519dfdc077d25922a7"))])
  (lentic
   . [(0 12 0 20240303 95600)
      ((emacs (25)) (m-buffer (0 13)) (dash (2 5 0)))
@@ -2515,13 +2515,13 @@
       (:authors ("Omar Antolín Camarena" . "omar@matem.unam.mx"))
       (:commit . "4ca773f20884ce49d142bd9f45da067edb415473"))])
  (org
-  . [(10 0 -1 0 20261215 1251) ((emacs (28 2)) (compat (31)))
+  . [(10 0 -1 0 20261216 1254) ((emacs (28 2)) (compat (31)))
      "Outline-based notes management and organizer" tar
      ((:url . "https://orgmode.org")
       (:keywords "outlines" "hypermedia" "calendar" "text")
       (:maintainer "Ihor Radchenko" . "yantar92@posteo.net")
       (:authors ("Carsten Dominik" . "carsten.dominik@gmail.com"))
-      (:commit . "cbb2370ac617005d7037dddbaf7b2da94488b642"))])
+      (:commit . "8438fcd151bc4c6f1db32e67872bf9ee510a204e"))])
  (org-contacts
   . [(1 3 0 20260924 20) ((emacs (29 1)) (org (9 7)))
      "Contacts management system for Org mode" tar

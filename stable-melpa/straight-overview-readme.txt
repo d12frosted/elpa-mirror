@@ -32,11 +32,10 @@ it skips a marked package, with a warning, when its dependencies
 are missing or older than its `Package-Requires' asks for.  The
 version floor checks follow the rules of `package.el' in core
 Emacs.  The marked packages are then pulled respecting the order of
-dependencies.  In contrast, straight reads `Package-Requires' but
-keeps only the package names and drops the minimum versions
-(`straight--process-dependencies').  Because it never checks a
-dependency's version, it cannot ensure that the updated packages
-remain consistent with each other, fulfilling their dependencies.
+dependencies.  straight checks the same minimum versions
+(`straight-check-dependency-versions'), but only when it builds or
+activates a package, after the pull.  straight-overview checks them
+at the upstream tip, before the pull.
 
 By default only packages that are behind are listed.  Opening the
 list does not contact the remotes.  Instead, it reads the local git

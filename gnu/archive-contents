@@ -249,11 +249,11 @@
       (:authors ("Artur Malabarba" . "emacs@endlessparentheses.com"))
       (:commit . "0cf8b60f62876f3e75653a5fb30d5d5cdd74c586"))])
  (beframe
-  . [(1 6 0) ((emacs (28 1))) "Isolate buffers per frame" tar
+  . [(1 6 1) ((emacs (28 1))) "Isolate buffers per frame" tar
      ((:url . "https://github.com/protesilaos/beframe")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "6467a15db1144b8157cc73e21a491ceffa87e74a"))])
+      (:commit . "d8b55047377b8ee1787fbcac90091aa11b7ae4ff"))])
  (bicep-ts-mode
   . [(0 1 4) nil "tree-sitter support for Bicep" tar
      ((:url . "https://github.com/josteink/bicep-ts-mode")
@@ -726,12 +726,12 @@
       (:authors ("Protesilaos" . "info@protesilaos.com"))
       (:commit . "0019a310e4a960dc8902213000bea7f738b16134"))])
  (denote-data
-  . [(0 0 0) ((emacs (28 1)) (denote (4 3 0)))
+  . [(0 1 1) ((emacs (28 1)) (denote (4 3 0)))
      "In-memory cache for Denote" tar
      ((:url . "https://github.com/protesilaos/denote-data")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "7723cdf99e24f419e4f65f95e1ba79d986961a50"))])
+      (:commit . "46e12821a48e3f502aec14b8203298154752495b"))])
  (denote-journal
   . [(0 3 0) ((emacs (28 1)) (denote (4 0 0)))
      "Convenience functions for daily journaling with Denote" tar
@@ -1167,14 +1167,14 @@
       (:authors ("Jorgen Schäfer" . "forcer@forcix.cx"))
       (:commit . "6f704fd3c12f35e059700aaeb43ae64c35ad81b2"))])
  (emureader
-  . [(0 4 0) ((emacs (26 1))) "General-purpose document reader" tar
+  . [(0 4 1) ((emacs (26 1))) "General-purpose document reader" tar
      ((:url . "https://codeberg.org/MonadicSheep/emureader")
       (:keywords "lisp" "files" "tools")
       (:maintainer ("Divya Ranjan Pattanaik" . "divya@dialetheia.xyz")
 		   ("Tushar" . "tusharhero@sdf.org"))
       (:authors ("Divya Ranjan Pattanaik" . "divya@dialetheia.xyz")
 		("Tushar" . "tusharhero@sdf.org"))
-      (:commit . "5ea47a599e98bcb341c9182bb501922b69f2f60c"))])
+      (:commit . "5b03231406eefb45e184ffa82d2803484201014d"))])
  (engrave-faces
   . [(0 3 1) ((emacs (27 1)))
      "Convert font-lock faces to other formats" tar
