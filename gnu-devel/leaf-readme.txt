@@ -40,14 +40,14 @@
   │ ;;    :emacs< :emacs<= :emacs= :emacs> :emacs>=
   │ ;;    :ensure :package :vc :feather :straight :el-get
   │ ;;    :after
-  │ ;;    :commands
-  │ ;;    :bind :bind*
-  │ ;;    :mode :interpreter :magic :magic-fallback
+  │ ;;    :commands :autoload
+  │ ;;    :bind :bind* :bind-keymap :bind-keymap* :repeat-map
+  │ ;;    :mode :mode-remap :interpreter :magic :magic-fallback
   │ ;;    :hook
   │ ;;    :advice :advice-remove
   │ ;;    :init
   │ ;;    :pre-setq :pl-pre-setq :auth-pre-setq
-  │ ;;    :custom :custom* :pl-custom :auth-custom :custom-face
+  │ ;;    :custom :custom* :setopt :pl-custom :auth-custom :custom-face
   │ ;;    :require
   │ ;;    :hydra :transient :combo :combo*
   │ ;;    :smartrep :smartrep* :chord :chord*
@@ -100,7 +100,8 @@
   │   (leaf leaf-keywords
   │     :ensure t
   │     :init
-  │     ;; optional packages if you want to use :hydra, :el-get, :blackout,,,
+  │     ;; optional packages required only for extra keywords provided by leaf-keywords.el
+  │     ;; (remove any whose keyword you do not plan to use, e.g. :hydra, :el-get, :blackout)
   │     (leaf hydra :ensure t)
   │     (leaf el-get :ensure t)
   │     (leaf blackout :ensure t)
@@ -347,6 +348,15 @@
   Since `:ensure' is to use `package.el' by default, `:ensure' and
   `:package' produce the same result.
 
+  Use `(t . ARCHIVE)' (or `(PKG . ARCHIVE)') to pin a package to a
+  specific archive in `package-pinned-packages', or set
+  `leaf-options-ensure-default-pin' for a default archive.
+
+  ┌────
+  │ (leaf hoge
+  │   :ensure (t . melpa-stable))
+  └────
+
   ┌────
   │ (cort-deftest-with-macroexpand leaf/ensure
   │   '(
@@ -413,7 +423,13 @@
 6.4 :vc keyword
 ───────────────
 
-  `:vc' provide `package-vc-install' frontend.
+  `:vc' provides a `package-vc-install' frontend (Emacs 29.1+).  It
+  accepts a plist (`:url', `:rev', `:branch', `:lisp-dir', `:main-file',
+  `:vc-backend', `:doc', `:shell-command', `:make', `:ignored-files'), a
+  URL string, `t', a package symbol, `(pkg . rev)', or `nil' to disable.
+  `:rev' accepts `:newest', `:last-release', or a revision string (set
+  `leaf-vc-prefer-newest' to `nil' to default omitted `:rev' to
+  `:last-release').
 
   ┌────
   │ (cort-deftest-with-macroexpand leaf/vc
@@ -542,10 +558,18 @@
   └────
 
 
-6.7 :commands keyword
-─────────────────────
+6.7 :commands, :autoload keywords
+─────────────────────────────────
 
-  `commands' keyword configures `autoload' for its leaf-block name.
+  `:commands' configures interactive `autoload' entries (`interactive =
+  t') for the leaf block name. Use `:autoload' for non-interactive
+  helper functions that should be autoloaded without appearing in `M-x'.
+
+  ┌────
+  │ (leaf my-pkg
+  │   :commands my-pkg-command
+  │   :autoload my-pkg-helper-fn)
+  └────
 
   ┌────
   │ (cort-deftest-with-macroexpand leaf/commands
@@ -590,9 +614,15 @@
 6.8 :after keyword
 ──────────────────
 
-  `:after' keyword configure loading order.
+  `:after' keyword configures loading order.  It supports flat AND lists
+  as well as nested `(:any ...)' / `(:or ...)'  and `(:all ...)' /
+  `(:and ...)' expressions.
 
-  *Currently it does not support :or in :after like use-package.*
+  ┌────
+  │ (leaf my-py
+  │   :after (:any python python-ts-mode)
+  │   :config (my-py-init))
+  └────
 
   ┌────
   │ (cort-deftest-with-macroexpand leaf/after
@@ -669,9 +699,11 @@
   are specified in dotted pairs.
 
   To set it to a specific map, *place the map name as a keyword or
-  symbol* at the top of the list.
+  symbol* at the top of the list (you can list multiple map names before
+  `:package' to apply the same bindings to each map).
 
   If you omit `:package', use leaf–name as `:package' to lazy load.
+  Pass `:package nil' to bind immediately without `eval-after-load'.
 
   ┌────
   │ (cort-deftest-with-macroexpand leaf/bind
@@ -897,6 +929,26 @@
   current view.
 
 
+6.11 :repeat-map keyword
+────────────────────────
+
+  Use `:repeat-map' to declare keymaps for Emacs `repeat-mode' (Emacs
+  28+), supporting `:doc', `:continue' (default), `:exit', and
+  `:continue-only' (`repeat-continue' property in Emacs 31+).
+
+  ┌────
+  │ (leaf winner
+  │   :repeat-map
+  │   (winner-repeat-map
+  │    ("u" . winner-undo)
+  │    ("r" . winner-redo)
+  │    :exit
+  │    ("q" . ignore)
+  │    :continue-only
+  │    ("l" . recenter-top-bottom)))
+  └────
+
+
 7 Configure variables keywords
 ══════════════════════════════
 
@@ -914,6 +966,16 @@
 
   Give `:custom-face' a quoted face spec, or use backquote to
   interpolate values when the Leaf form runs.
+
+  On Emacs 29+, you can also use `:setopt' with the same dot-pair syntax
+  to expand to `setopt' (falling back to `customize-set-variable' on
+  older Emacs).
+
+  ┌────
+  │ (leaf foo-package
+  │   :setopt ((foo-package-to-enable . t)
+  │            ((to-disable1 to-disable2) . nil)))
+  └────
 
   ┌────
   │ (let ((weight 'bold))
@@ -1166,6 +1228,14 @@
 
   `:mode' keyword define `auto-mode-alist'. Specifies the major-mode to
   enable by file extension.
+
+  `:mode-remap' keyword adds entries to `major-mode-remap-alist' (Emacs
+  29+, e.g. for tree-sitter modes).
+
+  ┌────
+  │ (leaf python-ts-mode
+  │   :mode-remap python-mode)
+  └────
 
   `:interpreter' keyword define `interpreter-mode-alist'. Specifies the
   major-mode to enable by file shebang.

@@ -40,14 +40,14 @@
   │ ;;    :emacs< :emacs<= :emacs= :emacs> :emacs>=
   │ ;;    :ensure :package :vc :feather :straight :el-get
   │ ;;    :after
-  │ ;;    :commands
-  │ ;;    :bind :bind*
-  │ ;;    :mode :interpreter :magic :magic-fallback
+  │ ;;    :commands :autoload
+  │ ;;    :bind :bind* :bind-keymap :bind-keymap* :repeat-map
+  │ ;;    :mode :mode-remap :interpreter :magic :magic-fallback
   │ ;;    :hook
   │ ;;    :advice :advice-remove
   │ ;;    :init
   │ ;;    :pre-setq :pl-pre-setq :auth-pre-setq
-  │ ;;    :custom :custom* :pl-custom :auth-custom :custom-face
+  │ ;;    :custom :custom* :setopt :pl-custom :auth-custom :custom-face
   │ ;;    :require
   │ ;;    :hydra :transient :combo :combo*
   │ ;;    :smartrep :smartrep* :chord :chord*
@@ -100,7 +100,8 @@
   │   (leaf leaf-keywords
   │     :ensure t
   │     :init
-  │     ;; optional packages if you want to use :hydra, :el-get, :blackout,,,
+  │     ;; optional packages required only for extra keywords provided by leaf-keywords.el
+  │     ;; (remove any whose keyword you do not plan to use, e.g. :hydra, :el-get, :blackout)
   │     (leaf hydra :ensure t)
   │     (leaf el-get :ensure t)
   │     (leaf blackout :ensure t)
@@ -347,6 +348,15 @@
   Since `:ensure' is to use `package.el' by default, `:ensure' and
   `:package' produce the same result.
 
+  Use `(t . ARCHIVE)' (or `(PKG . ARCHIVE)') to pin a package to a
+  specific archive in `package-pinned-packages', or set
+  `leaf-options-ensure-default-pin' for a default archive.
+
+  ┌────
+  │ (leaf hoge
+  │   :ensure (t . melpa-stable))
+  └────
+
   ┌────
   │ (cort-deftest-with-macroexpand leaf/ensure
   │   '(
@@ -413,7 +423,13 @@
 6.4 :vc keyword
 ───────────────
 
-  `:vc' provide `package-vc-install' frontend.
+  `:vc' provides a `package-vc-install' frontend (Emacs 29.1+).  It
+  accepts a plist (`:url', `:rev', `:branch', `:lisp-dir', `:main-file',
+  `:vc-backend', `:doc', `:shell-command', `:make', `:ignored-files'), a
+  URL string, `t', a package symbol, `(pkg . rev)', or `nil' to disable.
+  `:rev' accepts `:newest', `:last-release', or a revision string (set
+  `leaf-vc-prefer-newest' to `nil' to default omitted `:rev' to
+  `:last-release').
 
   ┌────
   │ (cort-deftest-with-macroexpand leaf/vc
@@ -542,10 +558,18 @@
   └────
 
 
-6.7 :commands keyword
-─────────────────────
+6.7 :commands, :autoload keywords
+─────────────────────────────────
 
-  `commands' keyword configures `autoload' for its leaf-block name.
+  `:commands' configures interactive `autoload' entries (`interactive =
+  t') for the leaf block name. Use `:autoload' for non-interactive
+  helper functions that should be autoloaded without appearing in `M-x'.
+
+  ┌────
+  │ (leaf my-pkg
+  │   :commands my-pkg-command
+  │   :autoload my-pkg-helper-fn)
+  └────
 
   ┌────
   │ (cort-deftest-with-macroexpand leaf/commands
@@ -590,9 +614,15 @@
 6.8 :after keyword
 ──────────────────
 
-  `:after' keyword configure loading order.
+  `:after' keyword configures loading order.  It supports flat AND lists
+  as well as nested `(:any ...)' / `(:or ...)'  and `(:all ...)' /
+  `(:and ...)' expressions.
 
-  *Currently it does not support :or in :after like use-package.*
+  ┌────
+  │ (leaf my-py
+  │   :after (:any python python-ts-mode)
+  │   :config (my-py-init))
+  └────
 
   ┌────
   │ (cort-deftest-with-macroexpand leaf/after
@@ -669,9 +699,11 @@
   are specified in dotted pairs.
 
   To set it to a specific map, *place the map name as a keyword or
-  symbol* at the top of the list.
+  symbol* at the top of the list (you can list multiple map names before
+  `:package' to apply the same bindings to each map).
 
   If you omit `:package', use leaf–name as `:package' to lazy load.
+  Pass `:package nil' to bind immediately without `eval-after-load'.
 
   ┌────
   │ (cort-deftest-with-macroexpand leaf/bind
@@ -881,207 +913,39 @@
 6.10 :bind-keymap, :bind-keymap* keywords
 ─────────────────────────────────────────
 
-  `:bind-keymap' and `:bind-keymap*' provide frontend for keybind
-  manager for binding keymap.
-
-  Basic usage is same as `:bind' and `:bind*'
+  Use `:bind-keymap' to bind a prefix key to a keymap variable. Leaf
+  requires the named feature before reading the variable, so this also
+  works in a byte-compiled init file. Use `:bind-keymap*' for an
+  override binding, just as with `:bind*'.
 
   ┌────
-  │ (cort-deftest-with-macroexpand leaf/bind
-  │   '(
-  │     ;; cons-cell will be accepted
-  │     ((leaf macrostep
-  │        :ensure t
-  │        :bind ("C-c e" . macrostep-expand))
-  │      (prog1 'macrostep
-  │        (unless (fboundp 'macrostep-expand) (autoload #'macrostep-expand "macrostep" nil t))
-  │        (declare-function macrostep-expand "macrostep")
-  │        (leaf-handler-package macrostep macrostep nil)
-  │        (leaf-keys (("C-c e" . macrostep-expand)))))
-  │ 
-  │     ;; multi cons-cell will be accepted
-  │     ((leaf color-moccur
-  │        :bind
-  │        ("M-s O" . moccur)
-  │        ("M-o" . isearch-moccur)
-  │        ("M-O" . isearch-moccur-all))
-  │      (prog1 'color-moccur
-  │        (unless (fboundp 'moccur) (autoload #'moccur "color-moccur" nil t))
-  │        (unless (fboundp 'isearch-moccur) (autoload #'isearch-moccur "color-moccur" nil t))
-  │        (unless (fboundp 'isearch-moccur-all) (autoload #'isearch-moccur-all "color-moccur" nil t))
-  │        (declare-function moccur "color-moccur")
-  │        (declare-function isearch-moccur "color-moccur")
-  │        (declare-function isearch-moccur-all "color-moccur")
-  │        (leaf-keys (("M-s O" . moccur)
-  │                    ("M-o" . isearch-moccur)
-  │                    ("M-O" . isearch-moccur-all)))))
-  │ 
-  │     ;; multi cons-cell in list will be accepted
-  │     ((leaf color-moccur
-  │        :bind (("M-s O" . moccur)
-  │               ("M-o" . isearch-moccur)
-  │               ("M-O" . isearch-moccur-all)))
-  │      (prog1 'color-moccur
-  │        (unless (fboundp 'moccur) (autoload #'moccur "color-moccur" nil t))
-  │        (unless (fboundp 'isearch-moccur) (autoload #'isearch-moccur "color-moccur" nil t))
-  │        (unless (fboundp 'isearch-moccur-all) (autoload #'isearch-moccur-all "color-moccur" nil t))
-  │        (declare-function moccur "color-moccur")
-  │        (declare-function isearch-moccur "color-moccur")
-  │        (declare-function isearch-moccur-all "color-moccur")
-  │        (leaf-keys (("M-s O" . moccur)
-  │                    ("M-o" . isearch-moccur)
-  │                    ("M-O" . isearch-moccur-all)))))
-  │ 
-  │     ;; bind to nil to unbind shortcut
-  │     ((leaf color-moccur
-  │        :bind (("M-s" . nil)
-  │               ("M-s o" . isearch-moccur)
-  │               ("M-s i" . isearch-moccur-all)))
-  │      (prog1 'color-moccur
-  │        (unless (fboundp 'isearch-moccur) (autoload #'isearch-moccur "color-moccur" nil t))
-  │        (unless (fboundp 'isearch-moccur-all) (autoload #'isearch-moccur-all "color-moccur" nil t))
-  │        (declare-function isearch-moccur "color-moccur")
-  │        (declare-function isearch-moccur-all "color-moccur")
-  │        (leaf-keys (("M-s")
-  │                    ("M-s o" . isearch-moccur)
-  │                    ("M-s i" . isearch-moccur-all)))))
-  │ 
-  │     ;; nested cons-cell list will be accepted
-  │     ((leaf color-moccur
-  │        :bind (("M-s O" . moccur)
-  │               (("M-o" . isearch-moccur)
-  │                (("M-O" . isearch-moccur-all))
-  │                ("M-s" . isearch-moccur-some))))
-  │      (prog1 'color-moccur
-  │        (unless (fboundp 'moccur) (autoload #'moccur "color-moccur" nil t))
-  │        (unless (fboundp 'isearch-moccur) (autoload #'isearch-moccur "color-moccur" nil t))
-  │        (unless (fboundp 'isearch-moccur-all) (autoload #'isearch-moccur-all "color-moccur" nil t))
-  │        (unless (fboundp 'isearch-moccur-some) (autoload #'isearch-moccur-some "color-moccur" nil t))
-  │        (declare-function moccur "color-moccur")
-  │        (declare-function isearch-moccur "color-moccur")
-  │        (declare-function isearch-moccur-all "color-moccur")
-  │        (declare-function isearch-moccur-some "color-moccur")
-  │        (leaf-keys (("M-s O" . moccur)
-  │                    ("M-o" . isearch-moccur)
-  │                    ("M-O" . isearch-moccur-all)
-  │                    ("M-s" . isearch-moccur-some)))))
-  │ 
-  │     ;; use keyword at first element to bind specific map
-  │     ((leaf color-moccur
-  │        :bind (("M-s O" . moccur)
-  │               (:isearch-mode-map
-  │                ("M-o" . isearch-moccur)
-  │                ("M-O" . isearch-moccur-all))))
-  │      (prog1 'color-moccur
-  │        (unless (fboundp 'moccur) (autoload #'moccur "color-moccur" nil t))
-  │        (unless (fboundp 'isearch-moccur) (autoload #'isearch-moccur "color-moccur" nil t))
-  │        (unless (fboundp 'isearch-moccur-all) (autoload #'isearch-moccur-all "color-moccur" nil t))
-  │        (declare-function moccur "color-moccur")
-  │        (declare-function isearch-moccur "color-moccur")
-  │        (declare-function isearch-moccur-all "color-moccur")
-  │        (defvar isearch-mode-map)
-  │        (leaf-keys (("M-s O" . moccur)
-  │                    (:isearch-mode-map
-  │                     :package color-moccur
-  │                     ("M-o" . isearch-moccur)
-  │                     ("M-O" . isearch-moccur-all))))))
-  │ 
-  │     ;; specific map at top-level will be accepted
-  │     ((leaf color-moccur
-  │        :bind
-  │        ("M-s O" . moccur)
-  │        (:isearch-mode-map
-  │         ("M-o" . isearch-moccur)
-  │         ("M-O" . isearch-moccur-all)))
-  │      (prog1 'color-moccur
-  │        (unless (fboundp 'moccur) (autoload #'moccur "color-moccur" nil t))
-  │        (unless (fboundp 'isearch-moccur) (autoload #'isearch-moccur "color-moccur" nil t))
-  │        (unless (fboundp 'isearch-moccur-all) (autoload #'isearch-moccur-all "color-moccur" nil t))
-  │        (declare-function moccur "color-moccur")
-  │        (declare-function isearch-moccur "color-moccur")
-  │        (declare-function isearch-moccur-all "color-moccur")
-  │        (defvar isearch-mode-map)
-  │        (leaf-keys (("M-s O" . moccur)
-  │                    (:isearch-mode-map
-  │                     :package color-moccur
-  │                     ("M-o" . isearch-moccur)
-  │                     ("M-O" . isearch-moccur-all))))))
-  │ 
-  │     ;; use :package to deffering :isearch-mode-map declared
-  │     ((leaf color-moccur
-  │        :bind (("M-s O" . moccur)
-  │               (:isearch-mode-map
-  │                :package isearch
-  │                ("M-o" . isearch-moccur)
-  │                ("M-O" . isearch-moccur-all))))
-  │      (prog1 'color-moccur
-  │        (unless (fboundp 'moccur) (autoload #'moccur "color-moccur" nil t))
-  │        (unless (fboundp 'isearch-moccur) (autoload #'isearch-moccur "color-moccur" nil t))
-  │        (unless (fboundp 'isearch-moccur-all) (autoload #'isearch-moccur-all "color-moccur" nil t))
-  │        (declare-function moccur "color-moccur")
-  │        (declare-function isearch-moccur "color-moccur")
-  │        (declare-function isearch-moccur-all "color-moccur")
-  │        (defvar isearch-mode-map)
-  │        (leaf-keys (("M-s O" . moccur)
-  │                    (:isearch-mode-map
-  │                     :package isearch
-  │                     ("M-o" . isearch-moccur)
-  │                     ("M-O" . isearch-moccur-all))))))
-  │ 
-  │     ;; you can use symbol instead of keyword to specify map
-  │     ((leaf color-moccur
-  │        :bind (("M-s O" . moccur)
-  │               (isearch-mode-map
-  │                :package isearch
-  │                ("M-o" . isearch-moccur)
-  │                ("M-O" . isearch-moccur-all))))
-  │      (prog1 'color-moccur
-  │        (unless (fboundp 'moccur) (autoload #'moccur "color-moccur" nil t))
-  │        (unless (fboundp 'isearch-moccur) (autoload #'isearch-moccur "color-moccur" nil t))
-  │        (unless (fboundp 'isearch-moccur-all) (autoload #'isearch-moccur-all "color-moccur" nil t))
-  │        (declare-function moccur "color-moccur")
-  │        (declare-function isearch-moccur "color-moccur")
-  │        (declare-function isearch-moccur-all "color-moccur")
-  │        (defvar isearch-mode-map)
-  │        (leaf-keys (("M-s O" . moccur)
-  │                    (isearch-mode-map
-  │                     :package isearch
-  │                     ("M-o" . isearch-moccur)
-  │                     ("M-O" . isearch-moccur-all))))))
-  │ 
-  │     ;; you can use vectors to remap etc
-  │     ((leaf swiper
-  │         :ensure t
-  │         :bind (([remap isearch-forward] . swiper)))
-  │      (prog1 'swiper
-  │        (unless (fboundp 'swiper) (autoload #'swiper "swiper" nil t))
-  │        (declare-function swiper "swiper")
-  │ 
-  │        (leaf-handler-package swiper swiper nil)
-  │        (leaf-keys (([remap isearch-forward] . swiper)))))
-  │ 
-  │     ((leaf files
-  │         :bind (([(control ?x) (control ?f)] . find-file)))
-  │      (prog1 'files
-  │        (unless (fboundp 'find-file) (autoload #'find-file "files" nil t))
-  │        (declare-function find-file "files")
-  │        (leaf-keys (([(control ?x) (control ?f)] . find-file)))))))
-  │ 
-  │ (cort-deftest-with-macroexpand leaf/bind*
-  │   '(
-  │     ;; bind* to bind override any key-bind map
-  │     ((leaf color-moccur
-  │        :bind*
-  │        ("M-s O" . moccur)
-  │        ("M-o" . isearch-moccur)
-  │        ("M-O" . isearch-moccur-all))
-  │      (prog1 'color-moccur
-  │        (autoload #'moccur "color-moccur" nil t)
-  │        (autoload #'isearch-moccur "color-moccur" nil t)
-  │        (autoload #'isearch-moccur-all "color-moccur" nil t)
-  │        (leaf-keys* (("M-s O" . moccur)
-  │                     ("M-o" . isearch-moccur)
-  │                     ("M-O" . isearch-moccur-all)))))))
+  │ (leaf projectile
+  │   :bind-keymap ("C-c p" . projectile-command-map))
+  └────
+
+  Run `M-x leaf-key-describe-bindings' to inspect all Leaf bindings,
+  including prefix bindings. Use `C-u M-x leaf-key-describe-bindings' to
+  show only one keymap. Press `g' in the bindings buffer to refresh the
+  current view.
+
+
+6.11 :repeat-map keyword
+────────────────────────
+
+  Use `:repeat-map' to declare keymaps for Emacs `repeat-mode' (Emacs
+  28+), supporting `:doc', `:continue' (default), `:exit', and
+  `:continue-only' (`repeat-continue' property in Emacs 31+).
+
+  ┌────
+  │ (leaf winner
+  │   :repeat-map
+  │   (winner-repeat-map
+  │    ("u" . winner-undo)
+  │    ("r" . winner-redo)
+  │    :exit
+  │    ("q" . ignore)
+  │    :continue-only
+  │    ("l" . recenter-top-bottom)))
   └────
 
 
@@ -1100,8 +964,24 @@
   You can of course set multiple variables and set the evaluation result
   of the S expression to a variable.
 
-  The value set to `custom-face' should also be quoted to emphasize
-  uniformity as `leaf'.
+  Give `:custom-face' a quoted face spec, or use backquote to
+  interpolate values when the Leaf form runs.
+
+  On Emacs 29+, you can also use `:setopt' with the same dot-pair syntax
+  to expand to `setopt' (falling back to `customize-set-variable' on
+  older Emacs).
+
+  ┌────
+  │ (leaf foo-package
+  │   :setopt ((foo-package-to-enable . t)
+  │            ((to-disable1 to-disable2) . nil)))
+  └────
+
+  ┌────
+  │ (let ((weight 'bold))
+  │   (leaf my-faces
+  │     :custom-face (mode-line . `((t (:weight ,weight))))))
+  └────
 
   ┌────
   │ (cort-deftest-with-macroexpand leaf/custom
@@ -1348,6 +1228,14 @@
 
   `:mode' keyword define `auto-mode-alist'. Specifies the major-mode to
   enable by file extension.
+
+  `:mode-remap' keyword adds entries to `major-mode-remap-alist' (Emacs
+  29+, e.g. for tree-sitter modes).
+
+  ┌────
+  │ (leaf python-ts-mode
+  │   :mode-remap python-mode)
+  └────
 
   `:interpreter' keyword define `interpreter-mode-alist'. Specifies the
   major-mode to enable by file shebang.

@@ -775,12 +775,12 @@
       (:authors ("Protesilaos" . "info@protesilaos.com"))
       (:commit . "639f0adf66727c98b9130c76f2732f53e48306aa"))])
  (denote-data
-  . [(0 1 1 0 20261216 0) ((emacs (28 1)) (denote (4 3 0)))
+  . [(0 1 2 0 20261217 0) ((emacs (28 1)) (denote (4 3 0)))
      "In-memory cache for Denote" tar
      ((:url . "https://github.com/protesilaos/denote-data")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "46e12821a48e3f502aec14b8203298154752495b"))])
+      (:commit . "098727c5224bda23e251a196a58ca2fd9360a42e"))])
  (denote-journal
   . [(0 3 0 0 20261113 4) ((emacs (28 1)) (denote (4 0 0)))
      "Convenience functions for daily journaling with Denote" tar
@@ -2007,13 +2007,13 @@
       (:authors ("Enrico Flor" . "enrico@eflor.net"))
       (:commit . "7e30b492ec594e641727fb31d07291e767d0897a"))])
  (leaf
-  . [(4 5 7 0 20261216 4) ((emacs (24 1)))
+  . [(4 6 0 0 20261216 0) ((emacs (24 1)))
      "Simplify your init.el configuration, extended use-package" tar
      ((:url . "https://github.com/conao3/leaf.el")
       (:keywords "lisp" "settings")
       (:maintainer "Naoya Yamashita" . "conao3@gmail.com")
       (:authors ("Naoya Yamashita" . "conao3@gmail.com"))
-      (:commit . "e8fb339b9a5ae69ab20c87519dfdc077d25922a7"))])
+      (:commit . "c918629a47182994c550e03e8106f02ff0a1db7f"))])
  (lentic
   . [(0 12 0 20240303 95600)
      ((emacs (25)) (m-buffer (0 13)) (dash (2 5 0)))
