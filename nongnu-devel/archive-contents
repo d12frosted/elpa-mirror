@@ -229,7 +229,7 @@
       (:url . "https://elpa.nongnu.org/nongnu/cdlatex.html")
       (:commit . "fac070f0164ac9f5859cb4cccba7d29a65c337f3"))])
  (cider
-  . [(2 1 0 -4 0 20261217 265)
+  . [(2 1 0 -4 0 20261217 268)
      ((emacs (28)) (clojure-mode (5 19)) (compat (30))
       (parseedn (1 2 1)) (queue (0 2)) (spinner (1 7)) (seq (2 22))
       (sesman (0 3 2)) (transient (0 4 1)))
@@ -243,7 +243,7 @@
 		("Artur Malabarba" . "bruce.connor.am@gmail.com")
 		("Hugo Duncan" . "hugo@hugoduncan.org")
 		("Steve Purcell" . "steve@sanityinc.com"))
-      (:commit . "03245a3a8143c162e4815aa9ada268d2a4ecdb82"))])
+      (:commit . "02fef3ba4265639088ae66face61e68087f30ba7"))])
  (clojure-mode
   . [(5 24 0 0 20261107 0) ((emacs (27 1)))
      "Major mode for Clojure code" tar
@@ -1064,7 +1064,7 @@
       (:authors ("Pranshu Sharma" . "pranshu@bauherren.ovh"))
       (:commit . "673c27eb86ced050c6b3f46920d081fcb257fee4"))])
  (helm
-  . [(4 0 9 0 20261204 31) ((helm-core (4 0 9)) (wfnames (1 2)))
+  . [(4 0 9 0 20261217 35) ((helm-core (4 0 9)) (wfnames (1 2)))
      "Helm is an Emacs incremental and narrowing framework" tar
      ((:url . "https://emacs-helm.github.io/helm/")
       (:keywords "helm" "convenience" "files" "buffers" "grep"
@@ -1072,14 +1072,14 @@
 		 "package")
       (:maintainer "Thierry Volpiatto" . "thievol@posteo.net")
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
-      (:commit . "9c7a28602a9571aff2ae43d07cd250a0c0f18404"))])
+      (:commit . "88405aa6bad4e3f47cb4845b0236705ffeb94ab1"))])
  (helm-core
-  . [(4 0 9 0 20261204 31) ((emacs (25 1)) (async (2 0)))
+  . [(4 0 9 0 20261217 35) ((emacs (25 1)) (async (2 0)))
      "Development files for Helm" tar
      ((:url . "https://emacs-helm.github.io/helm/")
       (:maintainer "Thierry Volpiatto" . "thievol@posteo.net")
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
-      (:commit . "9c7a28602a9571aff2ae43d07cd250a0c0f18404"))])
+      (:commit . "88405aa6bad4e3f47cb4845b0236705ffeb94ab1"))])
  (hermes
   . [(0 9 6 0 20261203 0)
      ((emacs (29 1)) (keymap-popup (0 4 0)) (websocket (1 15))
