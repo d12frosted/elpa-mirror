@@ -659,14 +659,14 @@
       (:authors ("Stephen Meister" . "pallagun@gmail.com"))
       (:commit . "6d5fb9c838c49806be57821c8cb8d444be814895"))])
  (crdt
-  . [(0 3 6 0 20261218 3) nil
+  . [(0 3 7 0 20261218 0) nil
      "Collaborative editing using Conflict-free Replicated Data Types"
      tar
      ((:url . "https://code.librehq.com/qhong/crdt.el")
       (:keywords "collaboration" "crdt")
       (:maintainer "Qiantan Hong" . "qhong@alum.mit.edu")
       (:authors ("Qiantan Hong" . "qhong@alum.mit.edu"))
-      (:commit . "f76af3dee04a821f360f34b868c8a5e70533effc"))])
+      (:commit . "e8cfb830d8b13475e5f32033db267ebee68716c8"))])
  (crisp
   . [(1 3 6 0 20221221 74923) nil "CRiSP/Brief Emacs emulator" tar
      ((:keywords "emulations" "brief" "crisp")
@@ -1150,7 +1150,7 @@
       (:url . "https://elpa.gnu.org/packages/electric-spacing.html")
       (:commit . "60b1e298a78d679be99399bc57f53ec15d00eacf"))])
  (elisa
-  . [(1 1 7 0 20250202 204048)
+  . [(1 2 0 0 20261218 3)
      ((emacs (29 2)) (ellama (0 11 2)) (llm (0 18 1)) (async (1 9 8))
       (plz (0 9)))
      "Emacs Lisp Information System Assistant" tar
@@ -1158,7 +1158,7 @@
       (:keywords "help" "local" "tools")
       (:maintainer "Sergey Kostyaev" . "sskostyaev@gmail.com")
       (:authors ("Sergey Kostyaev" . "sskostyaev@gmail.com"))
-      (:commit . "b655b59d371639d357dcabe48f1c2cd1694ee8de"))])
+      (:commit . "80f839061324a2ae352241ff299ef20ba3bf5791"))])
  (elisp-benchmarks
   . [(1 16 0 20250424 171436) nil "elisp benchmarks collection" tar
      ((:keywords "languages" "lisp")
@@ -1167,7 +1167,7 @@
       (:url . "https://elpa.gnu.org/packages/elisp-benchmarks.html")
       (:commit . "583951606e4e19fd53acd8c5691210b9acb524d7"))])
  (ellama
-  . [(1 36 0 0 20261218 2)
+  . [(1 36 1 0 20261218 1)
      ((emacs (28 1)) (llm (0 33 0)) (plz (0 8)) (transient (0 7))
       (compat (29 1)) (yaml (1 2 3)))
      "Tool for interacting with LLMs" tar
@@ -1175,7 +1175,7 @@
       (:keywords "help" "local" "tools")
       (:maintainer "Sergey Kostyaev" . "sskostyaev@gmail.com")
       (:authors ("Sergey Kostyaev" . "sskostyaev@gmail.com"))
-      (:commit . "81bc3dca3e0b46d713d6e60bdc560061003550fa"))])
+      (:commit . "6468fe5561fa4d20894a9376a408c4005424c0ec"))])
  (emacs-gc-stats
   . [(1 4 2 0 20231206 152254) ((emacs (25 1)))
      "Collect Emacs GC statistics" tar
@@ -1364,13 +1364,13 @@
       (:authors ("Amin Bandali" . "bandali@gnu.org"))
       (:commit . "8236293fc1914f3baee4c6fe1438d887c44d91e9"))])
  (filechooser
-  . [(0 3 0 0 20261108 1) ((emacs (28 1)) (compat (29 1)))
+  . [(0 4 0 0 20261219 0) ((emacs (28 1)) (compat (29 1)))
      "An xdg-desktop-portal filechooser" tar
      ((:url . "https://codeberg.org/rahguzar/filechooser")
       (:keywords "convenience" "files" "tools" "unix")
       (:maintainer "rahguzar" . "rahguzar@mailbox.org")
       (:authors ("rahguzar" . "rahguzar@mailbox.org"))
-      (:commit . "d395225031b2b49e5fc496f3bd22284e7a92ef97"))])
+      (:commit . "8d2acf7733131f55397ed7d24fa7037d5959f94f"))])
  (filladapt
   . [(2 12 2 0 20221221 75607) ((emacs (24 4))) "Adaptive fill" tar
      ((:maintainer nil . "emacs-devel@gnu.org")
@@ -2506,14 +2506,14 @@
       (:authors ("Michael Heerdegen" . "michael_heerdegen@web.de"))
       (:commit . "643a866f578d04d81a1fa6fd6a61dd49d80c23b3"))])
  (orderless
-  . [(1 8 0 20261218 4) ((emacs (27 1)) (compat (31)))
+  . [(1 8 0 20261219 5) ((emacs (27 1)) (compat (31)))
      "Completion style for matching regexps in any order" tar
      ((:url . "https://github.com/oantolin/orderless")
       (:keywords "matching" "completion")
       (:maintainer ("Omar Antolín Camarena" . "omar@matem.unam.mx")
 		   ("Daniel Mendler" . "mail@daniel-mendler.de"))
       (:authors ("Omar Antolín Camarena" . "omar@matem.unam.mx"))
-      (:commit . "e4e508a90f8f9c3e04fdf4b6e8348ecd3ac141ce"))])
+      (:commit . "d177e267f07817a6cb590a81b4ff4e2fca0ce76a"))])
  (org
   . [(10 0 -1 0 20261217 1257) ((emacs (28 2)) (compat (31)))
      "Outline-based notes management and organizer" tar

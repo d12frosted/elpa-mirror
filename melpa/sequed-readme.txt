@@ -22,8 +22,14 @@ Sequed-phy-mode:
 Sequed-phy-aln-mode (inherits sequed-aln-mode bindings):
   C-c C-n    sequed-phy-aln-next-locus
   C-c C-p    sequed-phy-aln-prev-locus
-  C-c C-g    sequed-phy-aln-goto-locus
+  C-c C-j    sequed-phy-aln-goto-locus
   C-c C-x    sequed-phy-aln-extract-loci
   C-c C-b    sequed-aln-gotobase (inherited)
   C-c C-f    sequed-aln-seqfeatures (inherited)
   C-c C-k    sequed-aln-kill-alignment (inherited)
+
+Read pileups from SAM/BAM/CRAM files (sequed-bam.el):
+  M-x sequed-bam-view          open a scrollable pileup of reads
+                               under the reference sequence
+  M-x sequed-bam-build-helper  build the sequed-pileup helper program
+                               (needs a C compiler and htslib)

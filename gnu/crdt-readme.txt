@@ -25,17 +25,10 @@
 
   `crdt.el' is now on GNU ELPA! Just `M-x package-install crdt'.
 
-  *Caution!!!* Please make sure that you and your peers are on the same
-  `crdt.el' version!  It turns out to be one of the most common causes
-  of `crdt.el' not working.  Because currently the network protocol is
-  not stablized, behavior when using mismatched versions is
-  unexpectable.
-  • Strictly speaking, it should work when `crdt-protocol-version' are
-    defined (added after version `0.2.5') and the same on all peers.
-    But why not save some hassle and keep everyone on the latest
-    version.
-  • To upgrade, just `M-x package-reinstall crdt', then preferably
-    restart Emacs. To check your `crdt.el' version, `M-x crdt-version'.
+  Please make sure that you and your peers are on the same `crdt.el'
+  minor version.  To upgrade, just `M-x package-reinstall crdt', then
+  preferably restart Emacs. To check your `crdt.el' version, `M-x
+  crdt-version'.
 
 
 2.2 Start a shared session
@@ -53,10 +46,15 @@
 
   If a new session is to be created, you need to enter port (default to
   6530), optional password and your display name (default to your
-  current `(user-full-name)').
+  current `(user-full-name)'). You may also configure secure connection
+  according to 4.
 
-  Experimental settings: "Command Functions" specifies user
-  permissions. It's ok to just use the default values.
+  Experimental: "Permissions" is a list that specifies what user are
+  allow to do. The default allows running code in REPL and is intended
+  for trusted users only. A safer settings is `(crdt-write-access-fcaps
+  crdt-create-buffer-fcaps)' that let users modify and create (share)
+  buffers. This can be customized via
+  `crdt-default-session-permissions'.
 
 
 2.3 Join a session
@@ -69,8 +67,9 @@
   crdt-share-buffer'.
 
   Connection URLs look like `ein://ipaddress:6530'. Note if you want to
-  connect to a TLS port (for servers configured according to 2.7), the
-  URLs instead look like `eins://ipaddress:6540'.
+  connect to a TLS port (for servers configured according to 4), the
+  URLs instead look like `eins://ipaddress:6540'. If the server uses
+  default port settings, `ipaddress' just works.
 
 
 2.4 Navigate through sessions
@@ -148,7 +147,7 @@
         customize this behavior using variable
         `crdt-comint-share-input-history'.
 
-  TLS connection
+
         Clients need no special configuration but servers need [stunnel]
         and either an existing TLS certificate, or `certtool' from
         [GnuTLS] for generating self-signed certificate.
@@ -159,6 +158,10 @@
         `crdt-use-stunnel' to `t'. The secure port field when starting
         sessions (`M-x crdt-share-buffer') can then be used to specify a
         TLS port.
+
+        For clients, customize `crdt-default-tls' to `t' to attempt TLS
+        connection by default. If TLS connection fails, we automatically
+        fallback to plain text connection.
 
 
 [stunnel] <https://www.stunnel.org/>

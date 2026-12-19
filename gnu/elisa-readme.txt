@@ -342,11 +342,11 @@
   │   ;;
   │   ;; qwen 2.5 3b works good in my test cases and provide longer context
   │   (setopt elisa-chat-provider
-  │ 	(make-llm-ollama
-  │ 	 :chat-model "qwen2.5:3b"
-  │ 	 :embedding-model "snowflake-arctic-embed2"
-  │ 	 :default-chat-temperature 0.1
-  │ 	 :default-chat-non-standard-params '(("num_ctx" . 32768))))
+  │           (make-llm-ollama
+  │            :chat-model "qwen2.5:3b"
+  │            :embedding-model "snowflake-arctic-embed2"
+  │            :default-chat-temperature 0.1
+  │            :default-chat-non-standard-params '(("num_ctx" . 32768))))
   │   ;; this embedding model has stong multilingual capabilities
   │   (setopt elisa-embeddings-provider (make-llm-ollama :embedding-model "snowflake-arctic-embed2"))
   │   ;; enable batch embeddings for faster processing
@@ -499,7 +499,7 @@
   ⁃ `elisa-reranker-similarity-threshold':
     ‣ Type: Float
     ‣ Description: Similarity threshold for reranking. Quotes below this
-      threshold will be filtered out. If not set all `ellama-limit'
+      threshold will be filtered out. If not set all `elisa-limit'
       quotes will be added to context.
     ‣ Default: 0
 
