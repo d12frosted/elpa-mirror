@@ -173,13 +173,13 @@
       (:authors ("John Wiegley" . "jwiegley@gmail.com"))
       (:commit . "93be69563f6f25ee48977878110de3912b1d6d72"))])
  (auctex
-  . [(14 2 1 0 20261213 0) ((emacs (28 1)))
+  . [(14 2 1 0 20261217 1) ((emacs (28 1)))
      "Integrated environment for *TeX*" tar
      ((:url . "https://www.gnu.org/software/auctex/")
       (:keywords "tex" "latex" "texinfo" "context" "doctex"
 		 "preview-latex")
       (:maintainer nil . "auctex-devel@gnu.org")
-      (:commit . "ec9e1a549cfedfad2e94047dbc90f24e2097d96a"))])
+      (:commit . "befe9a8842c76b2449f9ac4907e2fc371f5adcc6"))])
  (auctex-cont-latexmk
   . [(0 3 0 20261024 11) ((emacs (29 3)) (auctex (14 0 5)))
      "run latexmk continuously, report errors via Flymake" tar
@@ -555,11 +555,11 @@
 		("Daniel Mendler" . "mail@daniel-mendler.de"))
       (:commit . "90880f81419577e1d3f68424d2a3adf31e6d663e"))])
  (cond-star
-  . [(1 0 0 20261031 28) ((emacs (24 3)))
+  . [(1 1 0 20261218 6) ((emacs (24 3)))
      "Extended form of `cond' construct" tar
      ((:maintainer "Richard Stallman" . "rms@gnu.org")
       (:url . "https://elpa.gnu.org/packages/cond-star.html")
-      (:commit . "47557cebb4f84553afc43b25c45c912e8b6e14b4"))])
+      (:commit . "00792d2bfdf7ee57cef9fd2966f971a5afce5258"))])
  (constants
   . [(2 11 1 0 20240827 95043) ((emacs (24 1)))
      "Enter definition of constants into source code" tar
@@ -659,14 +659,14 @@
       (:authors ("Stephen Meister" . "pallagun@gmail.com"))
       (:commit . "6d5fb9c838c49806be57821c8cb8d444be814895"))])
  (crdt
-  . [(0 3 5 0 20261214 9) nil
+  . [(0 3 6 0 20261218 3) nil
      "Collaborative editing using Conflict-free Replicated Data Types"
      tar
      ((:url . "https://code.librehq.com/qhong/crdt.el")
       (:keywords "collaboration" "crdt")
       (:maintainer "Qiantan Hong" . "qhong@alum.mit.edu")
       (:authors ("Qiantan Hong" . "qhong@alum.mit.edu"))
-      (:commit . "78c0ef9454e0a5a892dbc076da8478ec995cfef5"))])
+      (:commit . "f76af3dee04a821f360f34b868c8a5e70533effc"))])
  (crisp
   . [(1 3 6 0 20221221 74923) nil "CRiSP/Brief Emacs emulator" tar
      ((:keywords "emulations" "brief" "crisp")
@@ -775,12 +775,12 @@
       (:authors ("Protesilaos" . "info@protesilaos.com"))
       (:commit . "639f0adf66727c98b9130c76f2732f53e48306aa"))])
  (denote-data
-  . [(0 1 2 0 20261217 0) ((emacs (28 1)) (denote (4 3 0)))
+  . [(0 1 3 0 20261217 0) ((emacs (28 1)) (denote (4 3 0)))
      "In-memory cache for Denote" tar
      ((:url . "https://github.com/protesilaos/denote-data")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "098727c5224bda23e251a196a58ca2fd9360a42e"))])
+      (:commit . "f601d9bd188289d2762838ab7f5926fadd18b7f0"))])
  (denote-journal
   . [(0 3 0 0 20261113 4) ((emacs (28 1)) (denote (4 0 0)))
      "Convenience functions for daily journaling with Denote" tar
@@ -1018,13 +1018,13 @@
       (:url . "https://elpa.gnu.org/packages/docbook.html")
       (:commit . "9b7c2dbae38b523442f7c1155bc4e3db16a0c49f"))])
  (doric-themes
-  . [(1 4 0 0 20261212 5) ((emacs (29 1)))
+  . [(1 4 0 0 20261218 6) ((emacs (29 1)))
      "Highly legible minimalist themes with precise typography" tar
      ((:url . "https://github.com/protesilaos/doric-themes")
       (:keywords "faces" "theme" "accessibility")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "4bb9380535da564a3f8209f568075e4c46d41866"))])
+      (:commit . "7e3ff9bde475225a2699f43d2f7c33136ae09856"))])
  (drepl
   . [(0 4 0 20260715 8) ((emacs (29 1)) (comint-mime (0 7)))
      "REPL protocol for the dumb terminal" tar
@@ -1167,7 +1167,7 @@
       (:url . "https://elpa.gnu.org/packages/elisp-benchmarks.html")
       (:commit . "583951606e4e19fd53acd8c5691210b9acb524d7"))])
  (ellama
-  . [(1 35 0 0 20261212 1)
+  . [(1 36 0 0 20261218 2)
      ((emacs (28 1)) (llm (0 33 0)) (plz (0 8)) (transient (0 7))
       (compat (29 1)) (yaml (1 2 3)))
      "Tool for interacting with LLMs" tar
@@ -1175,7 +1175,7 @@
       (:keywords "help" "local" "tools")
       (:maintainer "Sergey Kostyaev" . "sskostyaev@gmail.com")
       (:authors ("Sergey Kostyaev" . "sskostyaev@gmail.com"))
-      (:commit . "3170ab5734ffd3aa12d7c5aa10a34306492450ce"))])
+      (:commit . "81bc3dca3e0b46d713d6e60bdc560061003550fa"))])
  (emacs-gc-stats
   . [(1 4 2 0 20231206 152254) ((emacs (25 1)))
      "Collect Emacs GC statistics" tar
@@ -1234,7 +1234,7 @@
       (:authors ("Jorgen Schäfer" . "forcer@forcix.cx"))
       (:commit . "6f704fd3c12f35e059700aaeb43ae64c35ad81b2"))])
  (emureader
-  . [(0 4 1 0 20261216 15) ((emacs (32 0 50)))
+  . [(0 4 1 0 20261217 16) ((emacs (32 0 50)))
      "General-purpose document reader" tar
      ((:url . "https://codeberg.org/MonadicSheep/emureader")
       (:keywords "lisp" "files" "tools")
@@ -1242,7 +1242,7 @@
 		   ("Tushar" . "tusharhero@sdf.org"))
       (:authors ("Divya Ranjan Pattanaik" . "divya@dialetheia.xyz")
 		("Tushar" . "tusharhero@sdf.org"))
-      (:commit . "105e8f4add03c75b066806e857e47820a0843dcc"))])
+      (:commit . "302b500a0b9e8cd8270b655e4713301f8d18236c"))])
  (engrave-faces
   . [(0 3 1 0 20240421 82802) ((emacs (27 1)))
      "Convert font-lock faces to other formats" tar
@@ -1289,7 +1289,7 @@
 		 . "storm@cua.dk"))
       (:commit . "5e83523752a47231af64c352fe4af57ad44dc456"))])
  (ess
-  . [(26 5 0 0 20260928 8) ((emacs (25 1))) "Emacs Speaks Statistics"
+  . [(26 5 0 0 20261218 10) ((emacs (25 1))) "Emacs Speaks Statistics"
      tar
      ((:url . "https://ess.r-project.org/")
       (:maintainer "ESS Core Team" . "ESS-core@r-project.org")
@@ -1305,7 +1305,7 @@
 		("Vitalie Spinu" . "spinuvit@gmail.com")
 		("Lionel Henry" . "lionel.hry@gmail.com")
 		("J. Alexander Branham" . "alex.branham@gmail.com"))
-      (:commit . "bb8f50f08798928c71fce20c7ea92fa16dbece0a"))])
+      (:commit . "464609d09211818da64c25b26ddaeeac5c19e8f2"))])
  (excorporate
   . [(1 1 3 0 20250627 211849)
      ((fsm (0 2 1)) (soap-client (3 2 0)) (url-http-ntlm (2 0 6))
@@ -1728,7 +1728,7 @@
       (:authors ("Oleh Krehel" . "ohwoeowho@gmail.com"))
       (:commit . "84a9db01eff1fcc52ad054c5ad3c22316739573f"))])
  (hyperbole
-  . [(9 3 4 0 20261216 2) ((emacs (28)))
+  . [(9 3 4 0 20261218 3) ((emacs (28)))
      "GNU Hyperbole: The Everyday Hypertextual Information Manager"
      tar
      ((:url . "http://www.gnu.org/software/hyperbole")
@@ -1738,7 +1738,7 @@
       (:maintainer ("Robert Weiner" . "rsw@gnu.org")
 		   ("Mats Lidell" . "matsl@gnu.org"))
       (:authors ("Robert Weiner" . "rsw@gnu.org"))
-      (:commit . "d75f6b6fea834a48a469f4dc24d1234b274b05c2"))])
+      (:commit . "c2ace7015edce05081317c5d73913a8f2a112f4b"))])
  (ibuffer-sidebar
   . [(1 0 0 0 20260718 2) ((emacs (29 1))) "Sidebar for `ibuffer'" tar
      ((:url . "https://github.com/jojojames/ibuffer-sidebar")
@@ -2080,14 +2080,14 @@
       (:authors ("Sean Whitton" . "spwhitton@spwhitton.name"))
       (:commit . "00b8f65effe4f2673e6450d70000644b266aa78a"))])
  (llm
-  . [(0 34 2 0 20261212 2)
+  . [(0 34 2 0 20261217 3)
      ((emacs (28 1)) (plz (0 8)) (plz-event-source (0 1 1))
       (plz-media-type (0 2 1)) (compat (29 1)))
      "Interface to pluggable llm backends" tar
      ((:url . "https://github.com/ahyatt/llm")
       (:maintainer "Andrew Hyatt" . "ahyatt@gmail.com")
       (:authors ("Andrew Hyatt" . "ahyatt@gmail.com"))
-      (:commit . "9cf5e9fae35e7f919c255243121a7707f06bab00"))])
+      (:commit . "af452725c542f780141cde5b6b43181de2dc2149"))])
  (lmc
   . [(1 4 0 20230105 113402) ((emacs (24)) (cl-lib (0 5)))
      "Little Man Computer in Elisp" tar
@@ -2506,22 +2506,22 @@
       (:authors ("Michael Heerdegen" . "michael_heerdegen@web.de"))
       (:commit . "643a866f578d04d81a1fa6fd6a61dd49d80c23b3"))])
  (orderless
-  . [(1 8 0 20261128 2) ((emacs (27 1)) (compat (31)))
+  . [(1 8 0 20261218 4) ((emacs (27 1)) (compat (31)))
      "Completion style for matching regexps in any order" tar
      ((:url . "https://github.com/oantolin/orderless")
       (:keywords "matching" "completion")
       (:maintainer ("Omar Antolín Camarena" . "omar@matem.unam.mx")
 		   ("Daniel Mendler" . "mail@daniel-mendler.de"))
       (:authors ("Omar Antolín Camarena" . "omar@matem.unam.mx"))
-      (:commit . "4ca773f20884ce49d142bd9f45da067edb415473"))])
+      (:commit . "e4e508a90f8f9c3e04fdf4b6e8348ecd3ac141ce"))])
  (org
-  . [(10 0 -1 0 20261216 1254) ((emacs (28 2)) (compat (31)))
+  . [(10 0 -1 0 20261217 1257) ((emacs (28 2)) (compat (31)))
      "Outline-based notes management and organizer" tar
      ((:url . "https://orgmode.org")
       (:keywords "outlines" "hypermedia" "calendar" "text")
       (:maintainer "Ihor Radchenko" . "yantar92@posteo.net")
       (:authors ("Carsten Dominik" . "carsten.dominik@gmail.com"))
-      (:commit . "8438fcd151bc4c6f1db32e67872bf9ee510a204e"))])
+      (:commit . "5bab7f1952af67eb3713750b0d59e05897f634b7"))])
  (org-contacts
   . [(1 3 0 20260924 20) ((emacs (29 1)) (org (9 7)))
      "Contacts management system for Org mode" tar
@@ -2862,10 +2862,10 @@
       (:authors ("Paul D. Nelson" . "nelson.paul.david@gmail.com"))
       (:commit . "731d92247aab0a51c208d0fe196db3dec0d1b2e9"))])
  (project
-  . [(0 12 0 0 20261217 1) ((emacs (26 1)) (xref (1 7 0)))
+  . [(0 12 0 0 20261218 2) ((emacs (26 1)) (xref (1 7 0)))
      "Operations on the current project" tar
      ((:url . "https://elpa.gnu.org/packages/project.html")
-      (:commit . "596c074e936e0addb99ab6ad8fca77ab2c129608"))])
+      (:commit . "00792d2bfdf7ee57cef9fd2966f971a5afce5258"))])
  (psgml
   . [(1 3 5 0 20221229 184738) nil
      "SGML-editing mode with parsing support" tar
@@ -3845,14 +3845,14 @@
       (:authors ("Stefan Kangas" . "stefankangas@gmail.com"))
       (:commit . "0f20f8b59011471523b650cf1a3478a04362083d"))])
  (use-package
-   . [(2 4 6 0 20261130 49) ((emacs (25)) (bind-key (2 4)))
+   . [(2 4 6 0 20261218 50) ((emacs (25)) (bind-key (2 4)))
       "A configuration macro for simplifying your .emacs" tar
       ((:url . "https://github.com/jwiegley/use-package")
        (:keywords "dotemacs" "startup" "speed" "config" "package"
 		  "extensions")
        (:maintainer "John Wiegley" . "johnw@newartisans.com")
        (:authors ("John Wiegley" . "johnw@newartisans.com"))
-       (:commit . "9bf212f7a51f1130c323a9b90a256e622d825027"))])
+       (:commit . "00792d2bfdf7ee57cef9fd2966f971a5afce5258"))])
  (validate
   . [(1 0 4 0 20180215 204244)
      ((emacs (24 1)) (cl-lib (0 5)) (seq (2 16)))

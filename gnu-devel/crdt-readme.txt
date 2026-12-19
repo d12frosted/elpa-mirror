@@ -70,7 +70,8 @@
 
   Connection URLs look like `ein://ipaddress:6530'. Note if you want to
   connect to a TLS port (for servers configured according to 2.7), the
-  URLs instead look like `eins://ipaddress:6540'.
+  URLs instead look like `eins://ipaddress:6540'. If the server uses
+  default port settings, `ipaddress' just works.
 
 
 2.4 Navigate through sessions
@@ -159,6 +160,10 @@
         `crdt-use-stunnel' to `t'. The secure port field when starting
         sessions (`M-x crdt-share-buffer') can then be used to specify a
         TLS port.
+
+        For clients, customize `crdt-default-tls' to `t' to attempt TLS
+        connection by default. If TLS connection fails, we automatically
+        fallback to plain text connection.
 
 
 [stunnel] <https://www.stunnel.org/>

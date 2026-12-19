@@ -1100,15 +1100,18 @@ Assistant".  <file:imgs/reasoning-models.gif>
 4.6 Task Tool Subagents
 ───────────────────────
 
-  Ellama provides two tools for delegating work to an asynchronous
-  sub-agent.  Use `task' with a free-form prompt and
-  `task_from_template' with a prompt template. Keeping these call shapes
+  Ellama provides three tools for working with asynchronous sub-agents.
+  Use `task' with a free-form prompt, `task_from_template' with a prompt
+  template, and `follow_up_task' to send a follow-up question or extra
+  task to an existing sub-agent session.  Keeping these call shapes
   separate makes both arguments and validation errors easier for local
   models to follow.
 
-  Both tools return control to the parent model immediately. The
+  All three tools return control to the parent model immediately.  The
   sub-agent reports its final result by calling the injected
-  `report_result' tool. If it finishes a turn without reporting a
+  `report_result' tool.  Ellama prepends `Subagent session_id: <id>' to
+  every returned sub-agent result so the main agent can reference that
+  session later.  If a sub-agent finishes a turn without reporting a
   result, Ellama sends `ellama-tools-subagent-continue-prompt' until the
   task is complete or `ellama-tools-subagent-default-max-steps' is
   reached.
@@ -1186,6 +1189,26 @@ Assistant".  <file:imgs/reasoning-models.gif>
   This keeps large prompts out of the main agent context while still
   letting skills bundle reusable task prompts next to their `SKILL.md'
   files.
+
+  Use `follow_up_task' to ask a follow-up question, clarify
+  requirements, or assign another step to an existing sub-agent without
+  losing its conversation context:
+
+  ┌────
+  │ {
+  │   "session_id": "subagent-session-id",
+  │   "description": "Check error handling in the parser too and report what you find."
+  │ }
+  └────
+
+  `follow_up_task' resets the sub-agent's step counter, loop state, and
+  `report_result' callback, then starts a fresh agentic loop inside the
+  same sub-agent session so it must finish the new request and report a
+  new result.  If the sub-agent is still finishing its closing turn
+  right after `report_result', Ellama queues the follow-up and starts it
+  as soon as that turn finishes.  A parent session can only follow up
+  sub-agents it started, and sub-agents cannot call `follow_up_task'
+  themselves.
 
 
 4.7 Plan-and-Act Agent Loop
@@ -1376,8 +1399,23 @@ Assistant".  <file:imgs/reasoning-models.gif>
     tool call exceeds this limit or the local input scan is incomplete.
   • `ellama-tools-irreversible-unknown-tool-action': Default action for
     unknown MCP tools (`warn' or `allow').
+  • `ellama-tools-irreversible-tool-effects': Alist mapping full MCP
+    tool identities (such as `"mcp-files/copy_file"') to local effect
+    contracts (`local-copy', `local-batch', `event-publication',
+    `release-publication', `money-transfer', or `sqlite-script'). Set
+    this only for tools whose argument semantics you have verified.
+  • `ellama-tools-irreversible-shell-command-effects': Alist mapping
+    trusted local CLI program names (such as `"sandwalk"') or absolute
+    executable paths to `local-reversible' or a plist `(:effect
+    local-reversible :subcommands ...)'.  Only simple literal shell
+    commands without pipes, chaining, redirections, or expansions
+    match. Set this only for local CLI tools whose effects you trust.
   • `ellama-tools-irreversible-require-typed-confirm': Require typed
     phrase for irreversible warnings.
+  • `ellama-tools-irreversible-typed-confirm-phrase': Exact phrase you
+    must type to confirm an irreversible warning when
+    `ellama-tools-irreversible-require-typed-confirm' is enabled
+    (default `"I UNDERSTAND THIS CANNOT BE UNDONE"').
   • `ellama-tools-irreversible-project-overrides-enabled': Enable
     project-local irreversible override policy.
   • `ellama-tools-irreversible-project-overrides-file': Project policy

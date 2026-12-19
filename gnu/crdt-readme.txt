@@ -1,18 +1,3 @@
-Table of Contents
-─────────────────
-
-1. Introduction
-2. Usage
-.. 1. Installation
-.. 2. Start a shared session
-.. 3. Join a session
-.. 4. Navigate through sessions
-.. 5. Stop sharing
-.. 6. Disconnect from a session
-.. 7. Fancy stuff
-.. 8. What if we don't have a public IP?
-
-
 1 Introduction
 ══════════════
 
@@ -70,9 +55,8 @@ Table of Contents
   6530), optional password and your display name (default to your
   current `(user-full-name)').
 
-  Experimental settings: "Secure Port" specifies TLS port, and "Command
-  Functions" specifies user permissions. It's ok to just use the default
-  values.
+  Experimental settings: "Command Functions" specifies user
+  permissions. It's ok to just use the default values.
 
 
 2.3 Join a session
@@ -83,6 +67,10 @@ Table of Contents
   If the server has provided the permission (this is the default case),
   connected user may also add their buffers to the session via `M-x
   crdt-share-buffer'.
+
+  Connection URLs look like `ein://ipaddress:6530'. Note if you want to
+  connect to a TLS port (for servers configured according to 2.7), the
+  URLs instead look like `eins://ipaddress:6540'.
 
 
 2.4 Navigate through sessions
@@ -160,6 +148,23 @@ Table of Contents
         customize this behavior using variable
         `crdt-comint-share-input-history'.
 
+  TLS connection
+        Clients need no special configuration but servers need [stunnel]
+        and either an existing TLS certificate, or `certtool' from
+        [GnuTLS] for generating self-signed certificate.
+
+        For servers, configure paths `crdt-tls-certificate' and
+        `crdt-tls-private-key' (ok to leave both as default if you're
+        going to generate self-signed certificate), then set
+        `crdt-use-stunnel' to `t'. The secure port field when starting
+        sessions (`M-x crdt-share-buffer') can then be used to specify a
+        TLS port.
+
+
+[stunnel] <https://www.stunnel.org/>
+
+[GnuTLS] <https://www.gnutls.org/>
+
 
 2.8 What if we don't have a public IP?
 ──────────────────────────────────────
@@ -181,18 +186,6 @@ Table of Contents
     half a minute), however it gets much faster after the connection is
     established.
 
-  • You can use Teredo to get a public routable IPv6 address.  One free
-    software implementation is Miredo. Get it from your favorite package
-    manager or from [their website].  A typical usage is (run as root)
-    ┌────
-    │ # /usr/local/sbin/miredo
-    │ # ifconfig teredo
-    └────
-    The `ifconfig' command should print the information of your IPv6
-    address.  Now your traffic go through IPv6, and once you start a
-    `crdt.el' session, your friends should be able to join using the
-    IPv6 address.  For more information, see the user guide on the
-    Miredo website.
 
   • You can use SSH port forwarding if you have a VPS with public IP.
     Example usage:
@@ -208,9 +201,44 @@ Table of Contents
     │ GatewayPorts yes
     └────
 
+  • For other tunneling solutions, see
+    <https://github.com/anderspitman/awesome-tunneling>
+
 
 [tuntox] <https://gitlab.com/gjedeer/tuntox>
 
 [Tox] <https://tox.chat>
 
-[their website] <https://www.remlab.net/miredo/>
+
+3 Service
+═════════
+
+  `crdt.el' uses emacs' built in `(make-network-process)' to exchange
+  elisp messages between clients, see `crdt--format-message'.
+
+  You can see these messages in within emacs with `(setq
+  crdt--log-network-traffic t)' and outside emacs with `nc' or `telnet'.
+  ┌────
+  │ nc localhost 6530 <<< '(hello "0.3.0")'
+  └────
+
+  Demonstrating `(hello)', `(get)', and `(leave)'
+  ┌────
+  │ telnet localhost 6530
+  │ ...
+  │ (hello "0.3.0")
+  │ 
+  │   (login 2)(add "testfile.org") ....
+  │ 
+  │ (get "testfile.org")
+  │   (sync "testfile.org" (#("FILE CONTENTS ....
+  │ 
+  │ (leave 2)
+  └────
+
+
+3.1 Messages
+────────────
+
+  hello, leave, get, cursor, overlay-move, overlay-remove, overlay-put,
+  return, var, ready

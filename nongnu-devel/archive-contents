@@ -446,7 +446,7 @@
       (:authors ("Akib Azmain Turja" . "akib@disroot.org"))
       (:commit . "c8d54d649872bfe7b2b9f49ae5c2addbf12d3b99"))])
  (ebuild-mode
-  . [(1 90 0 20261109 0) ((emacs (26 3)))
+  . [(1 90 0 20261216 2) ((emacs (26 3)))
      "edit ebuild and eclass files" tar
      ((:keywords "languages" "processes")
       (:maintainer "Gentoo Emacs project" . "emacs@gentoo.org")
@@ -455,7 +455,7 @@
 		("Christian Faulhammer" . "fauli@gentoo.org")
 		("Ulrich Müller" . "ulm@gentoo.org"))
       (:url . "https://elpa.nongnu.org/nongnu/ebuild-mode.html")
-      (:commit . "080f9f62b3cd5a8651c4d159df5960261f770083"))])
+      (:commit . "4245b0d5f1ee041953f873b5e01d10b28ca400f2"))])
  (edit-indirect
   . [(0 1 13 0 20240128 11949) ((emacs (24 3)))
      "Edit regions in separate buffers" tar
@@ -1064,7 +1064,7 @@
       (:authors ("Pranshu Sharma" . "pranshu@bauherren.ovh"))
       (:commit . "673c27eb86ced050c6b3f46920d081fcb257fee4"))])
  (helm
-  . [(4 0 9 0 20261217 35) ((helm-core (4 0 9)) (wfnames (1 2)))
+  . [(4 0 9 0 20261218 36) ((helm-core (4 0 9)) (wfnames (1 2)))
      "Helm is an Emacs incremental and narrowing framework" tar
      ((:url . "https://emacs-helm.github.io/helm/")
       (:keywords "helm" "convenience" "files" "buffers" "grep"
@@ -1072,14 +1072,14 @@
 		 "package")
       (:maintainer "Thierry Volpiatto" . "thievol@posteo.net")
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
-      (:commit . "88405aa6bad4e3f47cb4845b0236705ffeb94ab1"))])
+      (:commit . "e2020a42e4091c85b149408b2bfdb12ac0082817"))])
  (helm-core
-  . [(4 0 9 0 20261217 35) ((emacs (25 1)) (async (2 0)))
+  . [(4 0 9 0 20261218 36) ((emacs (25 1)) (async (2 0)))
      "Development files for Helm" tar
      ((:url . "https://emacs-helm.github.io/helm/")
       (:maintainer "Thierry Volpiatto" . "thievol@posteo.net")
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
-      (:commit . "88405aa6bad4e3f47cb4845b0236705ffeb94ab1"))])
+      (:commit . "e2020a42e4091c85b149408b2bfdb12ac0082817"))])
  (hermes
   . [(0 9 6 0 20261203 0)
      ((emacs (29 1)) (keymap-popup (0 4 0)) (websocket (1 15))
@@ -1171,12 +1171,12 @@
       (:authors ("Victor Ren" . "victorhge@gmail.com"))
       (:commit . "b4bffe2abbd021c6fd3f2e361ca89dd211080b1d"))])
  (inf-clojure
-  . [(3 4 0 0 20261205 6) ((emacs (28 1)) (clojure-mode (5 11)))
+  . [(3 4 0 0 20261218 22) ((emacs (28 1)) (clojure-mode (5 11)))
      "Basic interaction with a Clojure REPL" tar
      ((:url . "https://github.com/clojure-emacs/inf-clojure")
       (:keywords "processes" "comint" "clojure")
       (:maintainer "Bozhidar Batsov" . "bozhidar@batsov.dev")
-      (:commit . "d0fe4f825ce2d816406a27736afb7284f9431b4c"))])
+      (:commit . "61f68c3f4d2a1f476febef335b18e76ef831fc71"))])
  (inf-ruby
   . [(2 9 0 0 20251224 21617) ((emacs (26 1)))
      "Run a Ruby process in a buffer" tar
