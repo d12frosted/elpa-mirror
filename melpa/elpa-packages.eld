@@ -1893,7 +1893,7 @@
   (firecode-theme :url "https://github.com/emacsfodder/emacs-firecode-theme")
   (fireplace :url "https://github.com/johanvts/emacs-fireplace")
   (firestarter :url "https://depp.brause.cc/firestarter.git")
-  (firrtl-mode :url "https://github.com/IBM/firrtl-mode")
+  (firrtl-mode :url "https://github.com/IBM-Labs/firrtl-mode")
   (firstly-search :url "https://github.com/Anoncheg1/firstly-search")
   (fish-completion :url "https://github.com/LemonBreezes/emacs-fish-completion")
   (fish-mode :url "https://github.com/wwwjfy/emacs-fish")

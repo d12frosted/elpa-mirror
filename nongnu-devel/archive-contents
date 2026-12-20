@@ -111,11 +111,11 @@
       (:authors ("Michal Nazarewicz" . "mina86@mina86.com"))
       (:commit . "640a32f6ccdd9d93279342882be2389e1d3abd01"))])
  (autothemer
-  . [(0 2 19 0 20261213 2) ((dash (2 10 0)) (emacs (26 1)))
+  . [(0 2 20 0 20261220 1) ((dash (2 10 0)) (emacs (26 1)))
      "Conveniently define themes" tar
      ((:url . "https://github.com/jasonm23/autothemer")
       (:maintainer "Jason Milkins" . "jasonm23@gmail.com")
-      (:commit . "8c349c23d2ccb91ef2cfec0306e4f3d1d21f9652"))])
+      (:commit . "092b915643be519e535513004a228d4ed43a87b7"))])
  (base32
   . [(1 0 0 20250312 200047) ((emacs (27 1))) "Base32 support" tar
      ((:url . "https://gitlab.com/fledermaus/totp.el")
@@ -396,13 +396,13 @@
       (:authors ("Alex Lu" . "https://github.com/alexluigit"))
       (:commit . "bf164ee21e128837ede59be03836a9900c4a41be"))])
  (doc-show-inline
-  . [(0 1 0 20260108 134251) ((emacs (29 1)))
+  . [(0 1 0 20261220 49) ((emacs (29 1)))
      "Show doc-strings found in external files" tar
      ((:url . "https://codeberg.org/ideasman42/emacs-doc-show-inline")
       (:keywords "convenience")
       (:maintainer "Campbell Barton" . "ideasman42@gmail.com")
       (:authors ("Campbell Barton" . "ideasman42@gmail.com"))
-      (:commit . "4a81b89873f8d3594b7d7b65c15f86ec6c49e40c"))])
+      (:commit . "351972b811b2fc6760dc15ffe5d4ab7afe0ce443"))])
  (dockerfile-mode
   . [(1 9 0 20251221 114459) ((emacs (24)))
      "Major mode for editing Docker's Dockerfiles" tar
@@ -1855,13 +1855,13 @@
       (:keywords "project" "convenience")
       (:commit . "f5fd18aa810c3d3269188cbbd731ddc09006f8f5"))])
  (rust-mode
-  . [(1 0 6 0 20261216 53) ((emacs (25 1)))
+  . [(1 0 6 0 20261219 54) ((emacs (25 1)))
      "A major-mode for editing Rust source code" tar
      ((:url . "https://github.com/rust-lang/rust-mode")
       (:keywords "languages")
       (:maintainer "Mozilla" . "rust-mode@noreply.github.com")
       (:authors ("Mozilla" . "rust-mode@noreply.github.com"))
-      (:commit . "ef4fbf52c2ae523509e748c43632ead0f1688e01"))])
+      (:commit . "0a2e75dbbb31e9b16a56eee4e9a999d18c8d882f"))])
  (sapling
   . [(0 3 2 0 20260830 1) ((emacs (26 1)) (transient (0 3 0)))
      "Fast interface for Sapling" tar

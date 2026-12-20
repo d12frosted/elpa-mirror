@@ -109,11 +109,11 @@
       (:authors ("Michal Nazarewicz" . "mina86@mina86.com"))
       (:commit . "ce10da580513a2969d14e894d9be658ffa855e0d"))])
  (autothemer
-  . [(0 2 19) ((dash (2 10 0)) (emacs (26 1)))
+  . [(0 2 20) ((dash (2 10 0)) (emacs (26 1)))
      "Conveniently define themes" tar
      ((:url . "https://github.com/jasonm23/autothemer")
       (:maintainer "Jason Milkins" . "jasonm23@gmail.com")
-      (:commit . "d5917521c1a0431d59431bbf1e8296affd7ddddb"))])
+      (:commit . "cdc9fdc13ca074b3d8fc25c9104d35c00773f858"))])
  (base32
   . [(1 0) ((emacs (27 1))) "Base32 support" tar
      ((:url . "https://gitlab.com/fledermaus/totp.el")
