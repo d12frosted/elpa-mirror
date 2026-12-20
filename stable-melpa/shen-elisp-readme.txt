@@ -1,4 +1,4 @@
-This is an implemenatation of the Shen programming language in
+This is an implementation of the Shen programming language in
 Elisp. The end goal is to provide:
 
 1. An easy way to play with Shen with no other installation

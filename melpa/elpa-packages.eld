@@ -5279,7 +5279,7 @@
   (shelldoc :url "https://github.com/mhayashi1120/Emacs-shelldoc")
   (shelldon :url "https://github.com/Overdr0ne/shelldon")
   (shelltest-mode :url "https://github.com/rtrn/shelltest-mode")
-  (shen-elisp :url "https://github.com/deech/shen-elisp")
+  (shen-elisp :url "https://github.com/pierre-rouleau/shen-elisp")
   (shenshou :url "https://github.com/redguardtoo/shenshou")
   (shexc-ts-mode :url "https://github.com/ericprud/shexc-mode-for-emacs")
   (shfmt :url "https://github.com/purcell/emacs-shfmt")

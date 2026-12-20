@@ -2,15 +2,20 @@
  • Building package sequed
 From https://github.com/brannala/sequed
 Updating /mnt/store/melpa/working/sequed/
-Checking out 42cf5e8363a26d7cf63d8d212d21ad16dbbb8323
+Checking out 2edec3934c0c695d8c4c891c7801d02d556e624a
 Copying files (->) and directories (=>)
   from /mnt/store/melpa/working/sequed/
-  to /tmp/sequed-eX3SGb/sequed-20261219.1010/
+  to /tmp/sequed-dMHiS4/sequed-20261219.2001/
     sequed-bam.el -> sequed-bam.el
     sequed.el -> sequed.el
-Created sequed-20261219.1010.tar containing:
-  sequed-20261219.1010/
-  sequed-20261219.1010/sequed-bam.el
-  sequed-20261219.1010/sequed-pkg.el
-  sequed-20261219.1010/sequed.el
-Built sequed in 3.105s, finished at 2026-12-19T19:31:20+0000
+    pileup/Makefile -> pileup/Makefile
+    pileup/sequed-pileup.c -> pileup/sequed-pileup.c
+Created sequed-20261219.2001.tar containing:
+  sequed-20261219.2001/
+  sequed-20261219.2001/pileup/
+  sequed-20261219.2001/pileup/Makefile
+  sequed-20261219.2001/pileup/sequed-pileup.c
+  sequed-20261219.2001/sequed-bam.el
+  sequed-20261219.2001/sequed-pkg.el
+  sequed-20261219.2001/sequed.el
+Built sequed in 3.491s, finished at 2026-12-19T23:42:15+0000
