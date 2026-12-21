@@ -544,12 +544,12 @@
       (:maintainer "Daniel Mendler" . "mail@daniel-mendler.de")
       (:commit . "3c64214db5cd61a8f8186e4dce89c0e04be1652c"))])
  (consult-denote
-  . [(0 5 1) ((emacs (28 1)) (denote (4 0 0)) (consult (2 2)))
+  . [(0 5 2) ((emacs (28 1)) (denote (4 0 0)) (consult (2 2)))
      "Use Consult in tandem with Denote" tar
      ((:url . "https://github.com/protesilaos/consult-denote")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "0fbd723e7f4d824902b0a4b712b92c66a1eaf97e"))])
+      (:commit . "11760b089a488c2003e66e912ea620d48ec4b4ec"))])
  (consult-hoogle
   . [(0 8 1) ((emacs (28 1)) (consult (2 0)))
      "Hoogle frontend using consult" tar

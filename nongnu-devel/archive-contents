@@ -1106,13 +1106,13 @@
       (:authors ("Nikolaj Schumacher" . "bugs*nschumde"))
       (:commit . "965b18dd69eff4457e17c9e84b3cbfdbfca2ddfb"))])
  (hl-block-mode
-  . [(0 2 0 20251230 73140) ((emacs (29 1)))
-     "Highlighting nested blocks" tar
+  . [(0 2 0 20261220 24) ((emacs (29 1))) "Highlighting nested blocks"
+     tar
      ((:url . "https://codeberg.org/ideasman42/emacs-hl-block-mode")
       (:keywords "convenience" "faces")
       (:maintainer "Campbell Barton" . "ideasman42@gmail.com")
       (:authors ("Campbell Barton" . "ideasman42@gmail.com"))
-      (:commit . "8f66a89196dec2f9b5f9a58b769e64c190493064"))])
+      (:commit . "25f533e2e25bb15f79489539c3e9c28592368b50"))])
  (hl-column
   . [(1 0 0 20221128 50752) ((emacs (24 1)))
      "Highlight the current column" tar

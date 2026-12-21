@@ -2877,6 +2877,7 @@
   (igist :url "https://github.com/KarimAziev/igist")
   (ignoramus :url "https://github.com/rolandwalker/ignoramus")
   (igv :url "https://bitbucket.org/sbarbit/eigv")
+  (ilist-plus :url "https://github.com/benleis1/ilist-plus")
   (image+ :url "https://github.com/emacsorphanage/image-plus")
   (image-archive :url "https://github.com/mhayashi1120/Emacs-image-archive")
   (image-dired+ :url "https://github.com/mhayashi1120/Emacs-image-diredx")
