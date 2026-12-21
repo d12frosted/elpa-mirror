@@ -1,6 +1,6 @@
 This package exposes a buffer-local variable that can be used to access
 the progress of stealthy fontifications (used when `jit-lock-stealth-time' is non-nil).
-This can the be displayed in the mode-line to indicate the state of fontification.
+This can be displayed in the mode-line to indicate the state of fontification.
 
 ; Usage
 

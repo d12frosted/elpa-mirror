@@ -22,6 +22,18 @@ cursor left."
 (add-hook 'Buffer-menu-mode-hook #'firstly-search-buffermenu-mode)
 (add-hook 'bookmark-bmenu-mode-hook #'firstly-search-bookmarks-mode)
 
+Modern way, after installation from MELPA:
+
+(use-package firstly-search
+  :ensure t
+  :demand (daemonp)
+  :hook ((dired-mode          . firstly-search-dired-mode)
+         (package-menu-mode   . firstly-search-package-mode)
+         (Buffer-menu-mode    . firstly-search-buffermenu-mode)
+         (bookmark-bmenu-mode . firstly-search-bookmarks-mode)
+         (recentf-dialog-mode . firstly-search-recentf-mode)
+         (ibuffer-mode        . firstly-search-ibuffer-mode)))
+
 ;; Customization:
 
 M-x customize-group RET firstly-search

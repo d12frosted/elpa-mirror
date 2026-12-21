@@ -13,7 +13,7 @@
 
   I recommend using it with Evil though Evil is optional.
 
-  Tested on Emacs 25, 26, 27, 28
+  Tested on Emacs 26, 27, 28
 
 
 [https://github.com/redguardtoo/evil-nerd-commenter/actions/workflows/test.yml/badge.svg]
@@ -220,25 +220,25 @@
   ┌────
   │ (defun my-current-line-html-p (paragraph-region)
   │   (let* ((line (buffer-substring-no-properties (line-beginning-position)
-  │ 					       (line-end-position)))
-  │ 	 (re (format "^[ \t]*\\(%s\\)?[ \t]*</?[a-zA-Z]+"
-  │ 		     (regexp-quote (evilnc-html-comment-start)))))
+  │                                                (line-end-position)))
+  │          (re (format "^[ \t]*\\(%s\\)?[ \t]*</?[a-zA-Z]+"
+  │                      (regexp-quote (evilnc-html-comment-start)))))
   │     ;; current paragraph does contain html tag
   │     (if (and (>= (point) (car paragraph-region))
-  │ 	     (string-match-p re line))
-  │ 	t)))
+  │              (string-match-p re line))
+  │         t)))
   │ 
   │ (defun my-evilnc-comment-or-uncomment-paragraphs (&optional num)
   │   "Comment or uncomment NUM paragraphs which might contain html tags."
   │   (interactive "p")
   │   (unless (featurep 'evil-nerd-commenter) (require 'evil-nerd-commenter))
   │   (let* ((paragraph-region (evilnc--get-one-paragraph-region))
-  │ 	 (html-p (or (save-excursion
-  │ 		       (sgml-skip-tag-backward 1)
-  │ 		       (my-current-line-html-p paragraph-region))
-  │ 		     (save-excursion
-  │ 		       (sgml-skip-tag-forward 1)
-  │ 		       (my-current-line-html-p paragraph-region)))))
+  │          (html-p (or (save-excursion
+  │                        (sgml-skip-tag-backward 1)
+  │                        (my-current-line-html-p paragraph-region))
+  │                      (save-excursion
+  │                        (sgml-skip-tag-forward 1)
+  │                        (my-current-line-html-p paragraph-region)))))
   │     (if html-p (evilnc-comment-or-uncomment-html-paragraphs num)
   │       (evilnc-comment-or-uncomment-paragraphs num))))
   └────
@@ -514,7 +514,7 @@
   │   (lambda ()
   │     ;; Preferred comment style
   │     (setq comment-start "// "
-  │ 	  comment-end "")))
+  │           comment-end "")))
   └────
 
   Thanks for [Andrew Pennebaker (aka mcandre)] providing this tip.
@@ -563,10 +563,10 @@
   │ (with-eval-after-load 'evil-nerd-commenter
   │   (defun my-comment-or-uncomment-region (beg end)
   │     (let* ((comment-start "aaa")
-  │ 	   (comment-end "bbb"))
+  │            (comment-end "bbb"))
   │       (evilnc-comment-or-uncomment-region-internal beg end)))
   │   (setq evilnc-comment-or-uncomment-region-function
-  │ 	'my-comment-or-uncomment-region))
+  │         'my-comment-or-uncomment-region))
   └────
 
 
@@ -594,3 +594,20 @@
 ════════════
 
   Report bug at <https://github.com/redguardtoo/evil-nerd-commenter>.
+
+
+10 License
+══════════
+
+  This program is free software: you can redistribute it and/or modify
+  it under the terms of the [GNU General Public License] as published by
+  the Free Software Foundation, either version 3 of the License, or (at
+  your option) any later version.
+
+  This program is distributed in the hope that it will be useful, but
+  WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the [GNU
+  General Public License] for more details.
+
+
+[GNU General Public License] <file:LICENSE>

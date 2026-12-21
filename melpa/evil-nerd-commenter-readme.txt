@@ -1,4 +1,3 @@
-
 This program emulates nerd-commenter.vim by Marty Grenfell.
 
 It helps you comment/uncomment multiple lines without selecting them.
