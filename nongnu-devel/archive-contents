@@ -1356,7 +1356,7 @@
       (:authors ("Jon Oddie" . "j.j.oddie@gmail.com"))
       (:commit . "d0928626b4711dcf9f8f90439d23701118724199"))])
  (magit
-  . [(4 7 2 0 20261208 12)
+  . [(4 7 2 0 20261218 13)
      ((emacs (28 1)) (compat (31 1)) (cond-let (1 1)) (llama (1 0))
       (magit-section (4 7)) (seq (2 24)) (transient (0 13))
       (with-editor (3 6)))
@@ -1368,9 +1368,9 @@
        ("Kyle Meyer" . "kyle@kyleam.com"))
       (:authors ("Marius Vollmer" . "marius.vollmer@gmail.com")
 		("Jonas Bernoulli" . "emacs.magit@jonas.bernoulli.dev"))
-      (:commit . "f9c65385873925ce2b626b994af972c90c27caaa"))])
+      (:commit . "bb4eb3011d6fd94df3fe4eeb26ec073e3c46c396"))])
  (magit-section
-  . [(4 7 2 0 20261208 12)
+  . [(4 7 2 0 20261218 13)
      ((emacs (28 1)) (compat (31 1)) (cond-let (1 1)) (llama (1 0))
       (seq (2 24)))
      "Sections for read-only buffers" tar
@@ -1379,7 +1379,7 @@
 		   . "emacs.magit@jonas.bernoulli.dev")
       (:authors
        ("Jonas Bernoulli" . "emacs.magit@jonas.bernoulli.dev"))
-      (:commit . "f9c65385873925ce2b626b994af972c90c27caaa"))])
+      (:commit . "bb4eb3011d6fd94df3fe4eeb26ec073e3c46c396"))])
  (markdown-mode
   . [(2 9 -3 0 20261221 32) ((emacs (28 1)))
      "Major mode for Markdown-formatted text" tar
@@ -1934,11 +1934,11 @@
       (:authors ("Christopher Wellons" . "wellons@nullprogram.com"))
       (:commit . "f3bf2c85149a316f6f806198ba1f560a04031b87"))])
  (slime
-  . [(2 32 -4 0 20261219 87) ((emacs (24 3)) (macrostep (0 9)))
+  . [(2 32 -4 0 20261221 88) ((emacs (24 3)) (macrostep (0 9)))
      "Superior Lisp Interaction Mode for Emacs" tar
      ((:url . "https://github.com/slime/slime")
       (:keywords "languages" "lisp" "slime")
-      (:commit . "7574ddd4cb60c831941ee7da2bb579ce6e1755aa"))])
+      (:commit . "db3ab6d9e3384157a6ef2aeeb125518a0ade40ec"))])
  (sly
   . [(1 0 43 0 20261028 155) ((emacs (24 5)))
      "Sylvester the Cat's Common Lisp IDE" tar
@@ -2192,11 +2192,11 @@
       (:authors ("Mark Tran" . "mark.tran@gmail.com"))
       (:commit . "7345ab821739aafa2ec079a71fa7de350a869f0e"))])
  (undo-fu
-  . [(0 5 0 20261022 55) ((emacs (25 1))) "Undo helper with redo" tar
+  . [(0 5 0 20261023 56) ((emacs (25 1))) "Undo helper with redo" tar
      ((:url . "https://codeberg.org/ideasman42/emacs-undo-fu")
       (:maintainer "Campbell Barton" . "ideasman42@gmail.com")
       (:authors ("Campbell Barton" . "ideasman42@gmail.com"))
-      (:commit . "005ce713932d46f305cfe36e8ae7aaa96aa63e66"))])
+      (:commit . "250baf7ab700bafc63349fd1dca35d53383fb5eb"))])
  (undo-fu-session
   . [(0 8 0 20260209 75408) ((emacs (28 1)))
      "Persistent undo, available between sessions" tar
@@ -2282,7 +2282,7 @@
       (:authors ("Akib Azmain Turja" . "akib@disroot.org"))
       (:commit . "5203d9379afaf6703746823a580c804e1dd98e08"))])
  (with-editor
-  . [(3 7 0 0 20261209 0)
+  . [(3 7 0 0 20261218 1)
      ((emacs (28 1)) (compat (31 1)) (cond-let (1 1)) (llama (1 0)))
      "Use the Emacsclient as $EDITOR" tar
      ((:url . "https://github.com/magit/with-editor")
@@ -2291,7 +2291,7 @@
 		   . "emacs.with-editor@jonas.bernoulli.dev")
       (:authors
        ("Jonas Bernoulli" . "emacs.with-editor@jonas.bernoulli.dev"))
-      (:commit . "160c8cfe18caf162b766ce178259dc99609a567c"))])
+      (:commit . "c4629bb44e54eb24fa3cd8b99779d7cb8f14d868"))])
  (with-simulated-input
   . [(3 0 0 20210602 224623) ((emacs (24 4)))
      "A macro to simulate user input non-interactively" tar

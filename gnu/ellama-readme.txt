@@ -546,7 +546,11 @@ Assistant".  <file:imgs/reasoning-models.gif>
     automatic session context compaction.
   • `ellama-naming-scheme': How to name new sessions.
   • `ellama-naming-provider': LLM provider for generating session names
-    by LLM. If not set `ellama-provider' will be used.
+    by LLM, or a function returning a provider or nil (called with the
+    session provider when it accepts an argument). Set it to
+    `#'ellama-provider-without-reasoning' to follow the active model
+    with reasoning disabled and avoid swapping local models in
+    memory. If not set, `ellama-provider' will be used.
 
 
 4.1.3 Task Providers and Media
@@ -1366,8 +1370,9 @@ Assistant".  <file:imgs/reasoning-models.gif>
   • `ellama-tools-dlp-llm-check-enabled': Enable the optional isolated
     LLM safety classifier (disabled by default).
   • `ellama-tools-dlp-llm-provider': Provider used for the isolated LLM
-    safety check.  When nil, it falls back to the extraction provider,
-    then the default provider.
+    safety check, or a resolver function returning a provider or
+    nil. When nil, it falls back to the extraction provider, then the
+    default provider.
   • `ellama-tools-dlp-llm-directions': Directions where the LLM detector
     may run (`input', `output', `prompt', or any combination).
   • `ellama-tools-dlp-llm-max-scan-size': Maximum bytes eligible for the
@@ -1379,13 +1384,13 @@ Assistant".  <file:imgs/reasoning-models.gif>
     deterministic findings are empty (`clean-only') or on every
     non-blocked scan (`always-unless-blocked').
   • `ellama-tools-dlp-decision-provider': Optional `llm-decide' provider
-    (for example via `llm-typesafe') for the Stage-2 DLP decision-model
-    sieve.  When set, Ellama carries forward Stage-1 deterministic
-    redactions and asks five focused `split_or' boolean questions
-    (`person_names', `postal_addresses', `personal_ids_records',
-    `secrets_credentials', `exfiltration_injection') on the residual
-    text, escalating only when unredacted PII, secrets, or exfiltration
-    instructions remain.
+    (for example via `llm-typesafe') or a resolver function returning a
+    provider or nil for the Stage-2 DLP decision-model sieve. When set,
+    Ellama carries forward Stage-1 deterministic redactions and asks
+    five focused `split_or' boolean questions (`person_names',
+    `postal_addresses', `personal_ids_records', `secrets_credentials',
+    `exfiltration_injection') on the residual text, escalating only when
+    unredacted PII, secrets, or exfiltration instructions remain.
   • `ellama-tools-dlp-decision-threshold': Minimum probability (default
     `0.5', inclusive) at which a Stage-2 DLP sieve question triggers a
     finding.
@@ -1401,8 +1406,8 @@ Assistant".  <file:imgs/reasoning-models.gif>
     size in bytes sent to `ellama-tools-dlp-decision-provider' (default
     `32768').
   • `ellama-tools-dlp-decision-redactor-provider': Optional trusted
-    local chat LLM provider for Stage-3 hint-guided sieve redaction.
-    When set and Stage 2 flags residual `person_names',
+    local chat LLM provider or resolver function for Stage-3 hint-guided
+    sieve redaction. When set and Stage 2 flags residual `person_names',
     `postal_addresses', `personal_ids_records', or `secrets_credentials'
     in a redactable `output' or `prompt' scan, Ellama extracts exact
     verbatim spans using the Stage-2 category hint and strict `:enum'
@@ -1417,6 +1422,17 @@ Assistant".  <file:imgs/reasoning-models.gif>
     tokens requested from `ellama-tools-dlp-decision-redactor-provider'
     (default `1024'), preventing greedy JSON-schema repetition loops
     while fitting dense tables.
+  • `ellama-tools-dlp-decision-redactor-chunk-size': Maximum characters
+    per chunk sent to `ellama-tools-dlp-decision-redactor-provider'
+    (default `1800'; `0' disables chunking). Payloads at or below this
+    length run in one call; longer payloads split on line/word
+    boundaries with overlapping windows.
+  • `ellama-tools-dlp-decision-redactor-chunk-overlap': Overlap in
+    characters between consecutive Stage-3 redactor chunks (default
+    `200', capped to one third of the chunk size).
+  • `ellama-tools-dlp-decision-redactor-max-chunks': Maximum Stage-3
+    redactor chunks allowed per pass (default `16'); longer payloads
+    fail closed to `block' instead of skipping the tail.
   • `ellama-tools-dlp-max-scan-size': Maximum bytes scanned per
     input/output payload (default 5 MiB; larger payloads are truncated
     for scanning).
@@ -1448,9 +1464,12 @@ Assistant".  <file:imgs/reasoning-models.gif>
     handling.
   • `ellama-tools-irreversible-default-action': Default irreversible
     action (`warn' or `block', with monitor downgrade to `warn-strong').
-  • `ellama-tools-irreversible-decision-provider': Optional provider for
-    the decision API in llm 0.33.0 or later. Nil leaves the local checks
-    in charge.
+  • `ellama-tools-irreversible-decision-provider': Optional provider or
+    resolver function for the decision API in llm 0.33.0 or later. Set
+    it to `#'ellama-tools-structured-decision-provider-for' to reuse the
+    active chat provider with reasoning disabled (or native `llm-decide'
+    when the provider supports it). Nil leaves the local checks in
+    charge.
   • `ellama-tools-irreversible-decision-threshold': Minimum probability
     for an irreversible finding (default `0.5', inclusive).
   • `ellama-tools-irreversible-decision-max-scan-size': Maximum size in
@@ -1570,12 +1589,27 @@ Assistant".  <file:imgs/reasoning-models.gif>
   │          :model "pplx-decider-flash"))
   └────
 
-  You can also assign a System One `llm-decide' provider (or wrap an
-  OpenAI-compatible local chat model with
-  `make-ellama-tools-structured-decision-provider' to keep only one
-  model in memory for both Stage-2/4 decisions and Stage-3 redaction) to
-  `ellama-tools-dlp-decision-provider' to run the DLP sieve on residual
-  text after Stage-1 regex/validator redaction:
+  To reuse whichever model is currently active (avoiding local model
+  swaps when switching `ellama-provider' interactively), pass
+  `#'ellama-tools-structured-decision-provider-for' and
+  `#'ellama-provider-without-reasoning'.
+  `ellama-tools-structured-decision-provider' works with any
+  `llm-standard-chat-provider' (local OpenAI-compatible servers, Ollama,
+  Claude, DeepSeek, Vertex, and others), while providers that natively
+  implement `llm-decide' (such as OpenAI and Gemini) are used directly:
+
+  ┌────
+  │ (require 'ellama-tools-structured-decision)
+  │ (setopt ellama-naming-provider #'ellama-provider-without-reasoning)
+  │ (setopt ellama-tools-irreversible-decision-provider
+  │         #'ellama-tools-structured-decision-provider-for)
+  └────
+
+  You can also assign a System One `llm-decide' provider (or wrap a chat
+  model with `make-ellama-tools-structured-decision-provider' to keep
+  only one model in memory for both Stage-2/4 decisions and Stage-3
+  redaction) to `ellama-tools-dlp-decision-provider' to run the DLP
+  sieve on residual text after Stage-1 regex/validator redaction:
 
   ┌────
   │ ;; Option A: Dedicated System One decider + optional Stage-3 local redactor

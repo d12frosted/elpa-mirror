@@ -31,9 +31,7 @@ value is the layout/module list.  The remaining keys configure the bar.
                           slothbar-backlight-create
                           slothbar-battery-create)
                          :bottom t ; nil for top
-                         ;; :each = one bar on every output
-                         ;; "<output name>" = one specific output
-                         :output :each)))
+                         )))
   ;; X RandR output hotplug.  Wayland output hotplug is automatic.
   (slothbar-randr-mode))
 
