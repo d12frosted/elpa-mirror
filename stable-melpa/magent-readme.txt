@@ -8,7 +8,7 @@ Features:
 - Shell command execution
 - Streaming responses
 - Session management with conversation history
-- agent-shell frontend through an in-process ACP adapter
+- Optional agent-shell and agent-chat frontends via in-process ACP
 - Agent system with specialized agents and permission control
 
 Agent System:
@@ -25,11 +25,11 @@ Magent-specific settings are in the `magent' customize group.
   M-x customize-group RET magent RET
 
 Usage:
-  M-x magent-start                    - Start the Magent frontend
-  M-x agent-shell                     - Select a registered agent backend
+  M-x magent-start                    - Open Magent in agent-shell
+  M-x agent-chat                      - Select Magent in agent-chat
 
-Once inside Magent, use agent-shell's native commands and slash menu for
-prompt submission, region/context transfer, Actions, skills, and interrupts.
+Install your preferred frontend separately.  To add Magent to the generic
+agent-shell picker, call `magent-agent-shell-ensure-config'.
 
 Setup:
 1. Configure gptel with your provider and API key:
