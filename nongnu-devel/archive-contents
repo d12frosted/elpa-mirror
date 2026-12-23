@@ -124,13 +124,13 @@
       (:authors ("Vivek Das Mohapatra" . "vivek@etla.org"))
       (:commit . "6acb5f3cdac840fc2d1e5c4b73a90f4c035d7116"))])
  (bash-completion
-  . [(3 2 1 -4 0 20261222 34) ((emacs (25 3)))
+  . [(3 2 1 0 20261222 0) ((emacs (25 3)))
      "Bash completion for the shell buffer" tar
      ((:url . "http://github.com/szermatt/emacs-bash-completion")
       (:keywords "convenience" "unix")
       (:maintainer "Stephane Zermatten" . "szermatt@gmx.net")
       (:authors ("Stephane Zermatten" . "szermatt@gmx.net"))
-      (:commit . "bbe9d035e75ee942ae8df3ca18c4427f0ccfa284"))])
+      (:commit . "452c07661e2b6347b59a28a39b6756b4ccefbea5"))])
  (beancount
   . [(0 9 0 0 20260517 140330) nil
      "A major mode to edit Beancount input files." tar
@@ -229,7 +229,7 @@
       (:url . "https://elpa.nongnu.org/nongnu/cdlatex.html")
       (:commit . "fac070f0164ac9f5859cb4cccba7d29a65c337f3"))])
  (cider
-  . [(2 1 0 -4 0 20261222 272)
+  . [(2 1 0 -4 0 20261223 273)
      ((emacs (28)) (clojure-mode (5 19)) (compat (30))
       (parseedn (1 2 1)) (queue (0 2)) (spinner (1 7)) (seq (2 22))
       (sesman (0 3 2)) (transient (0 4 1)))
@@ -243,7 +243,7 @@
 		("Artur Malabarba" . "bruce.connor.am@gmail.com")
 		("Hugo Duncan" . "hugo@hugoduncan.org")
 		("Steve Purcell" . "steve@sanityinc.com"))
-      (:commit . "2d29fc285259e684e11de139bf21cadb624b2558"))])
+      (:commit . "ac71979cd278429537f5edcbcbbbac52541b0080"))])
  (clojure-mode
   . [(5 24 0 0 20261107 0) ((emacs (27 1)))
      "Major mode for Clojure code" tar
@@ -1062,7 +1062,7 @@
       (:authors ("Pranshu Sharma" . "pranshu@bauherren.ovh"))
       (:commit . "673c27eb86ced050c6b3f46920d081fcb257fee4"))])
  (helm
-  . [(4 0 9 0 20261218 44) ((helm-core (4 0 9)) (wfnames (1 2)))
+  . [(4 0 9 0 20261223 48) ((helm-core (4 0 9)) (wfnames (1 2)))
      "Helm is an Emacs incremental and narrowing framework" tar
      ((:url . "https://emacs-helm.github.io/helm/")
       (:keywords "helm" "convenience" "files" "buffers" "grep"
@@ -1070,14 +1070,14 @@
 		 "package")
       (:maintainer "Thierry Volpiatto" . "thievol@posteo.net")
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
-      (:commit . "711a9f84071f6f4d3021ea244ceabff308aa0167"))])
+      (:commit . "048427169902cbf023fb7fc7d1d67579a31d6c50"))])
  (helm-core
-  . [(4 0 9 0 20261218 44) ((emacs (25 1)) (async (2 0)))
+  . [(4 0 9 0 20261223 48) ((emacs (25 1)) (async (2 0)))
      "Development files for Helm" tar
      ((:url . "https://emacs-helm.github.io/helm/")
       (:maintainer "Thierry Volpiatto" . "thievol@posteo.net")
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
-      (:commit . "711a9f84071f6f4d3021ea244ceabff308aa0167"))])
+      (:commit . "048427169902cbf023fb7fc7d1d67579a31d6c50"))])
  (hermes
   . [(0 9 6 0 20261203 0)
      ((emacs (29 1)) (keymap-popup (0 4 0)) (websocket (1 15))
@@ -1801,13 +1801,12 @@
       (:authors ("Hinrik rn Sigurðsson" . "hinrik.sig@gmail.com"))
       (:commit . "5a4df911d030057d69e96d1005b42037d3ec3c61"))])
  (recomplete
-  . [(0 2 0 20260504 120143)
-     ((emacs (29 1)) (with-command-redo (0 1)))
+  . [(0 2 0 20261223 43) ((emacs (29 1)) (with-command-redo (0 1)))
      "Immediately (re)complete actions" tar
      ((:url . "https://codeberg.org/ideasman42/emacs-recomplete")
       (:maintainer "Campbell Barton" . "ideasman42@gmail.com")
       (:authors ("Campbell Barton" . "ideasman42@gmail.com"))
-      (:commit . "d8e2b35a65910fee40cebee39153c1e6bc462cc1"))])
+      (:commit . "0e634e4bd9019bcb5186acea7f9fb00347629b89"))])
  (reformatter
   . [(0 8 0 20261206 32) ((emacs (24 3)))
      "Define commands which run reformatters on the current buffer"

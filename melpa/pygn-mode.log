@@ -2,37 +2,42 @@
  • Building package pygn-mode
 From https://github.com/dwcoates/pygn-mode
 Updating /mnt/store/melpa/working/pygn-mode/
-Checking out 6eed5ea66d37ae25c4db98ca21b164a98234b59e
+Checking out b8e767faee81f2bc30447746397b5214da4e0ed4
 Copying files (->) and directories (=>)
   from /mnt/store/melpa/working/pygn-mode/
-  to /tmp/pygn-mode-CcCEOp/pygn-mode-20260605.1055/
+  to /tmp/pygn-mode-ne6oll/pygn-mode-20261223.453/
+    pygn-mode-analysis.el -> pygn-mode-analysis.el
+    pygn-mode-xwidget.el -> pygn-mode-xwidget.el
     pygn-mode.el -> pygn-mode.el
     pygn_server.py -> pygn_server.py
     lib => lib
-Created pygn-mode-20260605.1055.tar containing:
-  pygn-mode-20260605.1055/
-  pygn-mode-20260605.1055/lib/
-  pygn-mode-20260605.1055/lib/python/
-  pygn-mode-20260605.1055/lib/python/site-packages/
-  pygn-mode-20260605.1055/lib/python/site-packages/chess-1.11.1.dist-info/
-  pygn-mode-20260605.1055/lib/python/site-packages/chess-1.11.1.dist-info/INSTALLER
-  pygn-mode-20260605.1055/lib/python/site-packages/chess-1.11.1.dist-info/LICENSE.txt
-  pygn-mode-20260605.1055/lib/python/site-packages/chess-1.11.1.dist-info/METADATA
-  pygn-mode-20260605.1055/lib/python/site-packages/chess-1.11.1.dist-info/RECORD
-  pygn-mode-20260605.1055/lib/python/site-packages/chess-1.11.1.dist-info/REQUESTED
-  pygn-mode-20260605.1055/lib/python/site-packages/chess-1.11.1.dist-info/WHEEL
-  pygn-mode-20260605.1055/lib/python/site-packages/chess-1.11.1.dist-info/top_level.txt
-  pygn-mode-20260605.1055/lib/python/site-packages/chess/
-  pygn-mode-20260605.1055/lib/python/site-packages/chess/__init__.py
-  pygn-mode-20260605.1055/lib/python/site-packages/chess/engine.py
-  pygn-mode-20260605.1055/lib/python/site-packages/chess/gaviota.py
-  pygn-mode-20260605.1055/lib/python/site-packages/chess/pgn.py
-  pygn-mode-20260605.1055/lib/python/site-packages/chess/polyglot.py
-  pygn-mode-20260605.1055/lib/python/site-packages/chess/py.typed
-  pygn-mode-20260605.1055/lib/python/site-packages/chess/svg.py
-  pygn-mode-20260605.1055/lib/python/site-packages/chess/syzygy.py
-  pygn-mode-20260605.1055/lib/python/site-packages/chess/variant.py
-  pygn-mode-20260605.1055/pygn-mode-pkg.el
-  pygn-mode-20260605.1055/pygn-mode.el
-  pygn-mode-20260605.1055/pygn_server.py
-Built pygn-mode in 3.993s, finished at 2026-12-23T04:14:17+0000
+Created pygn-mode-20261223.453.tar containing:
+  pygn-mode-20261223.453/
+  pygn-mode-20261223.453/lib/
+  pygn-mode-20261223.453/lib/pygn-board.html
+  pygn-mode-20261223.453/lib/python/
+  pygn-mode-20261223.453/lib/python/site-packages/
+  pygn-mode-20261223.453/lib/python/site-packages/chess-1.11.1.dist-info/
+  pygn-mode-20261223.453/lib/python/site-packages/chess-1.11.1.dist-info/INSTALLER
+  pygn-mode-20261223.453/lib/python/site-packages/chess-1.11.1.dist-info/LICENSE.txt
+  pygn-mode-20261223.453/lib/python/site-packages/chess-1.11.1.dist-info/METADATA
+  pygn-mode-20261223.453/lib/python/site-packages/chess-1.11.1.dist-info/RECORD
+  pygn-mode-20261223.453/lib/python/site-packages/chess-1.11.1.dist-info/REQUESTED
+  pygn-mode-20261223.453/lib/python/site-packages/chess-1.11.1.dist-info/WHEEL
+  pygn-mode-20261223.453/lib/python/site-packages/chess-1.11.1.dist-info/top_level.txt
+  pygn-mode-20261223.453/lib/python/site-packages/chess/
+  pygn-mode-20261223.453/lib/python/site-packages/chess/__init__.py
+  pygn-mode-20261223.453/lib/python/site-packages/chess/engine.py
+  pygn-mode-20261223.453/lib/python/site-packages/chess/gaviota.py
+  pygn-mode-20261223.453/lib/python/site-packages/chess/pgn.py
+  pygn-mode-20261223.453/lib/python/site-packages/chess/polyglot.py
+  pygn-mode-20261223.453/lib/python/site-packages/chess/py.typed
+  pygn-mode-20261223.453/lib/python/site-packages/chess/svg.py
+  pygn-mode-20261223.453/lib/python/site-packages/chess/syzygy.py
+  pygn-mode-20261223.453/lib/python/site-packages/chess/variant.py
+  pygn-mode-20261223.453/pygn-mode-analysis.el
+  pygn-mode-20261223.453/pygn-mode-pkg.el
+  pygn-mode-20261223.453/pygn-mode-xwidget.el
+  pygn-mode-20261223.453/pygn-mode.el
+  pygn-mode-20261223.453/pygn_server.py
+Built pygn-mode in 3.947s, finished at 2026-12-23T08:31:00+0000

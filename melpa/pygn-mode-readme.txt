@@ -45,9 +45,15 @@ Compatibility and Requirements
     tree-sitter.el and tree-sitter-langs.el
 
     Python and the chess library are needed for numerous features such
-    as SVG board images:
+    as board display and FENs:
 
         https://pypi.org/project/chess/
 
     A version of the Python chess library is bundled with this package.
     Note that the chess library has its own license (GPL3+).
+
+    In a graphical Emacs built with xwidgets, the board is a web page in
+    an xwidget-webkit buffer, bundled as lib/pygn-board.html (built from
+    board/ with `make board'; Node is only needed to rebuild it).  Without
+    xwidgets, or with `pygn-mode-board-use-xwidget' set to nil, it is an
+    SVG image.  Non-graphical Emacs displays a text board.

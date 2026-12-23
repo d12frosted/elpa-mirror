@@ -122,12 +122,13 @@
       (:authors ("Vivek Das Mohapatra" . "vivek@etla.org"))
       (:commit . "v1.0"))])
  (bash-completion
-  . [(3 2) ((emacs (25 3))) "Bash completion for the shell buffer" tar
+  . [(3 2 1) ((emacs (25 3))) "Bash completion for the shell buffer"
+     tar
      ((:url . "http://github.com/szermatt/emacs-bash-completion")
       (:keywords "convenience" "unix")
-      (:maintainer "Stephane Zermatten" . "szermatt@gmail.com")
+      (:maintainer "Stephane Zermatten" . "szermatt@gmx.net")
       (:authors ("Stephane Zermatten" . "szermatt@gmx.net"))
-      (:commit . "ed9c76252ac82d6352ba438f664b390fdd0b5d6c"))])
+      (:commit . "452c07661e2b6347b59a28a39b6756b4ccefbea5"))])
  (beancount
   . [(0 9 0) nil "A major mode to edit Beancount input files." tar
      ((:maintainer "Martin Blais" . "blais@furius.ca")

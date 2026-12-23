@@ -622,14 +622,14 @@
       (:authors ("Stephen Meister" . "pallagun@gmail.com"))
       (:commit . "fa979dfafa1beb374bf42e937f0b5b99ed06222e"))])
  (crdt
-  . [(0 3 7) nil
+  . [(0 3 8) nil
      "Collaborative editing using Conflict-free Replicated Data Types"
      tar
      ((:url . "https://code.librehq.com/qhong/crdt.el")
       (:keywords "collaboration" "crdt")
       (:maintainer "Qiantan Hong" . "qhong@alum.mit.edu")
       (:authors ("Qiantan Hong" . "qhong@alum.mit.edu"))
-      (:commit . "e8cfb830d8b13475e5f32033db267ebee68716c8"))])
+      (:commit . "e4b440a4318d693f76648b9e4788a753ef3cf7f4"))])
  (crisp
   . [(1 3 6) nil "CRiSP/Brief Emacs emulator" tar
      ((:keywords "emulations" "brief" "crisp")
@@ -1827,13 +1827,14 @@
       (:url . "https://elpa.gnu.org/packages/jumpc.html")
       (:commit . "ab83a2a5416f83405361e25df8cbd8aab35cb8b3"))])
  (key-game
-  . [(1 2 0) ((emacs (25 1)) (compat (29)))
+  . [(1 2 1) ((emacs (25 1)) (compat (29)))
      "Create key-based tutorial games" tar
      ((:url . "https://codeberg.org/strawburster/key-game.git")
       (:keywords "games")
       (:maintainer "Amy Pillow" . "amypillow@lavache.com")
-      (:authors ("Amy Pillow" . "amypillow@lavache.com"))
-      (:commit . "eae485a3f8e5185ea0dc6bcd4fa064b8ca3bb36a"))])
+      (:authors ("Amy Pillow" . "amypillow@lavache.com")
+		("Stefan Monnier" . "monnier@iro.umontreal.ca"))
+      (:commit . "69d0e9847f0b9e65a23007a0fcf7d5ad96a40477"))])
  (keymap-popup
   . [(0 4 5) ((emacs (29 1))) "Described keymaps with popup help" tar
      ((:url . "https://git.thanosapollo.org/emacs-keymap-popup/")
@@ -2369,6 +2370,15 @@
       (:maintainer "Ihor Radchenko" . "yantar92@posteo.net")
       (:authors ("Carsten Dominik" . "carsten.dominik@gmail.com"))
       (:commit . "e24d7f830679bdedc4f00757753f02ae6aca87be"))])
+ (org-agenda-notify
+  . [(1 1 3) ((emacs (27 1)))
+     "Get desktop notifications for Org agenda events" tar
+     ((:url . "https://codeberg.org/strawburster/org-agenda-notify")
+      (:keywords "tools")
+      (:maintainer "Amy Pillow" . "amypillow@lavache.com")
+      (:authors ("Amy Pillow" . "amypillow@lavaceh.com")
+		("Stanislav Ochotnický" . "sochotnicky@gmail.com"))
+      (:commit . "f79a532e3f9fc0395ae8cb8a9d85be603d216840"))])
  (org-contacts
   . [(1 3) ((emacs (29 1)) (org (9 7)))
      "Contacts management system for Org mode" tar
