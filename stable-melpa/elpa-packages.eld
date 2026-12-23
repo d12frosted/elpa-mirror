@@ -1397,6 +1397,7 @@
   (egg :url "https://github.com/byplayer/egg")
   (egg-timer :url "https://github.com/wpcarro/egg-timer.el")
   (egison-mode :url "https://github.com/egison/egison")
+  (eglot-csharp :url "https://github.com/razzmatazz/eglot-csharp")
   (eglot-fsharp :url "https://github.com/fsharp/emacs-fsharp-mode")
   (eglot-java :url "https://github.com/yveszoundi/eglot-java")
   (eglot-jl :url "https://github.com/non-Jedi/eglot-jl")
