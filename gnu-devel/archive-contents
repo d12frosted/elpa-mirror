@@ -514,12 +514,12 @@
        ("Clément Pit-Claudel" . "clement.pitclaudel@live.com"))
       (:commit . "3b2233120d33943b8af65fec6257f0c16ad3c6fd"))])
  (company
-  . [(1 3 1 0 20261222 18) ((emacs (26 1)) (posframe (1 5 1)))
+  . [(1 3 1 0 20261222 22) ((emacs (26 1)) (posframe (1 5 1)))
      "Modular text completion framework" tar
      ((:url . "http://company-mode.github.io/")
       (:keywords "abbrev" "convenience" "matching")
       (:maintainer "Dmitry Gutov" . "dmitry@gutov.dev")
-      (:commit . "62071e1856e668be708c0a7f5c383e6cc202c81d"))])
+      (:commit . "7ed15572fd6f60ac23dded0a7dd8be400fd158fb"))])
  (company-ebdb
   . [(1 1 0 20221221 74915) ((company (0 9 4)) (ebdb (0 2)))
      "company-mode completion backend for EBDB in message-mode" tar
@@ -768,12 +768,12 @@
       (:authors ("Phil Sainty" . "psainty@orcon.net.nz"))
       (:commit . "5a0cd5ccb650d7bba1c1ea02cf67b71d7cfa6e9a"))])
  (denote
-  . [(4 3 1 0 20261216 9) ((emacs (28 1)))
+  . [(4 3 1 0 20261222 12) ((emacs (28 1)))
      "Simple notes with an efficient file-naming scheme" tar
      ((:url . "https://github.com/protesilaos/denote")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "639f0adf66727c98b9130c76f2732f53e48306aa"))])
+      (:commit . "be94a5199959ac17e098c541b68685df14d2ea7d"))])
  (denote-data
   . [(0 1 3 0 20261217 0) ((emacs (28 1)) (denote (4 3 0)))
      "In-memory cache for Denote" tar
@@ -2163,7 +2163,7 @@
       (:url . "https://elpa.gnu.org/packages/map.html")
       (:commit . "1b2a8de314ae7d6cc530884f272e95f64b93e81b"))])
  (marginalia
-  . [(2 13 0 20261213 6) ((emacs (29 1)) (compat (31)))
+  . [(2 13 0 20261222 8) ((emacs (29 1)) (compat (31)))
      "Enrich existing commands with completion annotations" tar
      ((:url . "https://github.com/minad/marginalia")
       (:keywords "docs" "help" "matching" "completion")
@@ -2171,7 +2171,7 @@
 		   ("Daniel Mendler" . "mail@daniel-mendler.de"))
       (:authors ("Omar Antolín Camarena" . "omar@matem.unam.mx")
 		("Daniel Mendler" . "mail@daniel-mendler.de"))
-      (:commit . "9b4e59268028a1e1355d645a5231e427d7fc58f9"))])
+      (:commit . "f0dfc9e64b100bec3e7a2e08c8d4c7a067a3dd9b"))])
  (markchars
   . [(0 2 2 0 20221221 80510) nil
      "Mark chars fitting certain characteristics" tar
@@ -2515,13 +2515,13 @@
       (:authors ("Omar Antolín Camarena" . "omar@matem.unam.mx"))
       (:commit . "d177e267f07817a6cb590a81b4ff4e2fca0ce76a"))])
  (org
-  . [(10 0 -1 0 20261221 1280) ((emacs (28 2)) (compat (31)))
+  . [(10 0 -1 0 20261222 1283) ((emacs (28 2)) (compat (31)))
      "Outline-based notes management and organizer" tar
      ((:url . "https://orgmode.org")
       (:keywords "outlines" "hypermedia" "calendar" "text")
       (:maintainer "Ihor Radchenko" . "yantar92@posteo.net")
       (:authors ("Carsten Dominik" . "carsten.dominik@gmail.com"))
-      (:commit . "e8113d56d1347b43f775c2ad787494838935220c"))])
+      (:commit . "79ace270a10f684b509d84244bff8af8390f8ed7"))])
  (org-contacts
   . [(1 3 0 20260924 20) ((emacs (29 1)) (org (9 7)))
      "Contacts management system for Org mode" tar

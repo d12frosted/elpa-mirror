@@ -8277,20 +8277,20 @@ section 22.14
         Jakub Szczerbowski, James Kalyan, Jean-Charles Bagneris,
         Jean-Philippe Gagné Guay, Jeff Valk, Jianwei Hou, João Sena,
         Joseph Turner, Jürgen Hötzel, Kaushal Modi, Kai von Fintel,
-        Kierin Bell, Kostas Andreadis, Kristoffer Balintona, Kyle Meyer,
-        Laurent Gatto, Lucas Quintana, Maikol Solis, Marc Fargas, Marco
-        Baringer, Matthew Batson, Matthew Lemon, Matthieu Muller, Matto
-        Fransen, Michael Korat, Morgan Perry, Noboru Ota (nobiot),
-        Norwid Behrnd, Octavian, Pavlo V. Lysov, Peter Prevos, Philip
-        Kaludercic, Ryota, Samuel W.  Flint, Quiliro Ordóñez, Stephen
-        R. Kifer, Stefan Monnier, Stefan Thesing, Thibaut Benjamin,
-        Tobias Lidman-Strauss, Tomasz Hołubowicz, TomoeMami , Vedang
-        Manerikar, Wesley Harvey, Yann Dutrieux, Zhenxu Xu, alvmts,
-        andsy10, arsaber101, bplubell, bryanrinders, dulikiles, eum3l,
-        experimental-code-86, ezchi, gnuhack, gvalson, jarofromel,
-        kimsaram32, leinfink (Henrik), l-o-l-h (Lincoln), mattyonweb,
-        maxbrieiev, mentalisttraceur, nescias, pmenair, relict007,
-        skissue.
+        Kevin Boyette, Kierin Bell, Kostas Andreadis, Kristoffer
+        Balintona, Kyle Meyer, Laurent Gatto, Lucas Quintana, Maikol
+        Solis, Marc Fargas, Marco Baringer, Matthew Batson, Matthew
+        Lemon, Matthieu Muller, Matto Fransen, Michael Korat, Morgan
+        Perry, Noboru Ota (nobiot), Norwid Behrnd, Octavian, Pavlo
+        V. Lysov, Peter Prevos, Philip Kaludercic, Ryota, Samuel
+        W. Flint, Quiliro Ordóñez, Stephen R. Kifer, Stefan Monnier,
+        Stefan Thesing, Thibaut Benjamin, Tobias Lidman-Strauss, Tomasz
+        Hołubowicz, TomoeMami , Vedang Manerikar, Wesley Harvey, Yann
+        Dutrieux, Zhenxu Xu, alvmts, andsy10, arsaber101, bplubell,
+        bryanrinders, dulikiles, eum3l, experimental-code-86, ezchi,
+        gnuhack, gvalson, jarofromel, kimsaram32, leinfink (Henrik),
+        l-o-l-h (Lincoln), mattyonweb, maxbrieiev, mentalisttraceur,
+        nescias, pmenair, relict007, skissue.
 
   Ideas and/or user feedback
         Aaron Jensen, Abin Simon, Aditya Yadav, Alan Schmitt, Aleksandr
