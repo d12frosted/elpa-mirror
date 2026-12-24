@@ -2112,7 +2112,7 @@
   (flymake-sqlfluff :url "https://github.com/erickgnavar/flymake-sqlfluff")
   (flymake-swi-prolog :url "https://git.sr.ht/~eshel/flymake-swi-prolog")
   (flymake-vala :url "https://github.com/daniellawrence/flymake-vala")
-  (flymake-vnu :url "https://github.com/theneosloth/flymake-vnu")
+  (flymake-vnu :url "https://github.com/theskuznetsov/flymake-vnu")
   (flymake-yaml :url "https://github.com/yasuyk/flymake-yaml")
   (flymake-yamllint :url "https://codeberg.org/shaohme/flymake-yamllint")
   (flymake-zizmor :url "https://github.com/unhammer/flymake-zizmor")
