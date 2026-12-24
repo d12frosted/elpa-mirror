@@ -430,7 +430,7 @@
       (:authors ("Akib Azmain Turja" . "akib@disroot.org"))
       (:commit . "c91451f2d17453c19d3fa76faa4945cbe54e14ce"))])
  (ebuild-mode
-  . [(1 90) ((emacs (26 3))) "edit ebuild and eclass files" tar
+  . [(1 91) ((emacs (26 3))) "edit ebuild and eclass files" tar
      ((:keywords "languages" "processes")
       (:maintainer "Gentoo Emacs project" . "emacs@gentoo.org")
       (:authors ("Matthew Kennedy" . "mkennedy@gentoo.org")
@@ -438,7 +438,7 @@
 		("Christian Faulhammer" . "fauli@gentoo.org")
 		("Ulrich Müller" . "ulm@gentoo.org"))
       (:url . "https://elpa.nongnu.org/nongnu/ebuild-mode.html")
-      (:commit . "080f9f62b3cd5a8651c4d159df5960261f770083"))])
+      (:commit . "eff103d593439fa01bffd8ba27b4baebf245297d"))])
  (edit-indirect
   . [(0 1 13) ((emacs (24 3))) "Edit regions in separate buffers" tar
      ((:url . "https://github.com/Fanael/edit-indirect")
@@ -652,12 +652,12 @@
       (:authors ("Chen Bin" . "chenbin.sh@gmail.com"))
       (:commit . "9b5218f3ec7f3387ecbc975384e99626b7583688"))])
  (evil-nerd-commenter
-  . [(3 6 2) ((emacs (29 1)))
+  . [(3 6 3) ((emacs (29 1)))
      "Comment/uncomment lines efficiently. Like Nerd Commenter in Vim"
      tar
      ((:url . "http://github.com/redguardtoo/evil-nerd-commenter")
       (:keywords "convenience" "evil")
-      (:commit . "9118f7c0b44c974b8552c413bf4093e7c3672b1e"))])
+      (:commit . "4229e96282260d32b803259f85b33d697200d785"))])
  (evil-numbers
   . [(0 8) ((emacs (24 1)) (evil (1 2 0)) (shift-number (0 2)))
      "Increment/decrement numbers like in VIM" tar

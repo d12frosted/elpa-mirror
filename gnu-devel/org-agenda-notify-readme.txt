@@ -1,5 +1,5 @@
                           ━━━━━━━━━━━━━━━━━━━
-                           ORG AGENDA-NOTIFY
+                           ORG AGENDA NOTIFY
                           ━━━━━━━━━━━━━━━━━━━
 
 
@@ -14,14 +14,8 @@ been completed yet.
 1 Installation
 ══════════════
 
-  First, [download the latest release] (`org-agenda-notify-x.y.z.el')
-
-  Then, `M-x package-install-file RET org-agenda-notify-x.y.z.el RET'
-
-  Or add [my package archive] and install with `package-install RET
-  org-agenda-notify'.
-
-  Enable it with `M-x org-agenda-notify-mode' or by adding
+  Install with `package-install RET org-agenda-notify' and enable it
+  with `M-x org-agenda-notify-mode' or by adding
 
   ┌────
   │ (org-agenda-notify-mode)
@@ -44,12 +38,6 @@ been completed yet.
   ┌────
   │ pkg install termux-api
   └────
-
-
-[download the latest release]
-<https://codeberg.org/strawburster/org-agenda-notify/releases/latest>
-
-[my package archive] <https://packages.amypillow.net/>
 
 
 2 Summary

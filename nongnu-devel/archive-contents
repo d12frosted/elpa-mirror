@@ -229,7 +229,7 @@
       (:url . "https://elpa.nongnu.org/nongnu/cdlatex.html")
       (:commit . "fac070f0164ac9f5859cb4cccba7d29a65c337f3"))])
  (cider
-  . [(2 1 0 -4 0 20261223 273)
+  . [(2 1 0 -4 0 20261223 275)
      ((emacs (28)) (clojure-mode (5 19)) (compat (30))
       (parseedn (1 2 1)) (queue (0 2)) (spinner (1 7)) (seq (2 22))
       (sesman (0 3 2)) (transient (0 4 1)))
@@ -243,7 +243,7 @@
 		("Artur Malabarba" . "bruce.connor.am@gmail.com")
 		("Hugo Duncan" . "hugo@hugoduncan.org")
 		("Steve Purcell" . "steve@sanityinc.com"))
-      (:commit . "ac71979cd278429537f5edcbcbbbac52541b0080"))])
+      (:commit . "37aa41e7528afbd8a2284cb2b374c73463032ae1"))])
  (clojure-mode
   . [(5 24 0 0 20261107 0) ((emacs (27 1)))
      "Major mode for Clojure code" tar
@@ -446,7 +446,7 @@
       (:authors ("Akib Azmain Turja" . "akib@disroot.org"))
       (:commit . "c8d54d649872bfe7b2b9f49ae5c2addbf12d3b99"))])
  (ebuild-mode
-  . [(1 90 0 20261216 2) ((emacs (26 3)))
+  . [(1 91 0 20261223 0) ((emacs (26 3)))
      "edit ebuild and eclass files" tar
      ((:keywords "languages" "processes")
       (:maintainer "Gentoo Emacs project" . "emacs@gentoo.org")
@@ -455,7 +455,7 @@
 		("Christian Faulhammer" . "fauli@gentoo.org")
 		("Ulrich Müller" . "ulm@gentoo.org"))
       (:url . "https://elpa.nongnu.org/nongnu/ebuild-mode.html")
-      (:commit . "4245b0d5f1ee041953f873b5e01d10b28ca400f2"))])
+      (:commit . "eff103d593439fa01bffd8ba27b4baebf245297d"))])
  (edit-indirect
   . [(0 1 13 0 20240128 11949) ((emacs (24 3)))
      "Edit regions in separate buffers" tar
@@ -681,12 +681,12 @@
       (:authors ("Chen Bin" . "chenbin.sh@gmail.com"))
       (:commit . "9b5218f3ec7f3387ecbc975384e99626b7583688"))])
  (evil-nerd-commenter
-  . [(3 6 2 0 20261221 10) ((emacs (29 1)))
+  . [(3 6 3 0 20261223 0) ((emacs (29 1)))
      "Comment/uncomment lines efficiently. Like Nerd Commenter in Vim"
      tar
      ((:url . "http://github.com/redguardtoo/evil-nerd-commenter")
       (:keywords "convenience" "evil")
-      (:commit . "b57b7e8d8548095231397b30e9aaac22d8c65d93"))])
+      (:commit . "4229e96282260d32b803259f85b33d697200d785"))])
  (evil-numbers
   . [(0 8 0 20260103 85055)
      ((emacs (24 1)) (evil (1 2 0)) (shift-number (0 2)))
@@ -1062,7 +1062,7 @@
       (:authors ("Pranshu Sharma" . "pranshu@bauherren.ovh"))
       (:commit . "673c27eb86ced050c6b3f46920d081fcb257fee4"))])
  (helm
-  . [(4 0 9 0 20261223 48) ((helm-core (4 0 9)) (wfnames (1 2)))
+  . [(4 0 9 0 20261223 49) ((helm-core (4 0 9)) (wfnames (1 2)))
      "Helm is an Emacs incremental and narrowing framework" tar
      ((:url . "https://emacs-helm.github.io/helm/")
       (:keywords "helm" "convenience" "files" "buffers" "grep"
@@ -1070,14 +1070,14 @@
 		 "package")
       (:maintainer "Thierry Volpiatto" . "thievol@posteo.net")
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
-      (:commit . "048427169902cbf023fb7fc7d1d67579a31d6c50"))])
+      (:commit . "9168170bf690506dbbae9eac6d043a787dedd395"))])
  (helm-core
-  . [(4 0 9 0 20261223 48) ((emacs (25 1)) (async (2 0)))
+  . [(4 0 9 0 20261223 49) ((emacs (25 1)) (async (2 0)))
      "Development files for Helm" tar
      ((:url . "https://emacs-helm.github.io/helm/")
       (:maintainer "Thierry Volpiatto" . "thievol@posteo.net")
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
-      (:commit . "048427169902cbf023fb7fc7d1d67579a31d6c50"))])
+      (:commit . "9168170bf690506dbbae9eac6d043a787dedd395"))])
  (hermes
   . [(0 9 6 0 20261203 0)
      ((emacs (29 1)) (keymap-popup (0 4 0)) (websocket (1 15))
@@ -2191,11 +2191,11 @@
       (:authors ("Mark Tran" . "mark.tran@gmail.com"))
       (:commit . "7345ab821739aafa2ec079a71fa7de350a869f0e"))])
  (undo-fu
-  . [(0 5 0 20261023 56) ((emacs (25 1))) "Undo helper with redo" tar
+  . [(0 5 0 20261223 57) ((emacs (25 1))) "Undo helper with redo" tar
      ((:url . "https://codeberg.org/ideasman42/emacs-undo-fu")
       (:maintainer "Campbell Barton" . "ideasman42@gmail.com")
       (:authors ("Campbell Barton" . "ideasman42@gmail.com"))
-      (:commit . "250baf7ab700bafc63349fd1dca35d53383fb5eb"))])
+      (:commit . "7803f4151d30a29dbba945edb6516e0c5540570e"))])
  (undo-fu-session
   . [(0 8 0 20260209 75408) ((emacs (28 1)))
      "Persistent undo, available between sessions" tar

@@ -5599,6 +5599,7 @@
   (surround :url "https://github.com/mkleehammer/surround")
   (surveyor :url "https://github.com/mrcnski/surveyor.el")
   (suscolors-theme :url "https://github.com/TheSuspiciousWombat/SusColors-emacs")
+  (sv-kalender :url "https://github.com/impaktor/sv-kalender")
   (sv-kalender-namnsdagar :url "https://github.com/matsl/sv-kalender-namnsdagar")
   (svelte-mode :url "https://github.com/leafOfTree/svelte-mode")
   (svg-mode-line-themes :url "https://github.com/sabof/svg-mode-line-themes")
