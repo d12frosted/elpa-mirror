@@ -2626,10 +2626,10 @@
       (:authors ("Augusto Stoffel" . "arstoffel@gmail.com"))
       (:commit . "c55e6aa2971caad582df1d449e0f57604250cae1"))])
  (po-mode
-  . [(2 33) ((emacs (23))) "major mode for GNU gettext PO files" tar
+  . [(2 34) ((emacs (23))) "major mode for GNU gettext PO files" tar
      ((:keywords "i18n" "gettext")
       (:url . "https://elpa.gnu.org/packages/po-mode.html")
-      (:commit . "6b49cd88523aa4363adbc9eafe4111e611d322d1"))])
+      (:commit . "edd2924f3757ce2e11e1e86b1ea23e171750a3c6"))])
  (poke
   . [(3 2) ((emacs (25))) "Emacs meets GNU poke!" tar
      ((:url . "https://www.jemarch.net/poke")

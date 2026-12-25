@@ -229,7 +229,7 @@
       (:url . "https://elpa.nongnu.org/nongnu/cdlatex.html")
       (:commit . "fac070f0164ac9f5859cb4cccba7d29a65c337f3"))])
  (cider
-  . [(2 1 0 -4 0 20261224 283)
+  . [(2 1 0 -4 0 20261225 284)
      ((emacs (28)) (clojure-mode (5 19)) (compat (30))
       (parseedn (1 2 1)) (queue (0 2)) (spinner (1 7)) (seq (2 22))
       (sesman (0 3 2)) (transient (0 4 1)))
@@ -243,7 +243,7 @@
 		("Artur Malabarba" . "bruce.connor.am@gmail.com")
 		("Hugo Duncan" . "hugo@hugoduncan.org")
 		("Steve Purcell" . "steve@sanityinc.com"))
-      (:commit . "fb0358f7a4abe1a013a292ca7e29e31fd75b650f"))])
+      (:commit . "2c69e6146bb38b29868f13f12b57eb86af49b28b"))])
  (clojure-mode
   . [(5 24 0 0 20261107 0) ((emacs (27 1)))
      "Major mode for Clojure code" tar
@@ -870,11 +870,11 @@
       (:authors ("Peter" . "craven@gmx.net"))
       (:commit . "52bf07aee6fa2d6e9864c5a4a1f72f15e830d55c"))])
  (geiser-chicken
-  . [(0 17 0 20261106 12) ((emacs (24 4)) (geiser (0 19)))
+  . [(0 17 0 20261224 13) ((emacs (24 4)) (geiser (0 19)))
      "Chicken's implementation of the geiser protocols" tar
      ((:url . "https://gitlab.com/emacs-geiser/chicken")
       (:keywords "languages" "chicken" "scheme" "geiser")
-      (:commit . "b019678711ef29a06a049ec7f80598c24cc74a51"))])
+      (:commit . "7d803f4373b98d345499e158be7b54edc88d333e"))])
  (geiser-gambit
   . [(0 18 1 0 20260727 3) ((emacs (26 1)) (geiser (0 18)))
      "Gambit's implementation of the geiser protocols" tar

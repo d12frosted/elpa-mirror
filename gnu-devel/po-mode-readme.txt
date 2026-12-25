@@ -10,13 +10,6 @@ then add the following lines to your .emacs file:
   (setq auto-mode-alist (cons '("\\.po\\'\\|\\.po\\." . po-mode)
                               auto-mode-alist))
 
-To use the right coding system automatically under Emacs 20 or newer,
-also add:
-
-  (autoload 'po-find-file-coding-system "po-compat")
-  (modify-coding-system-alist 'file "\\.po\\'\\|\\.po\\."
-                              'po-find-file-coding-system)
-
 You may also adjust some variables, below, by defining them in your
 '.emacs' file, either directly or through command 'M-x customize'.
 
