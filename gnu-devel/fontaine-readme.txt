@@ -786,7 +786,7 @@ Table of Contents
 
   Ideas and user feedback
         Adam Porter (alphapapa), Ashlin Eldridge, Emily Hyland, Joe
-        Higton, Haruko, Ted Reed.
+        Higton, John T Haman, Haruko, Ted Reed.
 
 
 6 GNU Free Documentation License

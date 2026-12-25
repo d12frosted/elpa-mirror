@@ -768,12 +768,12 @@
       (:authors ("Phil Sainty" . "psainty@orcon.net.nz"))
       (:commit . "5a0cd5ccb650d7bba1c1ea02cf67b71d7cfa6e9a"))])
  (denote
-  . [(4 3 1 0 20261222 12) ((emacs (28 1)))
+  . [(4 3 1 0 20261224 14) ((emacs (28 1)))
      "Simple notes with an efficient file-naming scheme" tar
      ((:url . "https://github.com/protesilaos/denote")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "be94a5199959ac17e098c541b68685df14d2ea7d"))])
+      (:commit . "3b37d79622103a9ba9be1d4e65470bde29a87d2b"))])
  (denote-data
   . [(0 1 3 0 20261217 0) ((emacs (28 1)) (denote (4 3 0)))
      "In-memory cache for Denote" tar
@@ -1437,12 +1437,12 @@
       (:authors ("Manuel Uberti" . "manuel.uberti@mailbox.org"))
       (:commit . "45726057e5df8907a76f0d43e72c479d4ff8ecfd"))])
  (fontaine
-  . [(3 1 0 0 20261016 1) ((emacs (29 1)))
+  . [(3 1 0 0 20261224 2) ((emacs (29 1)))
      "Set font configurations using presets" tar
      ((:url . "https://github.com/protesilaos/fontaine")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "b497b86ff0502715c15757716df75fee01e3cfd4"))])
+      (:commit . "a0ac0695ca9195219cc6232397d7ea034e6484b0"))])
  (forgejo
   . [(0 2 3 0 20260715 17) ((emacs (29 1)) (keymap-popup (0 2 1)))
      "Emacs Forgejo Front-end" tar
@@ -1898,13 +1898,13 @@
       (:authors ("Daniel Mendler" . "mail@daniel-mendler.de"))
       (:commit . "8ec6f474c9917dab435a06cf29429742556318be"))])
  (jit-spell
-  . [(0 6 1 0 20261124 0) ((emacs (28 1)) (compat (31 1)))
+  . [(0 6 1 0 20261224 1) ((emacs (28 1)) (compat (31 1)))
      "Just-in-time spell checking" tar
      ((:url . "https://github.com/astoff/jit-spell")
       (:keywords "text")
       (:maintainer "Augusto Stoffel" . "arstoffel@gmail.com")
       (:authors ("Augusto Stoffel" . "arstoffel@gmail.com"))
-      (:commit . "c92e8cb43a98a8ef3fbe36b4db22230762b8cea3"))])
+      (:commit . "49ec6783d1989205d827f7f4c6de46b79d901d2a"))])
  (js2-mode
   . [(20231224 0 20260627 14) ((emacs (24 1)) (cl-lib (0 5)))
      "Improved JavaScript editing mode" tar
@@ -2515,13 +2515,13 @@
       (:authors ("Omar Antolín Camarena" . "omar@matem.unam.mx"))
       (:commit . "d177e267f07817a6cb590a81b4ff4e2fca0ce76a"))])
  (org
-  . [(10 0 -1 0 20261223 1290) ((emacs (28 2)) (compat (31)))
+  . [(10 0 -1 0 20261224 1330) ((emacs (28 2)) (compat (31)))
      "Outline-based notes management and organizer" tar
      ((:url . "https://orgmode.org")
       (:keywords "outlines" "hypermedia" "calendar" "text")
       (:maintainer "Ihor Radchenko" . "yantar92@posteo.net")
       (:authors ("Carsten Dominik" . "carsten.dominik@gmail.com"))
-      (:commit . "a58ac342ef001c5005d9f5826322d81e048e3c79"))])
+      (:commit . "abafabc2446cd49c040a2a9bd3dbffdbce177b51"))])
  (org-agenda-notify
   . [(1 1 3 0 20261223 2) ((emacs (27 1)))
      "Get desktop notifications for Org agenda events" tar

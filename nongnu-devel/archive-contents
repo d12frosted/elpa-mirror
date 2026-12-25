@@ -94,14 +94,14 @@
       (:maintainer "stardiviner" . "numbchild@gmail.com")
       (:commit . "b2ffd8441851659cb1cc844156073967729585e5"))])
  (au-themes
-  . [(0 5 1 0 20261204 0) ((emacs (29 1)) (modus-themes (5 2 0)))
+  . [(0 6 0 0 20261224 1) ((emacs (29 1)) (modus-themes (5 2 0)))
      "Sensory-safe themes for autism and neurodivergence" tar
      ((:url . "https://github.com/szymonwilczek/au-themes")
       (:keywords "faces" "themes" "accessibility" "autism"
 		 "neurodivergence")
       (:maintainer "Szymon Wilczek" . "swilczek.lx@gmail.com")
       (:authors ("Szymon Wilczek" . "swilczek.lx@gmail.com"))
-      (:commit . "b1d4d057b3fdfbb23ba02e9d50ee71033e1b4851"))])
+      (:commit . "f51ebec6c8c3e7e89e4d19afa67a9a0ab9f92cf4"))])
  (auto-dim-other-buffers
   . [(2 2 3 0 20260731 2) ((emacs (27 1)))
      "Makes windows without focus less prominent" tar
@@ -229,7 +229,7 @@
       (:url . "https://elpa.nongnu.org/nongnu/cdlatex.html")
       (:commit . "fac070f0164ac9f5859cb4cccba7d29a65c337f3"))])
  (cider
-  . [(2 1 0 -4 0 20261223 275)
+  . [(2 1 0 -4 0 20261224 283)
      ((emacs (28)) (clojure-mode (5 19)) (compat (30))
       (parseedn (1 2 1)) (queue (0 2)) (spinner (1 7)) (seq (2 22))
       (sesman (0 3 2)) (transient (0 4 1)))
@@ -243,7 +243,7 @@
 		("Artur Malabarba" . "bruce.connor.am@gmail.com")
 		("Hugo Duncan" . "hugo@hugoduncan.org")
 		("Steve Purcell" . "steve@sanityinc.com"))
-      (:commit . "37aa41e7528afbd8a2284cb2b374c73463032ae1"))])
+      (:commit . "fb0358f7a4abe1a013a292ca7e29e31fd75b650f"))])
  (clojure-mode
   . [(5 24 0 0 20261107 0) ((emacs (27 1)))
      "Major mode for Clojure code" tar
@@ -1389,13 +1389,13 @@
       (:authors ("Jason R. Blevins" . "jblevins@xbeta.org"))
       (:commit . "7cecdebb7226e65c0f41b4383f51e4c920b82b35"))])
  (markdown-ts-appear
-  . [(0 4 2 0 20261213 1) ((emacs (31 1)))
+  . [(0 4 3 0 20261224 1) ((emacs (31 1)))
      "Reveal Markdown source at point" tar
      ((:url . "https://github.com/Thysrael/markdown-ts-appear")
       (:keywords "text" "convenience")
       (:maintainer "Thysrael" . "thysrael@163.com")
       (:authors ("Thysrael" . "thysrael@163.com"))
-      (:commit . "d9bf8c6f12094a1574d831cc613c75a6ae7d57db"))])
+      (:commit . "06b11d88ffe93613fe5919d09b574efd71652559"))])
  (mastodon
   . [(2 1 9 0 20261129 85)
      ((emacs (29 1)) (compat (31)) (persist (0 8)) (tp (0 8)))
