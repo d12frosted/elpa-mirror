@@ -5839,6 +5839,7 @@
   (trailing-newline-indicator :url "https://github.com/saulotoledo/trailing-newline-indicator")
   (tramp-auto-auth :url "https://github.com/oitofelix/tramp-auto-auth")
   (tramp-hdfs :url "https://github.com/raghavgautam/tramp-hdfs")
+  (tramp-rpc :url "https://github.com/ArthurHeymans/emacs-tramp-rpc")
   (tramp-term :url "https://github.com/cuspymd/tramp-term.el")
   (transducers :url "https://github.com/fosskers/transducers.el")
   (transfer-sh :url "https://gitlab.com/tuedachu/transfer-sh.el")
