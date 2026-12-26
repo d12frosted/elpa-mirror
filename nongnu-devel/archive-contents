@@ -325,13 +325,13 @@
       (:authors ("Nicholas M. Van Horn" . "nvanhorn@protonmail.com"))
       (:commit . "1fd5350ddfc53c30e6eef82af77c62d7c825df3c"))])
  (cycle-at-point
-  . [(0 2 0 20260502 92709) ((emacs (29 1)) (recomplete (0 2)))
+  . [(0 2 0 20261226 14) ((emacs (29 1)) (recomplete (0 2)))
      "Cycle (rotate) the word at point" tar
      ((:url . "https://codeberg.org/ideasman42/emacs-cycle-at-point")
       (:keywords "convenience")
       (:maintainer "Campbell Barton" . "ideasman42@gmail.com")
       (:authors ("Campbell Barton" . "ideasman42@gmail.com"))
-      (:commit . "0be4e5813250139697773275784a9a8d144f47b1"))])
+      (:commit . "472c90b7161489d30027ac39a1e72316f63e87a1"))])
  (d-mode
   . [(202408131340 0 20241225 185152) ((emacs (25 1)))
      "D Programming Language major mode for (X)Emacs" tar

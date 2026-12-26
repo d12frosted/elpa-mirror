@@ -113,7 +113,7 @@ Customization
 -------------
 
 ``cycle-at-point-preset-override``
-   The identifier to use when loading a preset, this can be useful if you wish the use the preset
+   The identifier to use when loading a preset, this can be useful if you wish to use the preset
    from a different major-mode (especially in the case of tree-sitter major modes).
 
 ``cycle-at-point-list``
@@ -144,9 +144,10 @@ Customization
    .. code-block:: elisp
 
       (setq cycle-at-point-list
-         (list '(:data ("yes" "no") :case-fold t))
-         (list '(:data ("open" "close") :case-fold t))
-         (list '(:data ("hello" "goodbye") :case-fold t)))
+         (list
+           '(:data ("yes" "no") :case-fold t)
+           '(:data ("open" "close") :case-fold t)
+           '(:data ("hello" "goodbye") :case-fold t)))
 
 
 Details
