@@ -622,14 +622,14 @@
       (:authors ("Stephen Meister" . "pallagun@gmail.com"))
       (:commit . "fa979dfafa1beb374bf42e937f0b5b99ed06222e"))])
  (crdt
-  . [(0 3 8) nil
+  . [(0 3 9) ((emacs (27 1)))
      "Collaborative editing using Conflict-free Replicated Data Types"
      tar
      ((:url . "https://code.librehq.com/qhong/crdt.el")
       (:keywords "collaboration" "crdt")
       (:maintainer "Qiantan Hong" . "qhong@alum.mit.edu")
       (:authors ("Qiantan Hong" . "qhong@alum.mit.edu"))
-      (:commit . "e4b440a4318d693f76648b9e4788a753ef3cf7f4"))])
+      (:commit . "9843a3ce31561519d791eccca74973cb495dfc8b"))])
  (crisp
   . [(1 3 6) nil "CRiSP/Brief Emacs emulator" tar
      ((:keywords "emulations" "brief" "crisp")

@@ -1169,12 +1169,12 @@
       (:authors ("Victor Ren" . "victorhge@gmail.com"))
       (:commit . "b4bffe2abbd021c6fd3f2e361ca89dd211080b1d"))])
  (inf-clojure
-  . [(3 4 0 0 20261218 22) ((emacs (28 1)) (clojure-mode (5 11)))
+  . [(3 4 0 0 20261225 23) ((emacs (28 1)) (clojure-mode (5 11)))
      "Basic interaction with a Clojure REPL" tar
      ((:url . "https://github.com/clojure-emacs/inf-clojure")
       (:keywords "processes" "comint" "clojure")
       (:maintainer "Bozhidar Batsov" . "bozhidar@batsov.dev")
-      (:commit . "61f68c3f4d2a1f476febef335b18e76ef831fc71"))])
+      (:commit . "b33eafb4429eb1882a3aaf51c0257866ef7200f1"))])
  (inf-ruby
   . [(2 9 0 0 20251224 21617) ((emacs (26 1)))
      "Run a Ruby process in a buffer" tar
@@ -1381,13 +1381,13 @@
        ("Jonas Bernoulli" . "emacs.magit@jonas.bernoulli.dev"))
       (:commit . "746581def259baf8755522d11e5485363d5bb14f"))])
  (markdown-mode
-  . [(2 9 -3 0 20261221 32) ((emacs (28 1)))
+  . [(2 9 -3 0 20261225 36) ((emacs (28 1)))
      "Major mode for Markdown-formatted text" tar
      ((:url . "https://jblevins.org/projects/markdown-mode/")
       (:keywords "markdown" "github flavored markdown" "itex")
       (:maintainer "Jason R. Blevins" . "jblevins@xbeta.org")
       (:authors ("Jason R. Blevins" . "jblevins@xbeta.org"))
-      (:commit . "7cecdebb7226e65c0f41b4383f51e4c920b82b35"))])
+      (:commit . "d459eb72b066ecbf141d130cc0f8879ad875ecf8"))])
  (markdown-ts-appear
   . [(0 4 3 0 20261224 1) ((emacs (31 1)))
      "Reveal Markdown source at point" tar

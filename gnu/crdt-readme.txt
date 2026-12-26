@@ -90,8 +90,8 @@
         In a CRDT shared buffer (either server or client), `M-x
         crdt-list-users' to list active users. In the displayed user
         list, press `RET' on an entry to goto that user's cursor
-        position.  Press `f' to follow that user, and press `f' again or
-        `M-x crdt-stop-follow' to stop following.
+        position.  Press `f' to follow that user, and `C-g' or `M-x
+        crdt-stop-follow' to stop following.
 
         You can also use `M-x crdt-goto-next-user' and `M-x
         crdt-goto-prev-user' to cycle through users' cursor positions
@@ -104,7 +104,7 @@
 
   `M-x crdt-stop-session' stops a session you've started and disconnect
   all other users from it.  This will ask for your confirmation,
-  customize `crdt-confirm-stop-session' if you want to disable it.
+  customize `crdt-confirm-disconnect' if you want to disable it.
 
   You can also press `k' or `d' in the session list (show it by `M-x
   crdt-list-sessions').

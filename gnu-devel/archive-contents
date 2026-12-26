@@ -659,14 +659,14 @@
       (:authors ("Stephen Meister" . "pallagun@gmail.com"))
       (:commit . "6d5fb9c838c49806be57821c8cb8d444be814895"))])
  (crdt
-  . [(0 3 8 0 20261222 0) nil
+  . [(0 3 9 0 20261225 0) ((emacs (27 1)))
      "Collaborative editing using Conflict-free Replicated Data Types"
      tar
      ((:url . "https://code.librehq.com/qhong/crdt.el")
       (:keywords "collaboration" "crdt")
       (:maintainer "Qiantan Hong" . "qhong@alum.mit.edu")
       (:authors ("Qiantan Hong" . "qhong@alum.mit.edu"))
-      (:commit . "e4b440a4318d693f76648b9e4788a753ef3cf7f4"))])
+      (:commit . "9843a3ce31561519d791eccca74973cb495dfc8b"))])
  (crisp
   . [(1 3 6 0 20221221 74923) nil "CRiSP/Brief Emacs emulator" tar
      ((:keywords "emulations" "brief" "crisp")
@@ -722,11 +722,11 @@
       (:url . "https://elpa.gnu.org/packages/cycle-quotes.html")
       (:commit . "c1ef993f8c66fec71b10d70eb7a2cd0c416aaa12"))])
  (dape
-  . [(0 28 0 0 20261113 2) ((emacs (29 1)) (jsonrpc (1 0 25)))
+  . [(0 28 0 0 20261225 5) ((emacs (29 1)) (jsonrpc (1 0 25)))
      "Debug Adapter Protocol for Emacs" tar
      ((:url . "https://github.com/svaante/dape")
       (:maintainer "Daniel Pettersson" . "daniel@dpettersson.net")
-      (:commit . "d4c2a119198362103f44a38e864da59d1d56ef16"))])
+      (:commit . "9a3bae8d773734263cc05e222feaa8838239f3b5"))])
  (darkroom
   . [(0 3 0 20200507 173652) ((cl-lib (0 5)))
      "Remove visual distractions and focus on writing" tar
@@ -2306,13 +2306,13 @@
       (:maintainer "Nicolas P. Rougier" . "Nicolas.Rougier@inria.fr")
       (:commit . "dc0bd20750f34340448ba1c7be4ed2b62af0f78c"))])
  (modus-themes
-  . [(5 3 0 0 20261214 79) ((emacs (28 1)))
+  . [(5 3 0 0 20261225 80) ((emacs (28 1)))
      "Elegant, highly legible and customizable themes" tar
      ((:url . "https://github.com/protesilaos/modus-themes")
       (:keywords "faces" "theme" "accessibility")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "eecc900a7ccb174d9b1eea0af94f8b0da186882d"))])
+      (:commit . "2d094d87687632cb41163b86edb672e1f4901b63"))])
  (modus-vague
   . [(0 2 4 0 20261110 2) ((emacs (30 1)) (modus-themes (5 3 0)))
      "Emacs port of the popular vague theme" tar
@@ -2515,13 +2515,13 @@
       (:authors ("Omar Antolín Camarena" . "omar@matem.unam.mx"))
       (:commit . "d177e267f07817a6cb590a81b4ff4e2fca0ce76a"))])
  (org
-  . [(10 0 -1 0 20261224 1330) ((emacs (28 2)) (compat (31)))
+  . [(10 0 -1 0 20261225 1363) ((emacs (28 2)) (compat (31)))
      "Outline-based notes management and organizer" tar
      ((:url . "https://orgmode.org")
       (:keywords "outlines" "hypermedia" "calendar" "text")
       (:maintainer "Ihor Radchenko" . "yantar92@posteo.net")
       (:authors ("Carsten Dominik" . "carsten.dominik@gmail.com"))
-      (:commit . "abafabc2446cd49c040a2a9bd3dbffdbce177b51"))])
+      (:commit . "1d78538cadc07ef236447641e67389a97b6cf9da"))])
  (org-agenda-notify
   . [(1 1 3 0 20261223 2) ((emacs (27 1)))
      "Get desktop notifications for Org agenda events" tar
