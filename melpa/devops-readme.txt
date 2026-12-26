@@ -23,9 +23,8 @@ The package provides features that can be loaded separately:
   target.  Main entrypoint is `devops-drift'.
 
 (require 'devops-lob)
-  Tools for `#+call:': per heading, from the files its :TOOLS:
-  property names, with `devops-lob-mode' on; or a project's
-  tools.org, loaded by hand with `devops-lob-load-project-tools'.
+  Tools for `#+call:', per heading, from the files its :TOOLS:
+  property names, with `devops-lob-mode' on.
 
 Commands, on the heading at point:
 
