@@ -10,6 +10,7 @@ Supported cargo commands:
 - clippy
 - doc
 - fmt
+- nextest
 - run
 - test
 
