@@ -501,6 +501,8 @@ Assistant".  <file:imgs/reasoning-models.gif>
   • `ellama-name-prompt-words-count': Count of words in prompt to
     generate name.
   • Prompt templates for every command.
+  • `ellama-request-start-hook': Hook run in the target buffer right
+    before an LLM request starts in `ellama-stream'.
   • `ellama-chat-done-callback': Callback that will be called on ellama
   chat response generation done. It should be a function with single
   argument generated text string.
