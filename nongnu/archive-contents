@@ -1033,7 +1033,7 @@
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
       (:commit . "a1e8724ed20d1f8024ff7530047374e1d7e994b0"))])
  (hermes
-  . [(0 9 6)
+  . [(0 9 7)
      ((emacs (29 1)) (keymap-popup (0 4 0)) (websocket (1 15))
       (markdown-mode (2 6)))
      "Emacs frontend for Hermes Agent" tar
@@ -1041,7 +1041,7 @@
       (:keywords "tools" "convenience")
       (:maintainer "Yurii Tovarnov" . "jurystepanovich@gmail.com")
       (:authors ("Thanos Apollo" . "public@thanosapollo.org"))
-      (:commit . "fdbcea74e58cc7d4450278c2d255de4125461fcc"))])
+      (:commit . "b3a6e2397c7764e2e5401ca0ea154b2f54ee42a7"))])
  (hideshowvis
   . [(0 9) ((emacs (27 1)))
      "Fringe markers for regions foldable by hideshow.el" tar

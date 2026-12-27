@@ -325,13 +325,13 @@
       (:authors ("Nicholas M. Van Horn" . "nvanhorn@protonmail.com"))
       (:commit . "1fd5350ddfc53c30e6eef82af77c62d7c825df3c"))])
  (cycle-at-point
-  . [(0 2 0 20261226 14) ((emacs (29 1)) (recomplete (0 2)))
+  . [(0 2 0 20261226 24) ((emacs (29 1)) (recomplete (0 2)))
      "Cycle (rotate) the word at point" tar
      ((:url . "https://codeberg.org/ideasman42/emacs-cycle-at-point")
       (:keywords "convenience")
       (:maintainer "Campbell Barton" . "ideasman42@gmail.com")
       (:authors ("Campbell Barton" . "ideasman42@gmail.com"))
-      (:commit . "472c90b7161489d30027ac39a1e72316f63e87a1"))])
+      (:commit . "220007e68e7ec96cfbeab61fbe284e7a9e3aaaf4"))])
  (d-mode
   . [(202408131340 0 20241225 185152) ((emacs (25 1)))
      "D Programming Language major mode for (X)Emacs" tar
@@ -381,12 +381,12 @@
       (:authors ("Susam Pal" . "susam@susam.net"))
       (:commit . "c2dc9fc2886471daff654e12b46a144a4d1361ae"))])
  (diff-ansi
-  . [(0 2 0 20260713 62) ((emacs (29 1)))
+  . [(0 2 0 20261226 71) ((emacs (29 1)))
      "Display diffs using alternative diffing tools" tar
      ((:url . "https://codeberg.org/ideasman42/emacs-diff-ansi")
       (:maintainer "Campbell Barton" . "ideasman42@gmail.com")
       (:authors ("Campbell Barton" . "ideasman42@gmail.com"))
-      (:commit . "86c0b3525b2793b585b548c6e975d6fe6a2cea2a"))])
+      (:commit . "205f06f3b9ec53117809e3ec56a67abece430a53"))])
  (dirvish
   . [(2 3 0 0 20260725 12) ((emacs (28 1)) (compat (30)))
      "A modern file manager based on dired mode" tar
@@ -1079,7 +1079,7 @@
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
       (:commit . "9168170bf690506dbbae9eac6d043a787dedd395"))])
  (hermes
-  . [(0 9 6 0 20261203 0)
+  . [(0 9 7 0 20261226 0)
      ((emacs (29 1)) (keymap-popup (0 4 0)) (websocket (1 15))
       (markdown-mode (2 6)))
      "Emacs frontend for Hermes Agent" tar
@@ -1087,7 +1087,7 @@
       (:keywords "tools" "convenience")
       (:maintainer "Yurii Tovarnov" . "jurystepanovich@gmail.com")
       (:authors ("Thanos Apollo" . "public@thanosapollo.org"))
-      (:commit . "fdbcea74e58cc7d4450278c2d255de4125461fcc"))])
+      (:commit . "b3a6e2397c7764e2e5401ca0ea154b2f54ee42a7"))])
  (hideshowvis
   . [(0 9 0 20260829 1) ((emacs (27 1)))
      "Fringe markers for regions foldable by hideshow.el" tar
@@ -1104,13 +1104,13 @@
       (:authors ("Nikolaj Schumacher" . "bugs*nschumde"))
       (:commit . "965b18dd69eff4457e17c9e84b3cbfdbfca2ddfb"))])
  (hl-block-mode
-  . [(0 2 0 20261220 24) ((emacs (29 1))) "Highlighting nested blocks"
+  . [(0 2 0 20261224 27) ((emacs (29 1))) "Highlighting nested blocks"
      tar
      ((:url . "https://codeberg.org/ideasman42/emacs-hl-block-mode")
       (:keywords "convenience" "faces")
       (:maintainer "Campbell Barton" . "ideasman42@gmail.com")
       (:authors ("Campbell Barton" . "ideasman42@gmail.com"))
-      (:commit . "25f533e2e25bb15f79489539c3e9c28592368b50"))])
+      (:commit . "c81966681058e2c8c9610cb08fe08b8c1b6e9a7c"))])
  (hl-column
   . [(1 0 0 20221128 50752) ((emacs (24 1)))
      "Highlight the current column" tar
@@ -1146,13 +1146,13 @@
       (:authors ("Joseph Turner" . "joseph@ushin.org"))
       (:commit . "252e2df3fe7a07a122a365a637c47a43b26e179c"))])
  (idle-highlight-mode
-  . [(1 1 5 0 20260108 131100) ((emacs (29 1)))
+  . [(1 1 5 0 20261226 2) ((emacs (29 1)))
      "Highlight the word the point is on" tar
      ((:url
        . "https://codeberg.org/ideasman42/emacs-idle-highlight-mode")
       (:keywords "convenience")
       (:maintainer "Campbell Barton" . "ideasman42@gmail.com")
-      (:commit . "83aa002c837fc6c6e4ce7069c169875beeb1d41e"))])
+      (:commit . "64de5031726f8f6397021834428a4c688b7223b4"))])
  (idris-mode
   . [(1 1 0 0 20260506 203306)
      ((emacs (24)) (prop-menu (0 1)) (cl-lib (0 5)))

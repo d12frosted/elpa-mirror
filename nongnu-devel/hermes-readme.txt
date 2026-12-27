@@ -807,8 +807,12 @@ gateway.
     credentials.
   • With `remote' start mode, an ungated dashboard at `127.0.0.1' can
     supply its session token automatically. Emacs reads the dashboard's
-    HTML asynchronously; no shell command or environment change is
-    needed.
+    HTML asynchronously; for a Hermes 1.x Webapp page that withholds the
+    token from its HTML, Emacs reads the private `webapp/session-token'
+    file under the `hermes_home' reported by `/api/status', then
+    `HERMES_HOME' and the default `~/.hermes'. If no readable token file
+    is found, an interactive Emacs prompts for the session token and
+    keeps it in memory for this process.
   • Remote or gated dashboards probe `/api/status'. Auto authentication
     uses valid stored basic credentials first, otherwise native PKCE
     when advertised, and reports missing basic credentials for a
