@@ -4833,6 +4833,7 @@
   (protobuf-ts-mode :url "https://github.com/emacsattic/protobuf-ts-mode")
   (protocols :url "https://github.com/davep/protocols.el")
   (proxy-mode :url "https://repo.or.cz/proxy-mode.git")
+  (prrr :url "https://github.com/whargrove/prrr")
   (psalm :url "https://github.com/emacs-php/psalm.el")
   (psc-ide :url "https://github.com/purescript-emacs/psc-ide-emacs")
   (psci :url "https://github.com/purescript-emacs/emacs-psci")

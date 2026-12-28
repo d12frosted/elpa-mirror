@@ -178,29 +178,47 @@ gateway.
   Context filtering does not change key bindings or prevent direct
   invocation; commands retain their existing runtime checks.
 
-  Point `hermes-dashboard-transport-url' at your running dashboard:
+  `hermes-dashboard-transport-start-mode' defaults to `remote':
+  `hermes-dashboard-transport-url' (default `http://127.0.0.1:9119') is
+  treated as an already-running dashboard, even on loopback, and Emacs
+  never spawns a local process.
+
+
+2.1 Gateway-supervised webapp on 127.0.0.1:9119
+───────────────────────────────────────────────
+
+  The gateway can serve the dashboard webapp itself, so no separate
+  dashboard process is needed.  In `~/.hermes/config.yaml' enable the
+  webapp on the standard dashboard port:
 
   ┌────
-  │ hermes dashboard --no-open --tui --host 127.0.0.1 --port 9119
+  │ webapp:
+  │   enabled: true
+  │   host: 127.0.0.1
+  │   port: 9119
   └────
 
-  To keep a local dashboard independent of Emacs restarts, run it under
-  an external supervisor (for example, a systemd user service), and
-  explicitly attach rather than spawn:
+  Then, build the webapp and activate the gateway
 
   ┌────
-  │ (setq hermes-dashboard-transport-start-mode 'remote
-  │       hermes-dashboard-transport-url "http://127.0.0.1:9119")
+  │ hermes webapp
+  │ hermes gateway install
+  │ hermes gateway start
   └────
 
-  Here `remote' means externally managed, even on loopback.  Closing
-  Emacs or reconnecting only closes the client socket; it does not stop
-  the dashboard.  If the service is absent, attachment fails without
-  starting a replacement.  Start/check your service explicitly, then
-  retry or use `hermes-dashboard-reconnect'.  `hermes-dashboard-restart'
-  deliberately refuses externally managed dashboards.  The default
-  `auto' mode still spawns a local child for loopback endpoints; it is
-  not the service-attachment setting.
+  Emacs then attaches to `http://127.0.0.1:9119' with the default
+  `remote' start mode; set `hermes-dashboard-transport-url' only if you
+  chose another address or port.  Closing Emacs or reconnecting only
+  closes the client socket; it does not stop the gateway or its webapp.
+  If the service is absent, attachment fails without starting a
+  replacement.  Start/check your service explicitly, then retry or use
+  `hermes-dashboard-reconnect'.  `hermes-dashboard-restart' deliberately
+  refuses externally managed dashboards.
+
+  To let Emacs start and stop its own local dashboard instead, run
+  `hermes dashboard --no-open --tui --host 127.0.0.1 --port 9119' and
+  set `hermes-dashboard-transport-start-mode' to `auto' (loopback spawn)
+  or `spawn' (always spawn).
 
   To use more than one dashboard, configure named instances:
 
@@ -220,7 +238,7 @@ gateway.
   column titles in the header line.
 
 
-2.1 Kanban task bodies
+2.2 Kanban task bodies
 ──────────────────────
 
   Use `E' in a Kanban board or task detail to open the selected task's
@@ -243,7 +261,7 @@ gateway.
   navigation remains available.
 
 
-2.2 Agent plugins
+2.3 Agent plugins
 ─────────────────
 
   `M-x hermes-list-plugins' opens the installed agent-plugin inventory.
@@ -275,7 +293,7 @@ gateway.
   refresh never replays the update.
 
 
-2.3 Named custom endpoints
+2.4 Named custom endpoints
 ──────────────────────────
 
   `M-x hermes-endpoints' lists named endpoints on the owning dashboard.
@@ -329,7 +347,7 @@ gateway.
   does not rename IDs or repair backend configuration silently.
 
 
-2.4 Gateway restart handoff
+2.5 Gateway restart handoff
 ───────────────────────────
 
   `H' in Configuration, Agent plugins, Messaging, or Status/Logs opens
@@ -354,7 +372,7 @@ gateway.
   auto-start a local service, even for loopback addresses.
 
 
-2.5 Foreign histories
+2.6 Foreign histories
 ─────────────────────
 
   In Sessions, `F' opens the serving backend's Claude Code and Codex
@@ -377,7 +395,7 @@ gateway.
   before explicitly retrying.  There is no automatic import retry.
 
 
-2.6 Context budget
+2.7 Context budget
 ──────────────────
 
   From a connected chat, `C-c C-o X b' (or `M-x hermes-chat-context')
@@ -392,7 +410,7 @@ gateway.
   backend labels; they are not visited on the Emacs host.
 
 
-2.7 Local dictation and read-aloud
+2.8 Local dictation and read-aloud
 ──────────────────────────────────
 
   `C-c C-o A' opens local audio actions in an attached chat: `r'
@@ -440,7 +458,7 @@ gateway.
   These relays require Hermes Agent 0.21.4 or a compatible API.
 
 
-2.8 Browser-vault prompts
+2.9 Browser-vault prompts
 ─────────────────────────
 
   Hermes Agent 0.21.4 browser-vault requests use native minibuffers:
@@ -465,8 +483,8 @@ gateway.
   trusted Emacs Lisp.  Card/address collection is unsupported.
 
 
-2.9 Headless prompts
-────────────────────
+2.10 Headless prompts
+─────────────────────
 
   `(hermes-request REQUEST RESOLVE REJECT)' returns a cancellation
   thunk.  Require `hermes-request' for use without the UI.  For example:
@@ -496,7 +514,7 @@ gateway.
   configuration alone is not a sandbox.
 
 
-2.10 Local text/source attachments
+2.11 Local text/source attachments
 ──────────────────────────────────
 
   Use /Compose → Attachments → Upload text\/source/ or `M-x
@@ -533,7 +551,7 @@ gateway.
   separate explicit action.
 
 
-2.11 Output previews
+2.12 Output previews
 ────────────────────
 
   Completed tool outputs with published file paths, and closed HTML/SVG
@@ -560,7 +578,7 @@ gateway.
   revisions.
 
 
-2.12 Skills: installed content and Hub previews
+2.13 Skills: installed content and Hub previews
 ───────────────────────────────────────────────
 
   In the Skills inventory, `RET' or `f' opens the selected skill's
@@ -592,7 +610,7 @@ gateway.
   require backend REST support and have no local command fallback.
 
 
-2.13 Live tasks
+2.14 Live tasks
 ───────────────
 
   Use /Activity → Live tasks/ in the chat actions menu, or `M-x
@@ -610,7 +628,7 @@ gateway.
   panel.
 
 
-2.14 Turn status and queued messages
+2.15 Turn status and queued messages
 ────────────────────────────────────
 
   While a turn runs, the rule above the composer shows its state,
@@ -625,7 +643,7 @@ gateway.
   message; activate a line to open the queue panel on that message.
 
 
-2.15 Conversation commands and file references
+2.16 Conversation commands and file references
 ──────────────────────────────────────────────
 
   `/btw QUESTION' asks a side question over the current conversation
@@ -658,7 +676,7 @@ gateway.
   directories remain explicit.
 
 
-2.16 Session pins and named workspaces
+2.17 Session pins and named workspaces
 ──────────────────────────────────────
 
   In `M-x hermes-list-sessions', `k' toggles the selected session's
@@ -692,7 +710,7 @@ gateway.
   available.
 
 
-2.17 Connector authorization during chat
+2.18 Connector authorization during chat
 ────────────────────────────────────────
 
   A running connector tool can request authorization or repair.  Its
@@ -714,7 +732,7 @@ gateway.
   separate features.
 
 
-2.18 Hosted Group Chats
+2.19 Hosted Group Chats
 ───────────────────────
 
   `M-x hermes-list-groups' reads rooms hosted by the selected backend.
