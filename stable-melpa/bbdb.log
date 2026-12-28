@@ -5,7 +5,7 @@ Updating /mnt/store/melpa/working/bbdb/
 Checking out 8eae68432181e4eb982457ef5900e4198eca68ef
 Copying files (->) and directories (=>)
   from /mnt/store/melpa/working/bbdb/
-  to /tmp/bbdb-DfaMfc/bbdb-20261212.1912/
+  to /tmp/bbdb-lokhVl/bbdb-20261212.1912/
   ! lisp/bbdb-anniv.el -> bbdb-anniv.el
   ! lisp/bbdb-com.el -> bbdb-com.el
   ! lisp/bbdb-genloaddefs.el -> bbdb-genloaddefs.el
@@ -32,13 +32,13 @@ Copying files (->) and directories (=>)
   ! doc/gpl.texi -> gpl.texi
   ! lisp/bbdb-site.el.in -> bbdb-site.el
 Generating bbdb.info
-Command `makeinfo --no-split bbdb.texi -o /tmp/bbdb-DfaMfc/bbdb-20261212.1912/bbdb.info' exited with non-zero exit-code: 1
+Command `makeinfo --no-split bbdb.texi -o /tmp/bbdb-lokhVl/bbdb-20261212.1912/bbdb.info' exited with non-zero exit-code: 1
 bbdb.texi:4: @include: could not find version.texi
 bbdb.texi:14: warning: undefined flag: VERSION
 bbdb.texi:37: warning: undefined flag: VERSION
 bbdb.texi:187: warning: undefined flag: VERSION
 
-Error: (package-build-error "Command `makeinfo --no-split bbdb.texi -o /tmp/bbdb-DfaMfc/bbdb-20261212.1912/bbdb.info' exited with non-zero exit-code: 1")
+Error: (package-build-error "Command `makeinfo --no-split bbdb.texi -o /tmp/bbdb-lokhVl/bbdb-20261212.1912/bbdb.info' exited with non-zero exit-code: 1")
 Generating doclicense.info
 Generating gpl.info
 Created bbdb-20261212.1912.tar containing:
@@ -69,4 +69,4 @@ Created bbdb-20261212.1912.tar containing:
   bbdb-20261212.1912/dir
   bbdb-20261212.1912/doclicense.info
   bbdb-20261212.1912/gpl.info
-Built bbdb in 72.743s, finished at 2026-12-28T05:18:52+0000
+Built bbdb in 14.456s, finished at 2026-12-28T09:40:24+0000

@@ -14,6 +14,7 @@ Usage:
   M-x typst-overlay-mode          enable in the current buffer
   M-x typst-overlay-refresh       re-render overlays manually
   C-u M-x typst-overlay-refresh   compile every equation again
+  M-x typst-overlay-clear-cache   delete all cached images
 
 Edited equations are rendered again once you stop typing; see
 `typst-overlay-idle-refresh-delay'.
