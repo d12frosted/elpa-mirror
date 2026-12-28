@@ -75,6 +75,8 @@ Key variables you can customize:
 - `ticktick-sync-interval': Enable automatic syncing every N minutes
 - `ticktick-httpd-port': Port for OAuth callback server
 - `ticktick-delete-behavior': How to handle deletions (ask/archive/delete/sync-only)
+- `ticktick-wont-do-behavior': Review or archive tasks abandoned in TickTick
+- `ticktick-project-wont-do-behavior': Per-project overrides for Won't Do
 - `ticktick-archive-location': Where to archive deleted tasks (separate-file/archive-heading)
 - `ticktick-archive-file': Path to archive file for deleted tasks
 - `ticktick-confirm-deletions': Whether to prompt for deletion confirmation
