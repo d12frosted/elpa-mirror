@@ -2,7 +2,7 @@ This library provides common desirable features using the Org interface for
 when writing about the Quran and the Bible:
 
 0. Links “quran:chapter:verse|colour|size|no-info-p”, or just “quran:chapter:verse”
-   for retrieving a verse from the Quran. Use “Quran:chapter:verse” to HTML export
+   for retrieving a verse, or a range of them “x-y”, from the Quran. Use “Quran:chapter:verse” to HTML export
    as a tooltip. The particular translation can be selected by altering the
    HOLY-BOOKS-QURAN-TRANSLAITON variable.
 

@@ -375,6 +375,26 @@ Assistant".  <file:imgs/reasoning-models.gif>
   • `ellama-tools-disable-all': Disable all enabled tools
     simultaneously. Use this command to reset the system to a minimal
     state, ensuring no tools are active.
+  • `ellama-tools-list-processes': Display a `tabulated-list-mode'
+    buffer (`ellama-tools-processes-mode') listing active foreground and
+    managed background shell processes started by `shell_command'; use
+    `n~/~p' to navigate, `RET' to inspect output in
+    `ellama-tools-output-mode' (`l' returns to the list), `k' to stop a
+    running process, or `S' to sort.
+  • `ellama-tools-stop-all-processes': Stop all running managed
+    background shell processes across Ellama sessions.
+  • `ellama-tools-list-subagents': Display a `tabulated-list-mode'
+    buffer (`ellama-tools-subagents-mode') listing active and completed
+    subagents started via `task', `task_from_template', or
+    `follow_up_task' (with a `PARENT' column); use `n~/~p' to navigate,
+    `RET' to switch to the live session buffer in the same window (or
+    `ellama-tools-output-mode' summary if closed), `k' to cancel a
+    running subagent, `^' to jump to the parent session, `f' to toggle
+    filtering by the current session, `a' to show all subagents, or `S'
+    to sort.
+  • `ellama-tools-switch-to-parent-session': Switch from a subagent
+    buffer, `*Ellama Subagent Output*' buffer, or `*Ellama Subagents*'
+    line back to the parent Ellama session buffer.
   • `ellama-tools-dlp-show-incident-stats': Show a summary buffer with
     recent DLP incident statistics.
   • `ellama-tools-dlp-clear-session-bypasses': Clear session-scoped DLP
@@ -666,6 +686,29 @@ Assistant".  <file:imgs/reasoning-models.gif>
     for tool operations.
   • `ellama-tools-shell-command-default-timeout': Default timeout for
     shell command execution.
+  • `ellama-tools-shell-command-timeout-action': Action when
+    `shell_command' exceeds its timeout (`background', the default,
+    keeps it running as a managed background process accessible via
+    `shell_process'; `kill' terminates the process).
+  • `ellama-tools-process-max-output-bytes': Maximum output bytes
+    retained in each managed background process buffer before trimming
+    the oldest output (default 524288).
+  • `ellama-tools-process-max-finished': Maximum number of exited
+    managed background processes kept in memory before older entries are
+    evicted and their raw output buffers are killed (default 20).
+  • `ellama-tools-process-list-display-function': Function used by
+    `ellama-tools-list-processes' to display the `*Ellama Processes*'
+    buffer.  Defaults to `pop-to-buffer' (other window, selected); can
+    also be set to `switch-to-buffer', `display-buffer', or a
+    `display-buffer' action function such as
+    `display-buffer-same-window'.
+  • `ellama-tools-grep-backend': Search backend for `grep' and
+    `grep_in_file' (`auto' uses `rg' when available and falls back to
+    `grep'; set to `rg' or `grep' to force one).
+  • `ellama-tools-directory-tree-ignore-dirs': List of directory names
+    skipped by `directory_tree' during recursive traversal (includes
+    `node_modules', `_build', `target', `__pycache__', `dist', `.git',
+    `.venv', and `venv').
 
 
 4.1.7 DLP and Irreversible Actions
@@ -733,6 +776,24 @@ Assistant".  <file:imgs/reasoning-models.gif>
 
   • `ellama-tools-allow-all': Allow `ellama' using all the tools without
     user confirmation. Dangerous. Use at your own risk.
+  • `ellama-tools-confirm-timeout': Optional timeout in seconds for tool
+    confirmation prompts. When set to a positive number, unanswered
+    prompts fall back to denying the call instead of blocking the
+    session indefinitely.
+  • `ellama-tools-mandatory-confirm-default-timeout': Default timeout in
+    seconds (default 30) for mandatory user confirmation prompts that
+    cannot be bypassed by `ellama-tools-allow-all' and default to deny
+    when unanswered.
+  • `ellama-tools-allow-unsandboxed-commands': Allow `shell_command' to
+    request running a single command outside `srt' via its optional
+    `no_sandbox' argument (default `t'). Each request still goes through
+    mandatory user approval with a fail-closed timeout and never
+    interrupts running background processes. Set to `nil' to reject all
+    `no_sandbox' requests without prompting.
+  • `ellama-tools-unsandboxed-confirm-timeout': Fail-closed timeout in
+    seconds (default 30) for approving an unsandboxed
+    `shell_command'. Unanswered prompts auto-deny without touching other
+    commands or background processes.
   • `ellama-tools-allowed': List of allowed `ellama' tools. Tools from
     this list will work without user confirmation.
   • `ellama-tools-trash-command': Executable used by
@@ -835,6 +896,12 @@ Assistant".  <file:imgs/reasoning-models.gif>
     tool. The built-in `explorer' and `coder' roles include
     `session_file' so a compacted sub-agent can recover details from its
     own live transcript.
+  • `ellama-tools-subagent-list-display-function': Function used by
+    `ellama-tools-list-subagents' to display the `*Ellama Subagents*'
+    buffer.  Defaults to `pop-to-buffer' (other window, selected); can
+    also be set to `switch-to-buffer', `display-buffer', or a
+    `display-buffer' action function such as
+    `display-buffer-same-window'.
 
 
 4.2 Session Provider Keys
@@ -1124,7 +1191,46 @@ Assistant".  <file:imgs/reasoning-models.gif>
   or persistent.
 
 
-4.6 Task Tool Subagents
+4.6 Background Shell Processes and Search Tools
+───────────────────────────────────────────────
+
+  Long-running `shell_command' invocations are promoted to managed
+  background processes on timeout by default
+  (`ellama-tools-shell-command-timeout-action' defaults to
+  `background'), or after a short capped wait when `background: true' is
+  passed explicitly (passing `background: false' kills on timeout
+  instead).  Promoted processes return a process ID (such as `p1') for
+  the `shell_process' tool, which supports four actions:
+
+  • `list': List managed processes belonging to the current session (and
+    its subagents).
+  • `read': Read incremental (`since_last: true') or tailed
+    (`tail_lines') output, optionally waiting for `wait_pattern' or
+    `wait_exit' up to `wait_seconds'.
+  • `send': Write stdin (`input', appending a newline by default unless
+      `newline: false') and/or close stdin (`eof: true').  Sending stdin
+      to an unsandboxed host process requires the same fail-closed
+      mandatory approval as launching one.
+  • `stop': Send `SIGINT', `SIGTERM', or `SIGKILL' to the process and
+    its process group, escalating automatically if the process stays
+    alive.
+
+  Access to `shell_process' actions is scoped to the owning session,
+  while a parent session may also inspect or clean up background
+  processes started by its subagents.  Finished processes beyond
+  `ellama-tools-process-max-finished' are evicted FIFO and their raw
+  output buffers are killed.
+
+  The `grep' and `grep_in_file' tools search literal text by default
+  (`regex: false') so characters such as `.', `[', `(', or `$' match
+  literally unless `regex: true' is requested.  With
+  `ellama-tools-grep-backend' set to `auto' (the default), Ellama uses
+  ripgrep (`rg') when available—respecting `.gitignore' files inside the
+  target directory while ignoring ambient parent `.gitignore' files
+  (`--no-ignore-parent')—and falls back to `grep' otherwise.
+
+
+4.7 Task Tool Subagents
 ───────────────────────
 
   Ellama provides three tools for working with asynchronous sub-agents.
@@ -1238,7 +1344,7 @@ Assistant".  <file:imgs/reasoning-models.gif>
   themselves.
 
 
-4.7 Plan-and-Act Agent Loop
+4.8 Plan-and-Act Agent Loop
 ───────────────────────────
 
   `ellama-plan-and-act' runs a local agent in the current Ellama chat
@@ -1289,7 +1395,7 @@ Assistant".  <file:imgs/reasoning-models.gif>
   canonical state is the session state used by the continuation handler.
 
 
-4.8 Edit Tool Shell Hooks
+4.9 Edit Tool Shell Hooks
 ─────────────────────────
 
   Projects can define shell commands that run around mutating edit
@@ -1339,8 +1445,8 @@ Assistant".  <file:imgs/reasoning-models.gif>
   feedback and is not scanned by tool output DLP.
 
 
-4.9 DLP for Tool Input/Output
-─────────────────────────────
+4.10 DLP for Tool Input/Output
+──────────────────────────────
 
   Ellama's data loss prevention (DLP) checks tool arguments before
   execution and scans tool output before returning it to the model. It
@@ -1538,8 +1644,8 @@ Assistant".  <file:imgs/reasoning-models.gif>
   └────
 
 
-4.9.1 How Ellama handles findings
-╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+4.10.1 How Ellama handles findings
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   An input `block' stops the call. An input `warn' asks before running
   it. For output, `block' returns a denial and `redact' replaces the
@@ -1563,8 +1669,8 @@ Assistant".  <file:imgs/reasoning-models.gif>
   approves that failure in an interactive session.
 
 
-4.9.2 The irreversible-action decision model
-╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+4.10.2 The irreversible-action decision model
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Ellama first checks the arguments locally. It applies the irreversible
   policy to known risks such as a direct `rm' with recognized options
@@ -1671,8 +1777,8 @@ Assistant".  <file:imgs/reasoning-models.gif>
   abstention.
 
 
-4.9.3 File overwrites and backups
-╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+4.10.3 File overwrites and backups
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   For built-in file edits and supported literal shell redirections,
   Ellama accepts three kinds of local recovery evidence.
@@ -1714,8 +1820,8 @@ Assistant".  <file:imgs/reasoning-models.gif>
   the edit. If Ellama reports an incomplete scan, split the edit first.
 
 
-4.9.4 Moving files to the trash
-╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+4.10.4 Moving files to the trash
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Use `trash_files' when you want to be able to recover a removed
   file. Ellama chooses a backend through `ellama-tools-trash-command'.
@@ -1948,7 +2054,7 @@ Assistant".  <file:imgs/reasoning-models.gif>
 [manual evaluation guide] <file:eval/irreversible/README.md>
 
 
-4.10 SRT Filesystem Policy for Tools
+4.11 SRT Filesystem Policy for Tools
 ────────────────────────────────────
 
   When `ellama-tools-use-srt' is non-nil, the `srt' settings file is the
@@ -2494,6 +2600,128 @@ Assistant".  <file:imgs/reasoning-models.gif>
     into the system prompt.
   • *Activation*: The LLM loads `SKILL.md' content via `read_file' when
      needed.
+
+
+9.4 Recommended CLI Tools and Skills
+────────────────────────────────────
+
+  Ellama keeps its built-in toolset intentionally small so tool schemas
+  do not crowd the context window.  For specialized workflows
+  (interactive terminals, browser UI verification, web/local research,
+  and structure-first document querying), pair `shell_command' with
+  dedicated native CLI tools and their `SKILL.md' instructions.
+
+  The five companion OCaml CLIs below ship as prebuilt binaries (no
+  OCaml toolchain required) with bundled skills:
+
+  • [ixtty] (skill: `ixtty'): `libvterm'-backed PTY and TUI inspection
+    CLI for interactive programs (`curses', `emacs -nw', `pdb', REPLs,
+    debuggers).  Supports structured keys, styled screen snapshots,
+    resize/reflow checks, `handoff~/~attach' for passwords or 2FA, and
+    host-approved `--unsandboxed' sessions via `shell_command' with
+    `no_sandbox=true'.
+  • [ixprobe] (skill: `ixprobe'): Chrome DevTools Protocol CLI for
+    inspecting and verifying live web pages and frontend apps
+    (accessibility snapshots, clicks/forms, screenshots, uploads and
+    downloads, and visible-window login handoff) without heavy browser
+    MCP schemas.
+  • [sandwalk] and `swq' (skills: `swq', `deep-research'): deterministic
+    stateless web/local/Info search and fetch (`swq'), plus durable
+    multi-step research with immutable snapshots, exact excerpts, and
+    interruption recovery (`deep-research').
+  • [oq] (skill: `oq'): deterministic, structure-first querying for
+    Org-mode files and directories (headings, sections, TODOs,
+    properties, tables) so agents extract only relevant sections instead
+    of loading entire files.
+  • [texiq] (skill: `texiq'): structure-first querying of installed GNU
+    Info manuals (Emacs, Elisp, Org, GCC, and more), including `--emacs'
+    to reuse the active Emacs `Info-directory-list'.
+
+  Install all five via the shared Homebrew tap (macOS Apple Silicon and
+  Linux x86_64) or download platform archives from each project's GitHub
+  Releases:
+
+  ┌────
+  │ brew tap s-kostyaev/tap
+  │ # Newer Homebrew versions may require trusting third-party taps once:
+  │ brew trust s-kostyaev/tap
+  │ brew install ixtty ixprobe sandwalk oq texiq
+  └────
+
+  Link their bundled skills into `ellama-skills-global-path'
+  (`~/.emacs.d/ellama/skills/' by default):
+
+  ┌────
+  │ mkdir -p ~/.emacs.d/ellama/skills
+  │ PREFIX="$(brew --prefix)"
+  │ ln -s "$PREFIX/share/ixtty/skills/ixtty" ~/.emacs.d/ellama/skills/ixtty
+  │ ln -s "$PREFIX/share/ixprobe/skills/ixprobe" ~/.emacs.d/ellama/skills/ixprobe
+  │ ln -s "$PREFIX/share/sandwalk/skills/swq" ~/.emacs.d/ellama/skills/swq
+  │ ln -s "$PREFIX/share/sandwalk/skills/deep-research" ~/.emacs.d/ellama/skills/deep-research
+  │ ln -s "$PREFIX/share/oq/skills/oq" ~/.emacs.d/ellama/skills/oq
+  │ ln -s "$PREFIX/share/texiq/skills/texiq" ~/.emacs.d/ellama/skills/texiq
+  └────
+
+  When `ellama-tools-use-srt' is enabled, start the host daemons `ixtty
+  serve' and `ixprobe serve' outside the sandbox and add their
+  `sessions' directories to `network.allowUnixSockets' in
+  `~/.srt-settings.json' (see the `srt' policy section above).
+
+
+[ixtty] <https://github.com/s-kostyaev/ixtty>
+
+[ixprobe] <https://github.com/s-kostyaev/ixprobe>
+
+[sandwalk] <https://github.com/s-kostyaev/sandwalk>
+
+[oq] <https://github.com/s-kostyaev/oq>
+
+[texiq] <https://github.com/s-kostyaev/texiq>
+
+9.4.1 External Runtime Dependencies
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+
+  The OCaml CLIs ship as standalone native binaries (no OCaml toolchain
+  needed), and `oq', `texiq', and `ixtty' require no extra packages
+  (`ixtty serve' uses `srt' automatically when installed; `texiq
+  --emacs' uses `emacsclient').  The browser and research workflows rely
+  on external tools depending on which features you use:
+
+  • *`ixprobe'*: Chrome or Chromium (Brave, Edge, and Chrome for Testing
+    are also auto-detected).
+  • *`sandwalk' / `swq' (core web fetch & adapters)*: `jq', `pandoc',
+    `curl', and `python3' (`jq' and `pandoc' are installed automatically
+    by the Homebrew formula).
+  • *`sandwalk' / `swq' (optional adapters)*:
+    • *Web search*: Docker (for the default managed local SearXNG
+      service), an external SearXNG endpoint, API keys (`EXA_API_KEY',
+      `TAVILY_API_KEY', `SERPER_API_KEY'), or `ddgr'.
+    • *JS-rendered or authenticated web pages*: `ixprobe' +
+       Chrome/Chromium.
+    • *Rich local documents (PDF, DOCX, XLSX, PPTX)*: `docling' (default
+      extractor), optional `xberg' + `tesseract' (fast extractor),
+      `poppler' (`pdftoppm') and LibreOffice (`soffice') for visual page
+      rendering.
+    • *Local discovery & snapshots*: `ugrep' (`ugrep+'), optional `qmd'
+      (local semantic index), `rg', and `mq'.
+    • *YouTube transcripts*: `yt-dlp'.
+
+
+9.4.2 External Companion Tool: mq
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+
+  [mq] (skill: `mq') is an independent third-party CLI originally built
+  for structure-first Markdown querying, with built-in support for
+  Markdown, HTML, JSON, JSONL, YAML, and office formats
+  (CSV/XLSX/DOCX/PPTX), plus optional PDF querying via external tools
+  (`pdftotext' and Python/PyMuPDF).  It complements `oq' (Org-mode) and
+  `texiq' (GNU Info) for triaging large documentation trees without
+  embeddings or vector databases; install the binary and link its
+  `skills/mq' directory into `~/.emacs.d/ellama/skills/mq' following the
+  upstream repository instructions.
+
+
+[mq] <https://github.com/muqsitnawaz/mq>
 
 
 10 Acknowledgments

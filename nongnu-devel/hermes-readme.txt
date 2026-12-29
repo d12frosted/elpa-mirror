@@ -829,8 +829,15 @@ gateway.
     token from its HTML, Emacs reads the private `webapp/session-token'
     file under the `hermes_home' reported by `/api/status', then
     `HERMES_HOME' and the default `~/.hermes'. If no readable token file
-    is found, an interactive Emacs prompts for the session token and
-    keeps it in memory for this process.
+    is found, an interactive Emacs prompts for the session token, saves
+    it to the endpoint's GPG-encrypted file under
+    `hermes-dashboard-transport-token-store-directory' using Emacs's
+    built-in EPA/EPG support, and keeps it in memory for this
+    process. Later sessions read the stored token instead of prompting
+    again, decrypting it synchronously in a temporary buffer through EPA
+    (so EPA can ask for the key passphrase) and verifying it against the
+    server first (an authenticated `GET /api/profiles'); a rejected
+    token prompts again. Without GnuPG the token stays in memory only.
   • Remote or gated dashboards probe `/api/status'. Auto authentication
     uses valid stored basic credentials first, otherwise native PKCE
     when advertised, and reports missing basic credentials for a
@@ -841,10 +848,12 @@ gateway.
   `127.0.0.1' rather than `localhost' for credential-free
   attach. Explicit token arguments, auth-source entries, and
   `HERMES_DASHBOARD_SESSION_TOKEN' take precedence, in that order.
-  Discovered tokens stay in memory for their dashboard
-  endpoint. Reconnect reads a fresh token after a backend restart; a
-  REST GET rejected with HTTP 401 may retry once. Writes are never
-  replayed automatically. Failed basic/native login never falls back to
+  Discovered tokens stay in memory for their dashboard endpoint; a token
+  entered at the prompt is also saved encrypted to that endpoint's GPG
+  token store file and read from there on later sessions. Reconnect
+  reads a fresh token after a backend restart; a REST GET rejected with
+  HTTP 401 may retry once. Writes are never replayed
+  automatically. Failed basic/native login never falls back to
   discovery.
 
   Supported gated attach paths:

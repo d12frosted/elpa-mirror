@@ -229,7 +229,7 @@
       (:url . "https://elpa.nongnu.org/nongnu/cdlatex.html")
       (:commit . "fac070f0164ac9f5859cb4cccba7d29a65c337f3"))])
  (cider
-  . [(2 1 0 -4 0 20261225 284)
+  . [(2 1 0 -4 0 20261228 286)
      ((emacs (28)) (clojure-mode (5 19)) (compat (30))
       (parseedn (1 2 1)) (queue (0 2)) (spinner (1 7)) (seq (2 22))
       (sesman (0 3 2)) (transient (0 4 1)))
@@ -243,7 +243,7 @@
 		("Artur Malabarba" . "bruce.connor.am@gmail.com")
 		("Hugo Duncan" . "hugo@hugoduncan.org")
 		("Steve Purcell" . "steve@sanityinc.com"))
-      (:commit . "2c69e6146bb38b29868f13f12b57eb86af49b28b"))])
+      (:commit . "8ab753baf91fdcf1e7771d84daefb95ce4d16e1d"))])
  (clojure-mode
   . [(5 24 0 0 20261107 0) ((emacs (27 1)))
      "Major mode for Clojure code" tar
@@ -1079,7 +1079,7 @@
       (:authors ("Thierry Volpiatto" . "thievol@posteo.net"))
       (:commit . "9168170bf690506dbbae9eac6d043a787dedd395"))])
  (hermes
-  . [(0 9 12 0 20261227 0)
+  . [(0 9 13 0 20261228 0)
      ((emacs (29 1)) (keymap-popup (0 4 0)) (websocket (1 15))
       (markdown-mode (2 6)))
      "Emacs frontend for Hermes Agent" tar
@@ -1087,7 +1087,7 @@
       (:keywords "tools" "convenience")
       (:maintainer "Yurii Tovarnov" . "jurystepanovich@gmail.com")
       (:authors ("Thanos Apollo" . "public@thanosapollo.org"))
-      (:commit . "cb8b2b5526eac57b9802aa3c70c6ca19e04e03f3"))])
+      (:commit . "1eec9330c6a643693ad3dbe7576dbb7dfd0f7611"))])
  (hideshowvis
   . [(0 9 0 20260829 1) ((emacs (27 1)))
      "Fringe markers for regions foldable by hideshow.el" tar
@@ -1852,13 +1852,13 @@
       (:keywords "project" "convenience")
       (:commit . "f5fd18aa810c3d3269188cbbd731ddc09006f8f5"))])
  (rust-mode
-  . [(1 0 6 0 20261227 57) ((emacs (25 1)))
+  . [(1 0 6 0 20261228 59) ((emacs (25 1)))
      "A major-mode for editing Rust source code" tar
      ((:url . "https://github.com/rust-lang/rust-mode")
       (:keywords "languages")
       (:maintainer "Mozilla" . "rust-mode@noreply.github.com")
       (:authors ("Mozilla" . "rust-mode@noreply.github.com"))
-      (:commit . "a878ea120c2819d48a2359e2ec19fa68649c7cd2"))])
+      (:commit . "5c74617ef16fb7f01122d696a7073f7a9bbb57eb"))])
  (sapling
   . [(0 3 2 0 20260830 1) ((emacs (26 1)) (transient (0 3 0)))
      "Fast interface for Sapling" tar
@@ -1933,11 +1933,11 @@
       (:authors ("Christopher Wellons" . "wellons@nullprogram.com"))
       (:commit . "f3bf2c85149a316f6f806198ba1f560a04031b87"))])
  (slime
-  . [(2 32 -4 0 20261222 92) ((emacs (24 3)) (macrostep (0 9)))
+  . [(2 32 -4 0 20261228 96) ((emacs (24 3)) (macrostep (0 9)))
      "Superior Lisp Interaction Mode for Emacs" tar
      ((:url . "https://github.com/slime/slime")
       (:keywords "languages" "lisp" "slime")
-      (:commit . "475d28a154aae6d9d2f7d0f04208c5c87b9186ee"))])
+      (:commit . "0c6c8270bf2a5185f7f208b840313ff26b5e2580"))])
  (sly
   . [(1 0 43 0 20261028 155) ((emacs (24 5)))
      "Sylvester the Cat's Common Lisp IDE" tar

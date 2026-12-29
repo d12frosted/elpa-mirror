@@ -88,10 +88,11 @@
 
   Users
         In a CRDT shared buffer (either server or client), `M-x
-        crdt-list-users' to list active users. In the displayed user
-        list, press `RET' on an entry to goto that user's cursor
-        position.  Press `f' to follow that user, and `C-g' or `M-x
-        crdt-stop-follow' to stop following.
+          crdt-list-users' to list active users. In the displayed user
+          list, press `RET' on an entry to goto that user's cursor
+          position.  Press `f' to toggle following that user. `C-g' in
+          the following window or `M-x crdt-stop-follow' stops
+          following.
 
         You can also use `M-x crdt-goto-next-user' and `M-x
         crdt-goto-prev-user' to cycle through users' cursor positions
