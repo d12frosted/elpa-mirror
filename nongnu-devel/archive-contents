@@ -229,7 +229,7 @@
       (:url . "https://elpa.nongnu.org/nongnu/cdlatex.html")
       (:commit . "fac070f0164ac9f5859cb4cccba7d29a65c337f3"))])
  (cider
-  . [(2 1 0 -4 0 20261228 286)
+  . [(2 1 0 -4 0 20261228 287)
      ((emacs (28)) (clojure-mode (5 19)) (compat (30))
       (parseedn (1 2 1)) (queue (0 2)) (spinner (1 7)) (seq (2 22))
       (sesman (0 3 2)) (transient (0 4 1)))
@@ -243,7 +243,7 @@
 		("Artur Malabarba" . "bruce.connor.am@gmail.com")
 		("Hugo Duncan" . "hugo@hugoduncan.org")
 		("Steve Purcell" . "steve@sanityinc.com"))
-      (:commit . "8ab753baf91fdcf1e7771d84daefb95ce4d16e1d"))])
+      (:commit . "14ba24f8a4ba186cc6d3bbe6b45073f6a80ed98e"))])
  (clojure-mode
   . [(5 24 0 0 20261107 0) ((emacs (27 1)))
      "Major mode for Clojure code" tar
@@ -1381,13 +1381,13 @@
        ("Jonas Bernoulli" . "emacs.magit@jonas.bernoulli.dev"))
       (:commit . "746581def259baf8755522d11e5485363d5bb14f"))])
  (markdown-mode
-  . [(2 9 -3 0 20261228 41) ((emacs (28 1)))
+  . [(2 9 -3 0 20261229 49) ((emacs (28 1)))
      "Major mode for Markdown-formatted text" tar
      ((:url . "https://jblevins.org/projects/markdown-mode/")
       (:keywords "markdown" "github flavored markdown" "itex")
       (:maintainer "Jason R. Blevins" . "jblevins@xbeta.org")
       (:authors ("Jason R. Blevins" . "jblevins@xbeta.org"))
-      (:commit . "ca6f8326fe1649283902107d309c3d740290c5b3"))])
+      (:commit . "48bdb64c512d7d37e829b9a883fd91b3ec499727"))])
  (markdown-ts-appear
   . [(0 4 3 0 20261224 1) ((emacs (31 1)))
      "Reveal Markdown source at point" tar
