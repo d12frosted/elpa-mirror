@@ -7,5 +7,5 @@ Provides you easier access to some GitLab functionality regarding to:
 - Pipelines :: list, open, retry, cancel, delete, watch status...
 - Jobs :: list, open, retry, cancel, delete, show logs/traces...
 
-lab.el also provides you `lab--request' function which you can use
+lab.el also provides you `lab-request' function which you can use
 to do GitLab API calls easily.
