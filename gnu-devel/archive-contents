@@ -849,13 +849,13 @@
       (:authors ("Niklas Eklund" . "niklas.eklund@posteo.net"))
       (:commit . "6b64d4d8064cee781e071e825857b442ea96c3d9"))])
  (devdocs
-  . [(0 7 0 20261110 2) ((emacs (28 1)) (compat (30 1)))
+  . [(0 7 0 20261229 7) ((emacs (28 1)) (compat (30 1)))
      "Emacs viewer for DevDocs" tar
      ((:url . "https://github.com/astoff/devdocs.el")
       (:keywords "help")
       (:maintainer "Augusto Stoffel" . "arstoffel@gmail.com")
       (:authors ("Augusto Stoffel" . "arstoffel@gmail.com"))
-      (:commit . "4b4fa0c97f7bddb1348319bf0fe152211465b189"))])
+      (:commit . "6423b8c5eaf9342158574edb406c5dd4c25a8c81"))])
  (devicetree-ts-mode
   . [(0 3 0 20240117 132538) ((emacs (29 1)))
      "Tree-sitter support for DTS" tar
@@ -1167,7 +1167,7 @@
       (:url . "https://elpa.gnu.org/packages/elisp-benchmarks.html")
       (:commit . "583951606e4e19fd53acd8c5691210b9acb524d7"))])
  (ellama
-  . [(1 43 1 0 20261228 1)
+  . [(1 44 0 0 20261229 1)
      ((emacs (28 1)) (llm (0 33 0)) (plz (0 8)) (transient (0 7))
       (compat (29 1)) (yaml (1 2 3)))
      "Tool for interacting with LLMs" tar
@@ -1175,7 +1175,7 @@
       (:keywords "help" "local" "tools")
       (:maintainer "Sergey Kostyaev" . "sskostyaev@gmail.com")
       (:authors ("Sergey Kostyaev" . "sskostyaev@gmail.com"))
-      (:commit . "aff48d81d6eec6acaa6e7f11cdafa0e56a8fb7c3"))])
+      (:commit . "3415ed13bad5f6bbe85f5801a179fa1335d1143c"))])
  (emacs-gc-stats
   . [(1 4 2 0 20231206 152254) ((emacs (25 1)))
      "Collect Emacs GC statistics" tar
@@ -2188,13 +2188,13 @@
       (:authors ("Vitalie Spinu" . "spinuvit@gmail.com"))
       (:commit . "ac3eb053d3b576fcdd192b0ac6ad5090ea3a7079"))])
  (mathjax
-  . [(0 1 0 20261227 3) ((emacs (27 1)))
+  . [(0 1 0 20261229 6) ((emacs (27 1)))
      "Render formulas using MathJax" tar
      ((:url . "https://github.com/astoff/mathjax.el")
       (:keywords "tex" "text" "tools")
       (:maintainer "Augusto Stoffel" . "arstoffel@gmail.com")
       (:authors ("Augusto Stoffel" . "arstoffel@gmail.com"))
-      (:commit . "5547b0abf3266c15eed0c4dcda37c6567b6a8677"))])
+      (:commit . "b895e3f4774ed5bc1fcf9b7fe4bc56ba16f294d0"))])
  (mathsheet
   . [(1 3 0 20250928 180349) ((peg (1 0)) (emacs (28 1)))
      "Generate dynamic math worksheets" tar
@@ -2515,13 +2515,13 @@
       (:authors ("Omar Antolín Camarena" . "omar@matem.unam.mx"))
       (:commit . "d177e267f07817a6cb590a81b4ff4e2fca0ce76a"))])
  (org
-  . [(10 0 -1 0 20261228 1385) ((emacs (28 2)) (compat (31)))
+  . [(10 0 -1 0 20261229 1389) ((emacs (28 2)) (compat (31)))
      "Outline-based notes management and organizer" tar
      ((:url . "https://orgmode.org")
       (:keywords "outlines" "hypermedia" "calendar" "text")
       (:maintainer "Ihor Radchenko" . "yantar92@posteo.net")
       (:authors ("Carsten Dominik" . "carsten.dominik@gmail.com"))
-      (:commit . "6b65e9649149ba4e893a94153ee71a6d83f8ddde"))])
+      (:commit . "fe5791b9ee7bf926cbd034acf25f22a011407b1c"))])
  (org-agenda-notify
   . [(1 1 3 0 20261223 2) ((emacs (27 1)))
      "Get desktop notifications for Org agenda events" tar

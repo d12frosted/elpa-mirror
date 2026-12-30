@@ -49,6 +49,11 @@ package-install RET devdocs'.
   hyperlinks are opened in the same viewing buffer, and external links
   are opened as `browse-url' normally would.
 
+  Anywhere in Emacs, URLs of the form <https://devdocs.io/DOC/PATH> will
+  open in the `*devdocs*' buffer as long as `DOC' is already installed.
+  You can use `w' (`devdocs-copy-url') to easily insert such links in
+  your notes.
+
 
 2 Managing documents
 ════════════════════

@@ -829,8 +829,11 @@ gateway.
     token from its HTML, Emacs reads the private `webapp/session-token'
     file under the `hermes_home' reported by `/api/status', then
     `HERMES_HOME' and the default `~/.hermes'. If no readable token file
-    is found, an interactive Emacs prompts for the session token, saves
-    it to the endpoint's GPG-encrypted file under
+    is found, an interactive Emacs prompts for the session token,
+    validates the answer against the dashboard before saving it (a
+    syntactically invalid or server-rejected answer is reported and
+    prompted again), saves the accepted token to the endpoint's
+    GPG-encrypted file under
     `hermes-dashboard-transport-token-store-directory' using Emacs's
     built-in EPA/EPG support, and keeps it in memory for this
     process. Later sessions read the stored token instead of prompting

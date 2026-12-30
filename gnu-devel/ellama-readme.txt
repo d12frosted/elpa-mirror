@@ -777,9 +777,10 @@ Assistant".  <file:imgs/reasoning-models.gif>
   • `ellama-tools-allow-all': Allow `ellama' using all the tools without
     user confirmation. Dangerous. Use at your own risk.
   • `ellama-tools-confirm-timeout': Optional timeout in seconds for tool
-    confirmation prompts. When set to a positive number, unanswered
-    prompts fall back to denying the call instead of blocking the
-    session indefinitely.
+    and DLP confirmation prompts. When set to a positive number,
+    unanswered tool and input DLP prompts fall back to denying the call,
+    and unanswered output or outbound prompt DLP warnings fall back to
+    `redact', instead of blocking the session indefinitely.
   • `ellama-tools-mandatory-confirm-default-timeout': Default timeout in
     seconds (default 30) for mandatory user confirmation prompts that
     cannot be bypassed by `ellama-tools-allow-all' and default to deny
@@ -1549,7 +1550,7 @@ Assistant".  <file:imgs/reasoning-models.gif>
   • `ellama-tools-dlp-output-default-action': Default action for output
     findings in `enforce' mode (`allow', `warn', `block', `redact').
   • `ellama-tools-dlp-output-warn-behavior': Handling for output `warn'
-    verdicts (`allow', `confirm', or `block').
+    verdicts (`allow', `confirm', `redact', or `block').
   • `ellama-tools-dlp-safe-read-file-regexps': Canonical file-name
     regexps whose file-reading outputs skip output DLP scans. This is
     for trusted source files that should not prompt on every agent

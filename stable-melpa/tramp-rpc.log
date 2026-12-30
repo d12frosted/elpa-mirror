@@ -2,10 +2,10 @@
  • Building package tramp-rpc
 From https://github.com/ArthurHeymans/emacs-tramp-rpc
 Updating /mnt/store/melpa/working/tramp-rpc/
-Checking out f930b4cb8595c6835afbf8d96cab611450491020
+Checking out 628ab1c0b70e1ac4fefe1313ec65aeedf3a1bef5
 Copying files (->) and directories (=>)
   from /mnt/store/melpa/working/tramp-rpc/
-  to /tmp/tramp-rpc-1xiNgw/tramp-rpc-20261227.757/
+  to /tmp/tramp-rpc-5SYOrZ/tramp-rpc-20261229.2112/
   ! lisp/tramp-rpc-advice.el -> tramp-rpc-advice.el
   ! lisp/tramp-rpc-cache.el -> tramp-rpc-cache.el
   ! lisp/tramp-rpc-connection.el -> tramp-rpc-connection.el
@@ -23,54 +23,54 @@ Copying files (->) and directories (=>)
     Cargo.lock -> Cargo.lock
     server => server
     .cargo => .cargo
-Created tramp-rpc-20261227.757.tar containing:
-  tramp-rpc-20261227.757/
-  tramp-rpc-20261227.757/.cargo/
-  tramp-rpc-20261227.757/.cargo/config.toml
-  tramp-rpc-20261227.757/Cargo.lock
-  tramp-rpc-20261227.757/Cargo.toml
-  tramp-rpc-20261227.757/server/
-  tramp-rpc-20261227.757/server/Cargo.toml
-  tramp-rpc-20261227.757/server/src/
-  tramp-rpc-20261227.757/server/src/access.rs
-  tramp-rpc-20261227.757/server/src/daemon.rs
-  tramp-rpc-20261227.757/server/src/docgen.rs
-  tramp-rpc-20261227.757/server/src/handlers/
-  tramp-rpc-20261227.757/server/src/handlers/commands.rs
-  tramp-rpc-20261227.757/server/src/handlers/dir.rs
-  tramp-rpc-20261227.757/server/src/handlers/file.rs
-  tramp-rpc-20261227.757/server/src/handlers/io.rs
-  tramp-rpc-20261227.757/server/src/handlers/mod.rs
-  tramp-rpc-20261227.757/server/src/handlers/process/
-  tramp-rpc-20261227.757/server/src/handlers/process/mod.rs
-  tramp-rpc-20261227.757/server/src/handlers/process/persist.rs
-  tramp-rpc-20261227.757/server/src/handlers/process/pipe.rs
-  tramp-rpc-20261227.757/server/src/handlers/process/pty.rs
-  tramp-rpc-20261227.757/server/src/handlers/process/push.rs
-  tramp-rpc-20261227.757/server/src/handlers/process/termination.rs
-  tramp-rpc-20261227.757/server/src/handlers/process/tests.rs
-  tramp-rpc-20261227.757/server/src/handlers/system.rs
-  tramp-rpc-20261227.757/server/src/main.rs
-  tramp-rpc-20261227.757/server/src/output.rs
-  tramp-rpc-20261227.757/server/src/protocol.rs
-  tramp-rpc-20261227.757/server/src/tests.rs
-  tramp-rpc-20261227.757/server/src/watcher/
-  tramp-rpc-20261227.757/server/src/watcher/mod.rs
-  tramp-rpc-20261227.757/server/src/watcher/tests.rs
-  tramp-rpc-20261227.757/server/tests/
-  tramp-rpc-20261227.757/server/tests/daemon.rs
-  tramp-rpc-20261227.757/tramp-rpc-advice.el
-  tramp-rpc-20261227.757/tramp-rpc-cache.el
-  tramp-rpc-20261227.757/tramp-rpc-connection.el
-  tramp-rpc-20261227.757/tramp-rpc-deploy.el
-  tramp-rpc-20261227.757/tramp-rpc-environment.el
-  tramp-rpc-20261227.757/tramp-rpc-hops.el
-  tramp-rpc-20261227.757/tramp-rpc-magit.el
-  tramp-rpc-20261227.757/tramp-rpc-majutsu.el
-  tramp-rpc-20261227.757/tramp-rpc-notify.el
-  tramp-rpc-20261227.757/tramp-rpc-pkg.el
-  tramp-rpc-20261227.757/tramp-rpc-process.el
-  tramp-rpc-20261227.757/tramp-rpc-protocol.el
-  tramp-rpc-20261227.757/tramp-rpc-transport.el
-  tramp-rpc-20261227.757/tramp-rpc.el
-Built tramp-rpc in 5.093s, finished at 2026-12-29T18:54:20+0000
+Created tramp-rpc-20261229.2112.tar containing:
+  tramp-rpc-20261229.2112/
+  tramp-rpc-20261229.2112/.cargo/
+  tramp-rpc-20261229.2112/.cargo/config.toml
+  tramp-rpc-20261229.2112/Cargo.lock
+  tramp-rpc-20261229.2112/Cargo.toml
+  tramp-rpc-20261229.2112/server/
+  tramp-rpc-20261229.2112/server/Cargo.toml
+  tramp-rpc-20261229.2112/server/src/
+  tramp-rpc-20261229.2112/server/src/access.rs
+  tramp-rpc-20261229.2112/server/src/daemon.rs
+  tramp-rpc-20261229.2112/server/src/docgen.rs
+  tramp-rpc-20261229.2112/server/src/handlers/
+  tramp-rpc-20261229.2112/server/src/handlers/commands.rs
+  tramp-rpc-20261229.2112/server/src/handlers/dir.rs
+  tramp-rpc-20261229.2112/server/src/handlers/file.rs
+  tramp-rpc-20261229.2112/server/src/handlers/io.rs
+  tramp-rpc-20261229.2112/server/src/handlers/mod.rs
+  tramp-rpc-20261229.2112/server/src/handlers/process/
+  tramp-rpc-20261229.2112/server/src/handlers/process/mod.rs
+  tramp-rpc-20261229.2112/server/src/handlers/process/persist.rs
+  tramp-rpc-20261229.2112/server/src/handlers/process/pipe.rs
+  tramp-rpc-20261229.2112/server/src/handlers/process/pty.rs
+  tramp-rpc-20261229.2112/server/src/handlers/process/push.rs
+  tramp-rpc-20261229.2112/server/src/handlers/process/termination.rs
+  tramp-rpc-20261229.2112/server/src/handlers/process/tests.rs
+  tramp-rpc-20261229.2112/server/src/handlers/system.rs
+  tramp-rpc-20261229.2112/server/src/main.rs
+  tramp-rpc-20261229.2112/server/src/output.rs
+  tramp-rpc-20261229.2112/server/src/protocol.rs
+  tramp-rpc-20261229.2112/server/src/tests.rs
+  tramp-rpc-20261229.2112/server/src/watcher/
+  tramp-rpc-20261229.2112/server/src/watcher/mod.rs
+  tramp-rpc-20261229.2112/server/src/watcher/tests.rs
+  tramp-rpc-20261229.2112/server/tests/
+  tramp-rpc-20261229.2112/server/tests/daemon.rs
+  tramp-rpc-20261229.2112/tramp-rpc-advice.el
+  tramp-rpc-20261229.2112/tramp-rpc-cache.el
+  tramp-rpc-20261229.2112/tramp-rpc-connection.el
+  tramp-rpc-20261229.2112/tramp-rpc-deploy.el
+  tramp-rpc-20261229.2112/tramp-rpc-environment.el
+  tramp-rpc-20261229.2112/tramp-rpc-hops.el
+  tramp-rpc-20261229.2112/tramp-rpc-magit.el
+  tramp-rpc-20261229.2112/tramp-rpc-majutsu.el
+  tramp-rpc-20261229.2112/tramp-rpc-notify.el
+  tramp-rpc-20261229.2112/tramp-rpc-pkg.el
+  tramp-rpc-20261229.2112/tramp-rpc-process.el
+  tramp-rpc-20261229.2112/tramp-rpc-protocol.el
+  tramp-rpc-20261229.2112/tramp-rpc-transport.el
+  tramp-rpc-20261229.2112/tramp-rpc.el
+Built tramp-rpc in 7.979s, finished at 2026-12-29T23:47:32+0000
