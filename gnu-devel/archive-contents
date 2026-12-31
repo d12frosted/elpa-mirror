@@ -90,13 +90,13 @@
       (:authors ("Artur Malabarba" . "emacs@endlessparentheses.com"))
       (:commit . "a437a45868f94b77362c6b913c5ee8e67b273c42"))])
  (agitate
-  . [(0 0 20261016 53) ((emacs (28 1)))
+  . [(0 0 20261230 55) ((emacs (28 1)))
      "Extras for diff-mode, vc-git, log-edit, log-view" tar
      ((:url . "https://github.com/protesilaos/agitate")
       (:keywords "convenience" "version control" "git")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "13a109a2617043863d2b79a00c456b4045490984"))])
+      (:commit . "5b6a291a9564d41baf646af07ebe4d0b55bbfa20"))])
  (ahungry-theme
   . [(1 10 0 0 20211231 115425) ((emacs (24)))
      "Ahungry color theme for Emacs.  Make sure to (load-theme 'ahungry)."
@@ -125,13 +125,13 @@
       (:url . "https://elpa.gnu.org/packages/all.html")
       (:commit . "55aa1ac8853d81040aec0b3a2bd43200923146fd"))])
  (altcaps
-  . [(1 3 0 0 20261016 8) ((emacs (27 1)))
+  . [(1 3 0 0 20261230 10) ((emacs (27 1)))
      "Apply alternating letter casing to convey sarcasm or mockery"
      tar
      ((:url . "https://github.com/protesilaos/altcaps")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "d5771830e4f02190218fbe90a3a1c80f4e227d70"))])
+      (:commit . "ff56ab96f41d7c3c892fc0d8f0a37a5f7b399649"))])
  (ampc
   . [(0 2 0 20240220 181558) ((emacs (24 3)))
      "Asynchronous Music Player Controller" tar
@@ -266,12 +266,12 @@
       (:authors ("Artur Malabarba" . "emacs@endlessparentheses.com"))
       (:commit . "85261a928ae0ec3b41e639f05291ffd6bf7c231c"))])
  (beframe
-  . [(1 6 1 0 20261216 0) ((emacs (28 1))) "Isolate buffers per frame"
+  . [(1 6 1 0 20261230 2) ((emacs (28 1))) "Isolate buffers per frame"
      tar
      ((:url . "https://github.com/protesilaos/beframe")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "d8b55047377b8ee1787fbcac90091aa11b7ae4ff"))])
+      (:commit . "fca31356c31cad4ff910e728588b7d6154e8469e"))])
  (bicep-ts-mode
   . [(0 1 4 0 20261022 89) nil "tree-sitter support for Bicep" tar
      ((:url . "https://github.com/josteink/bicep-ts-mode")
@@ -576,13 +576,13 @@
       (:maintainer "Daniel Mendler" . "mail@daniel-mendler.de")
       (:commit . "a64569f377b8bc0f62e1d2ae0f3ee48ba4a7cc1c"))])
  (consult-denote
-  . [(0 5 2 0 20261220 0)
+  . [(0 5 2 0 20261230 2)
      ((emacs (28 1)) (denote (4 0 0)) (consult (2 2)))
      "Use Consult in tandem with Denote" tar
      ((:url . "https://github.com/protesilaos/consult-denote")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "11760b089a488c2003e66e912ea620d48ec4b4ec"))])
+      (:commit . "3f5186fba3a9491b517e04a06e904d7b702312c9"))])
  (consult-hoogle
   . [(0 8 1 0 20261108 0) ((emacs (28 1)) (consult (2 0)))
      "Hoogle frontend using consult" tar
@@ -699,13 +699,13 @@
       (:url . "https://elpa.gnu.org/packages/cursor-undo.html")
       (:commit . "e82084c3d491ff7199e14cc8da69c250b9bda492"))])
  (cursory
-  . [(1 2 0 0 20261016 5) ((emacs (29 1)))
+  . [(1 2 0 0 20261230 7) ((emacs (29 1)))
      "Manage cursor styles using presets" tar
      ((:url . "https://github.com/protesilaos/cursory")
       (:keywords "convenience" "cursor")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "3f381309f461920ce931085045d456db63b13949"))])
+      (:commit . "f04223daf98feb489f2306c1e6da2de9a2dc39db"))])
  (cus-abbrev
   . [(0 1 0 20250307 190425) ((emacs (29 1)))
      "Easy Customization interface for Abbrevs" tar
@@ -768,12 +768,12 @@
       (:authors ("Phil Sainty" . "psainty@orcon.net.nz"))
       (:commit . "5a0cd5ccb650d7bba1c1ea02cf67b71d7cfa6e9a"))])
  (denote
-  . [(4 3 1 0 20261224 14) ((emacs (28 1)))
+  . [(4 3 1 0 20261230 16) ((emacs (28 1)))
      "Simple notes with an efficient file-naming scheme" tar
      ((:url . "https://github.com/protesilaos/denote")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "3b37d79622103a9ba9be1d4e65470bde29a87d2b"))])
+      (:commit . "78c6480a2c4f2626c94d0713a325d3bd02938016"))])
  (denote-data
   . [(0 1 3 0 20261217 0) ((emacs (28 1)) (denote (4 3 0)))
      "In-memory cache for Denote" tar
@@ -782,19 +782,19 @@
       (:authors ("Protesilaos" . "info@protesilaos.com"))
       (:commit . "f601d9bd188289d2762838ab7f5926fadd18b7f0"))])
  (denote-journal
-  . [(0 3 0 0 20261113 4) ((emacs (28 1)) (denote (4 0 0)))
+  . [(0 3 0 0 20261230 6) ((emacs (28 1)) (denote (4 0 0)))
      "Convenience functions for daily journaling with Denote" tar
      ((:url . "https://github.com/protesilaos/denote-journal")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "8dbf832d4e787a9ad01c8f6a953824d5607180b1"))])
+      (:commit . "6d321dfc8e74d867766fe87376ef4594b50a336d"))])
  (denote-markdown
-  . [(0 3 0 0 20261016 3) ((emacs (28 1)) (denote (4 0 0)))
+  . [(0 3 0 0 20261230 5) ((emacs (28 1)) (denote (4 0 0)))
      "Extensions that better integrate Denote with Markdown" tar
      ((:url . "https://github.com/protesilaos/denote-markdown")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "872a2e157f293171d1ef78f577b3cf1dae6e7b13"))])
+      (:commit . "c36858e43c77de481a5362f6fe2a036c473d88be"))])
  (denote-menu
   . [(1 4 0 0 20250829 94810) ((emacs (28 1)) (denote (3 0 0)))
      "View denote files in a tabulated list." tar
@@ -803,12 +803,12 @@
       (:authors ("Mohamed Suliman" . "sulimanm@tcd.ie"))
       (:commit . "9bf3bed5e0f59621a98169bbbd4b359d3a039b22"))])
  (denote-org
-  . [(0 3 1 0 20261203 0) ((emacs (28 1)) (denote (4 0 0)))
+  . [(0 3 1 0 20261230 2) ((emacs (28 1)) (denote (4 0 0)))
      "Denote extensions for Org mode" tar
      ((:url . "https://github.com/protesilaos/denote-org")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "a2e41458a014ebeefa19b197801ab7792b2ae05a"))])
+      (:commit . "4fa8d30e24267e18d2dae56aaa43e95de95fd880"))])
  (denote-review
   . [(1 0 7 0 20260409 90040) ((emacs (28 1)) (denote (4 1 3)))
      "implements review process for denote notes" tar
@@ -826,19 +826,19 @@
       (:authors ("Lucas Quintana" . "lmq10@protonmail.com"))
       (:commit . "7ae1f43470fc375c8add5f8c78f8e7d1d7c2da42"))])
  (denote-sequence
-  . [(0 4 0 0 20261212 1) ((emacs (28 1)) (denote (4 0 0)))
+  . [(0 4 0 0 20261230 3) ((emacs (28 1)) (denote (4 0 0)))
      "Sequence notes or Folgezettel with Denote" tar
      ((:url . "https://github.com/protesilaos/denote-sequence")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "cda247bf2c60103c88e9d76afb8e20d2a967a307"))])
+      (:commit . "968439e7890d2423d3fc6b1fef577955494a0c66"))])
  (denote-silo
-  . [(0 3 2 0 20261016 5) ((emacs (28 1)) (denote (4 0 0)))
+  . [(0 3 2 0 20261230 7) ((emacs (28 1)) (denote (4 0 0)))
      "Convenience functions for using Denote in multiple silos" tar
      ((:url . "https://github.com/protesilaos/denote-silo")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "f6a0eb0ceb661ff222612f0d1fe065ee567ee402"))])
+      (:commit . "e09316f5082db106730395c0ca6f88c534ebc879"))])
  (detached
   . [(0 10 1 0 20221129 143049) ((emacs (27 1)))
      "A package to launch, and manage, detached processes" tar
@@ -932,13 +932,13 @@
       (:authors ("Clemens Radermacher" . "clemera@posteo.net"))
       (:commit . "91d57e3a4c5104c66a3abc18e281ee55e8979176"))])
  (dired-preview
-  . [(0 7 0 0 20261016 3) ((emacs (28 1)))
+  . [(0 7 0 0 20261230 5) ((emacs (28 1)))
      "Automatically preview files in Dired" tar
      ((:url . "https://github.com/protesilaos/dired-preview")
       (:keywords "files" "convenience")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "e10e648299da82f6da46918a79506a8f0c3cc124"))])
+      (:commit . "ea80da017cf77532249be5c2378fb746a903d504"))])
  (dired-sidebar
   . [(2 0 1 0 20260806 3) ((emacs (29 1)) (compat (30 0 0 0)))
      "Tree browser leveraging dired" tar
@@ -1018,13 +1018,13 @@
       (:url . "https://elpa.gnu.org/packages/docbook.html")
       (:commit . "9b7c2dbae38b523442f7c1155bc4e3db16a0c49f"))])
  (doric-themes
-  . [(1 4 0 0 20261229 9) ((emacs (28 1)) (modus-themes (5 0 0)))
+  . [(1 4 0 0 20261230 11) ((emacs (28 1)) (modus-themes (5 0 0)))
      "Highly legible minimalist themes with precise typography" tar
      ((:url . "https://github.com/protesilaos/doric-themes")
       (:keywords "faces" "theme" "accessibility")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "2bd228401a0499affe8b8224219bb4238f14277f"))])
+      (:commit . "84f11cfe89d863938bd0629f1b1fb112a3068d94"))])
  (drepl
   . [(0 4 0 20260715 8) ((emacs (29 1)) (comint-mime (0 7)))
      "REPL protocol for the dumb terminal" tar
@@ -1099,13 +1099,13 @@
       (:authors ("Eduardo Ochs" . "eduardoochs@gmail.com"))
       (:commit . "99f4aaac913afa786e5aee20713662bb55e5f9f8"))])
  (ef-themes
-  . [(2 3 0 0 20261118 0) ((emacs (28 1)) (modus-themes (5 0 0)))
+  . [(2 3 0 0 20261230 2) ((emacs (28 1)) (modus-themes (5 0 0)))
      "Colorful and legible themes" tar
      ((:url . "https://github.com/protesilaos/ef-themes")
       (:keywords "faces" "theme" "accessibility")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "0682217085244de7b3e8aba81496abe4b70a61bd"))])
+      (:commit . "018e5bd51c8b934e945c43cc1915d27d50a32820"))])
  (eglot
   . [(1 27 0 20261212 1)
      ((emacs (26 3)) (eldoc (1 16 0)) (external-completion (0 1))
@@ -1437,12 +1437,12 @@
       (:authors ("Manuel Uberti" . "manuel.uberti@mailbox.org"))
       (:commit . "45726057e5df8907a76f0d43e72c479d4ff8ecfd"))])
  (fontaine
-  . [(3 1 0 0 20261224 2) ((emacs (29 1)))
+  . [(3 1 0 0 20261230 4) ((emacs (29 1)))
      "Set font configurations using presets" tar
      ((:url . "https://github.com/protesilaos/fontaine")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "a0ac0695ca9195219cc6232397d7ea034e6484b0"))])
+      (:commit . "2d72729e09a83972b8731f48cd2417b62707881f"))])
  (forgejo
   . [(0 2 3 0 20260715 17) ((emacs (29 1)) (keymap-popup (0 2 1)))
      "Emacs Forgejo Front-end" tar
@@ -2007,13 +2007,13 @@
       (:authors ("Enrico Flor" . "enrico@eflor.net"))
       (:commit . "7e30b492ec594e641727fb31d07291e767d0897a"))])
  (leaf
-  . [(4 6 0 0 20261225 1) ((emacs (24 1)))
+  . [(4 6 0 0 20261230 5) ((emacs (24 1)))
      "Simplify your init.el configuration, extended use-package" tar
      ((:url . "https://github.com/conao3/leaf.el")
       (:keywords "lisp" "settings")
       (:maintainer "Naoya Yamashita" . "conao3@gmail.com")
       (:authors ("Naoya Yamashita" . "conao3@gmail.com"))
-      (:commit . "23eaa32a8cba7e77679d5162ae3d40fd1bf7f19f"))])
+      (:commit . "f3938990b92827147d97ee8c465ac1ddbde27cd7"))])
  (lentic
   . [(0 12 0 20240303 95600)
      ((emacs (25)) (m-buffer (0 13)) (dash (2 5 0)))
@@ -2044,13 +2044,13 @@
       (:url . "https://elpa.gnu.org/packages/lex.html")
       (:commit . "ccbfa1da2d773e07c9f1e0451b70b23f721fa7d5"))])
  (lin
-  . [(2 0 0 0 20261016 9) ((emacs (27 1)))
+  . [(2 0 0 0 20261230 11) ((emacs (27 1)))
      "Make `hl-line-mode' more suitable for selection interfaces" tar
      ((:url . "https://github.com/protesilaos/lin")
       (:keywords "convenience" "faces" "theme")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "60d337a00be4e2e04dd4e181bc5d5e01ebc59324"))])
+      (:commit . "205aa853592ddea5d6496203e4543ca926293519"))])
  (lisp-ts-mode
   . [(0 4 0 0 20261107 10)
      ((emacs (30 2)) (cond-star (1 0)) (compat (31)))
@@ -2127,14 +2127,14 @@
        ("Alexey Veretennikov" . "alexey.veretennikov@gmail.com"))
       (:commit . "f47c53a24a9d262898517c71284337821dad7ea9"))])
  (logos
-  . [(1 2 0 0 20261016 9) ((emacs (27 1)))
+  . [(1 2 0 0 20261230 11) ((emacs (27 1)))
      "Simple focus mode and extras" tar
      ((:url . "https://github.com/protesilaos/logos")
       (:keywords "convenience" "focus" "writing" "presentation"
 		 "narrowing")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "6925193b4992093883d999b22bf73f9d40be7fa2"))])
+      (:commit . "90a31ef759da510257f7f428e75fe622a44ef92c"))])
  (luwak
   . [(1 0 0 0 20221125 50733) ((emacs (28)))
      "Web browser based on lynx -dump." tar
@@ -2204,7 +2204,7 @@
       (:authors ("Ian Martins" . "ianxm@jhu.edu"))
       (:commit . "da128406fca3eeb66358d479082cd78f2fdeabb4"))])
  (matlab-mode
-  . [(8 2 3 0 20261204 0) ((emacs (27 2)))
+  . [(8 2 3 0 20261230 1) ((emacs (27 2)))
      "Major mode for MATLAB(R) dot-m files" tar
      ((:url . "https://github.com/mathworks/Emacs-MATLAB-Mode")
       (:keywords "matlab(r)")
@@ -2213,7 +2213,7 @@
 		   ("John Ciolfi" . "john.ciolfi.32@gmail.com"))
       (:authors ("Matt Wette" . "mwette@alumni.caltech.edu")
 		("Eric M. Ludlam" . "eludlam@mathworks.com"))
-      (:commit . "65bf66f9b680e039557fbccc2b14f5e99d86325d"))])
+      (:commit . "964700da96dc80f2331c0f8f4648ee125007622d"))])
  (mct
   . [(1 1 1 0 20261016 3) ((emacs (29 4)))
      "Minibuffer Confines Transcended" tar
@@ -2306,13 +2306,13 @@
       (:maintainer "Nicolas P. Rougier" . "Nicolas.Rougier@inria.fr")
       (:commit . "dc0bd20750f34340448ba1c7be4ed2b62af0f78c"))])
  (modus-themes
-  . [(5 3 0 0 20261230 87) ((emacs (28 1)))
+  . [(5 3 0 0 20261230 89) ((emacs (28 1)))
      "Elegant, highly legible and customizable themes" tar
      ((:url . "https://github.com/protesilaos/modus-themes")
       (:keywords "faces" "theme" "accessibility")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "7cbbc4ed0dd53a0756dcc069a26d5cbef4796900"))])
+      (:commit . "f7b9bf7f67f6907503a454ff7aabc63da51e2007"))])
  (modus-vague
   . [(0 2 4 0 20261110 2) ((emacs (30 1)) (modus-themes (5 3 0)))
      "Emacs port of the popular vague theme" tar
@@ -2435,13 +2435,13 @@
       (:authors ("John Heidemann" . "johnh@isi.edu"))
       (:commit . "2a25d79f7e5d9ab7298ba40e11e78d1f2ded06d2"))])
  (notmuch-indicator
-  . [(1 3 0 0 20261016 4) ((emacs (27 1)))
+  . [(1 3 0 0 20261230 6) ((emacs (27 1)))
      "Display mode line indicator with notmuch-count(1) output" tar
      ((:url . "https://github.com/protesilaos/notmuch-indicator")
       (:keywords "convenience" "mail")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "216fd7ea2f65e3b6bab671499322e5c5cb40fe56"))])
+      (:commit . "6693d33297824657a94d2a4dfa6e933128614e5e"))])
  (ntlm
   . [(2 1 0 0 20260101 125434) ((emacs (27 1)))
      "NTLM (NT LanManager) authentication support" tar
@@ -2515,13 +2515,13 @@
       (:authors ("Omar Antolín Camarena" . "omar@matem.unam.mx"))
       (:commit . "d177e267f07817a6cb590a81b4ff4e2fca0ce76a"))])
  (org
-  . [(10 0 -1 0 20261229 1389) ((emacs (28 2)) (compat (31)))
+  . [(10 0 -1 0 20261230 1393) ((emacs (28 2)) (compat (31)))
      "Outline-based notes management and organizer" tar
      ((:url . "https://orgmode.org")
       (:keywords "outlines" "hypermedia" "calendar" "text")
       (:maintainer "Ihor Radchenko" . "yantar92@posteo.net")
       (:authors ("Carsten Dominik" . "carsten.dominik@gmail.com"))
-      (:commit . "fe5791b9ee7bf926cbd034acf25f22a011407b1c"))])
+      (:commit . "22c37e0161bd761e37ae5aca5ce76f4d12421516"))])
  (org-agenda-notify
   . [(1 1 3 0 20261223 2) ((emacs (27 1)))
      "Get desktop notifications for Org agenda events" tar
@@ -2893,13 +2893,13 @@
       (:url . "https://elpa.gnu.org/packages/pspp-mode.html")
       (:commit . "faf56c519049f0fbce3ab0a57e90702dd9f82da4"))])
  (pulsar
-  . [(1 4 1 0 20261016 8) ((emacs (28 1)))
+  . [(1 4 1 0 20261230 10) ((emacs (28 1)))
      "Pulse highlight on demand or after select functions" tar
      ((:url . "https://github.com/protesilaos/pulsar")
       (:keywords "convenience" "pulse" "highlight")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "83d53271a0ec2728ef36b45704d47bafd170e814"))])
+      (:commit . "4756d7137fc194ae9eff844d05f9b6d9c5fbc058"))])
  (pyim
   . [(5 3 6 0 20261113 4) ((emacs (27 1)) (async (1 6)) (xr (1 13)))
      "A Chinese input method support quanpin, shuangpin, wubi, cangjie and rime."
@@ -3261,13 +3261,13 @@
       (:authors ("Alex Kost" . "alezost@gmail.com"))
       (:commit . "52f4d32080cca50da0f88b2141d597827c7341cf"))])
  (show-font
-  . [(1 0 0 0 20261016 3) ((emacs (29 1)))
+  . [(1 0 0 0 20261230 5) ((emacs (29 1)))
      "Show font features in a buffer" tar
      ((:url . "https://github.com/protesilaos/show-font")
       (:keywords "convenience" "writing" "font")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "011f7cf929e717ee42fea885f0a24efe0158e978"))])
+      (:commit . "6c381e17610e9c09210624591b546d460bc94431"))])
  (sisu-mode
   . [(7 1 8 0 20221221 82114) nil "Major mode for SiSU markup text"
      tar
@@ -3370,13 +3370,13 @@
       (:authors ("Artur Malabarba" . "emacs@endlessparentheses.com"))
       (:commit . "04186129f2dccf48e288639b78adeb9c0e94be54"))])
  (spacious-padding
-  . [(0 9 2 0 20261228 0) ((emacs (28 1)))
+  . [(0 9 2 0 20261230 2) ((emacs (28 1)))
      "Increase the padding/spacing of frames and windows" tar
      ((:url . "https://github.com/protesilaos/spacious-padding")
       (:keywords "convenience" "focus" "writing" "presentation")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "145843073a8a8961521b4a8dfc14649460ef78f4"))])
+      (:commit . "91281bb9c35a534c7f7789b0ddf576beafdd2aaf"))])
  (speedrect
   . [(0 7 0 20241220 133155) ((emacs (29 1)) (compat (30)))
      "Fast modal rectangle commands" tar
@@ -3439,13 +3439,13 @@
       (:authors ("Christian Johansson" . "christian@cvj.se"))
       (:commit . "d33b081828c9a13730ff2af8dc548ad6eeeea61f"))])
  (standard-themes
-  . [(3 0 2 0 20261016 33) ((emacs (28 1)) (modus-themes (5 0 0)))
+  . [(3 0 2 0 20261230 35) ((emacs (28 1)) (modus-themes (5 0 0)))
      "Like the default theme but more consistent" tar
      ((:url . "https://github.com/protesilaos/standard-themes")
       (:keywords "faces" "theme" "accessibility")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "f2ba99f2c2f807521c4bde1e1259149f6992323f"))])
+      (:commit . "b807398595511f74840245aa93765b3714769587"))])
  (stream
   . [(2 4 0 0 20250102 122330) ((emacs (25)))
      "Implementation of streams" tar
@@ -3455,12 +3455,12 @@
       (:url . "https://elpa.gnu.org/packages/stream.html")
       (:commit . "b9b3ad5c38063703cfa5a06522031e631c49b7e3"))])
  (substitute
-  . [(0 6 1 0 20261016 4) ((emacs (27 1)))
+  . [(0 6 1 0 20261230 6) ((emacs (27 1)))
      "Efficiently replace targets in the buffer or context" tar
      ((:url . "https://github.com/protesilaos/substitute")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "ae6ff81e7448c32f0bedde8db5b4a3e03b6d4226"))])
+      (:commit . "6f63432b2fc054ee372434594da22839be221273"))])
  (svg
   . [(1 1 0 20260101 125434) ((emacs (25)))
      "SVG image creation functions" tar
@@ -3511,12 +3511,12 @@
       (:authors ("Tassilo Horn" . "tsdh@gnu.org"))
       (:commit . "3ac4e522231a052e9beaa2d25478090d1215c7ae"))])
  (sxhkdrc-mode
-  . [(1 2 0 0 20261016 20) ((emacs (27 1)))
+  . [(1 2 0 0 20261230 22) ((emacs (27 1)))
      "Major mode for sxhkdrc files (Simple X Hot Key Daemon)" tar
      ((:url . "https://github.com/protesilaos/sxhkdrc-mode")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "74d26669c02d332a643cc03b51af841b8a2b1589"))])
+      (:commit . "c52905c818e13a70c01e43901605f487ebe9946b"))])
  (system-packages
   . [(1 1 2 0 20251213 72223) ((emacs (24 3)))
      "functions to manage system packages" tar
@@ -3648,7 +3648,7 @@
       (:authors ("Oleh Krehel" . "ohwoeowho@gmail.com"))
       (:commit . "c107480fca7e42737c51b2afaa33ac31e92a7290"))])
  (tmr
-  . [(1 4 0 0 20261211 4) ((emacs (29 1)))
+  . [(1 4 0 0 20261230 6) ((emacs (29 1)))
      "Set timers using a convenient notation" tar
      ((:url . "https://github.com/protesilaos/tmr")
       (:keywords "convenience" "timer")
@@ -3657,7 +3657,7 @@
 		("Damien Cassou" . "damien@cassou.me")
 		("Daniel Mendler" . "mail@daniel-mendler.de")
 		("Steven Allen" . "steven@stebalien.com"))
-      (:commit . "b54ce6966470dd374bcf68ddc21c5f12b075b8a6"))])
+      (:commit . "3e10d33cc7408bbf7800ddd6ac3dc0c8f63d967e"))])
  (tomelr
   . [(0 4 3 0 20220511 213722)
      ((emacs (26 3)) (map (3 2 1)) (seq (2 23)))

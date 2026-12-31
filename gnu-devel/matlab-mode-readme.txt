@@ -156,7 +156,7 @@
   │ 
   │       a = 10; % comment for a
   │       bLongVariable = [1.3   2,3 1 - 1 -1]    ;% comment for b
-  │       cVar = a+bLongVariable  * 2;          
+  │       cVar = a+bLongVariable  * 2;
   │ 
   │  if abs(sum(in1)) > 0
   │           out=s.f1/input2+ in1 -cVar;
@@ -209,31 +209,21 @@
 3 Installation
 ══════════════
 
-  1. Install the MATLAB package via [MELPA] or [ELPA]. MELPA contains
-     the latest version.  To install from MELPA, add to your `~/.emacs'
-
-     ┌────
-     │ (require 'package)
-     │ (add-to-list 'package-archives '("melpa" . "http://melpa.org/packages/") t)
-     └────
-
-     Restart Emacs and then
+  1. Install the MATLAB package via [ELPA] (or [MELPA] which also has
+     the package):
 
      ┌────
      │ M-x package-install RET matlab-mode RET
      └────
 
-
-     Note: to see all available packages, `M-x RET list-packages RET'
-
-  2. [Optional] Install the `company' package which is used for TAB
-     completions.
+  2. [Recommended] Install the `company' package which provides a
+     completion framework:
 
      ┌────
      │ M-x package-install RET company RET
      └────
 
-  3. [Optional] Install MATLAB tree-sitter for matlab-ts-mode, which
+  3. [Recommended] Install MATLAB tree-sitter for matlab-ts-mode, which
      provides improved editing capabilities and improved performance.
 
      After installing `matlab-mode'
@@ -243,6 +233,13 @@
      └────
 
 
+     This will:
+
+     • Install the pre-built MATLAB tree-sitter grammar, which on Linux
+       is usually `~/.emacs.d/tree-sitter/libtree-sitter-matlab.so'.
+     • Remap `matlab-mode' to `matlab-ts-mode' and tell `org-mode' that
+       `matlab' code blocks should use `matlab-ts-mode'.
+
      The MATLAB tree-sitter leverages [Tree-sitter] to create a parse
      tree for MATLAB code.  The parse tree is updated incrementally and
      is robust to syntax errors. It is highly performant and achieves
@@ -251,14 +248,15 @@
      MATLAB tree-sitter to give an improved MATLAB editing experience
      when compared with matlab-mode.
 
-     See [doc/install-matlab-tree-sitter-grammar.org]
+     For manual installation, see
+     [doc/install-matlab-tree-sitter-grammar.org].
 
-  4. [Optional] Install lsp-mode and the [MATLAB Language Server] for an
-     improved editing capabilities.  Code navigation: jump to definition
-     and back, find references, and rename symbols. Also provides
+  4. [Recommended] Install lsp-mode and the [MATLAB Language Server] for
+     improved editing capabilities which includes code navigation (jump
+     to definition and back, find references, rename symbols, etc.) and
      improved MATLAB code analyzer (mlint) message interaction.
 
-  5. [Optional] Check your installation setup.
+  5. [Recommended] Check your installation setup.
 
      If you are using *matlab-ts-mode*, visit a `*.m' MATLAB file and
      select the menu item:
@@ -268,9 +266,9 @@
      └────
 
 
-[MELPA] <https://melpa.org>
-
 [ELPA] <https://elpa.gnu.org/>
+
+[MELPA] <https://melpa.org>
 
 [Tree-sitter] <https://tree-sitter.github.io/tree-sitter/>
 

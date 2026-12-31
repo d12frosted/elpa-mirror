@@ -53,7 +53,7 @@ modus-themes-get-color-value is called at defface time for ilist-plus-hl-face
 and ilist-plus-modified-face.
 
 2. Recommended: a fg-hl-imenu entry in modus-themes-common-palette-overrides
-     — without it the highlight face has no foreground color.
+     — without it the highlight face falls back to the `highlight' face.
 
 3. Optional: diff-hl package + global-diff-hl-mode enabled, for the
 VC-modified highlighting to work

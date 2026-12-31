@@ -2506,34 +2506,13 @@
 15 Information
 ══════════════
 
-15.1 Donation
-─────────────
-
-  I love OSS and I am dreaming of working on it as *full-time* job.
-
-  *With your support*, I will be able to spend more time at OSS!
-
-  [https://c5.patreon.com/external/logo/become_a_patron_button.png]
-
-
-[https://c5.patreon.com/external/logo/become_a_patron_button.png]
-<https://www.patreon.com/conao3>
-
-
-15.2 Community
+15.1 Community
 ──────────────
 
-  All feedback and suggestions are welcome!
-
-  You can use github issues, but you can also use [Slack] if you want a
-  more casual conversation.
+  All feedback and suggestions are welcome via GitHub Issues.
 
 
-[Slack]
-<https://join.slack.com/t/conao3-support/shared_invite/enQtNjUzMDMxODcyMjE1LTA4ZGRmOWYwZWE3NmE5NTkyZjk3M2JhYzU2ZmRkMzdiMDdlYTQ0ODMyM2ExOGY0OTkzMzZiMTNmZjJjY2I5NTM>
-
-
-15.3 Contribution
+15.2 Contribution
 ─────────────────
 
   We welcome PR! But It is need sign to FSF.
@@ -2551,7 +2530,7 @@
   customize it.
 
 
-15.3.1 leaf.el mechanism
+15.2.1 leaf.el mechanism
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   1. Append `leaf-defaults' and `leaf-system-defaults' to `leaf'
@@ -2601,7 +2580,7 @@
   6. Wrap finaly `leaf--body' with `prog1'.
 
 
-15.3.2 Adding new keywords
+15.2.2 Adding new keywords
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   `leaf' normalize argument with `leaf-normalize', and conversion with
@@ -2621,13 +2600,13 @@
 [leaf-keywords.el] <https://github.com/conao3/leaf-keywords.el>
 
 
-15.4 Migration
+15.3 Migration
 ──────────────
 
-15.4.1 leaf v3.0 to v4.0
+15.3.1 leaf v3.0 to v4.0
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
-◊ 15.4.1.1 Drop support Emacs versions lower than Emacs-24.4
+◊ 15.3.1.1 Drop support Emacs versions lower than Emacs-24.4
 
         I used Emacs 23 bundled with MacOS as a reference when
         determining the minimum Emacs support for leaf.el.
@@ -2660,15 +2639,15 @@
   [releases] <https://github.com/conao3/leaf.el/releases>
 
 
-◊ 15.4.1.2 Distribute under GPLv3 instead of AGPLv3
+◊ 15.3.1.2 Distribute under GPLv3 instead of AGPLv3
 
   Now `leaf' project distribute under GPLv3 instead of AGPLv3.
 
 
-15.4.2 leaf v2.0 to v3.0
+15.3.2 leaf v2.0 to v3.0
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
-◊ 15.4.2.1 Drop bind-key.el support for :bind and feather.el support for :ensure
+◊ 15.3.2.1 Drop bind-key.el support for :bind and feather.el support for :ensure
 
   To make `leaf' dependent only on packages that are itself and packages
   attached to and Emacs, we have removed the back-end selection for
@@ -2685,10 +2664,10 @@
   [leaf-keywords.el] <https://github.com/conao3/leaf-keywords.el>
 
 
-15.4.3 leaf v1.0 to v2.0
+15.3.3 leaf v1.0 to v2.0
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
-◊ 15.4.3.1 Change not to `require' by default
+◊ 15.3.3.1 Change not to `require' by default
 
   In order to realize the philosophy of "Leaf of setting", we changed it
   so as not to `require' by default.
@@ -2714,7 +2693,7 @@
   └────
 
 
-15.5 License
+15.4 License
 ────────────
 
   ┌────
@@ -2724,7 +2703,7 @@
   └────
 
 
-15.6 Author
+15.5 Author
 ───────────
 
   • Naoya Yamashita ([conao3])
@@ -2733,7 +2712,7 @@
 [conao3] <https://github.com/conao3>
 
 
-15.7 Contributors
+15.6 Contributors
 ─────────────────
 
   • Kzflute ([Kzflute])
@@ -2754,7 +2733,7 @@
 [tpadioleau] <https://github.com/tpadioleau>
 
 
-15.8 Special Thanks
+15.7 Special Thanks
 ───────────────────
 
   Advice and comments given by [Emacs-JP]'s forum member has been a

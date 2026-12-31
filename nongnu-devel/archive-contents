@@ -229,7 +229,7 @@
       (:url . "https://elpa.nongnu.org/nongnu/cdlatex.html")
       (:commit . "fac070f0164ac9f5859cb4cccba7d29a65c337f3"))])
  (cider
-  . [(2 1 0 -4 0 20261229 288)
+  . [(2 1 0 -4 0 20261230 292)
      ((emacs (28)) (clojure-mode (5 19)) (compat (30))
       (parseedn (1 2 1)) (queue (0 2)) (spinner (1 7)) (seq (2 22))
       (sesman (0 3 2)) (transient (0 4 1)))
@@ -243,21 +243,21 @@
 		("Artur Malabarba" . "bruce.connor.am@gmail.com")
 		("Hugo Duncan" . "hugo@hugoduncan.org")
 		("Steve Purcell" . "steve@sanityinc.com"))
-      (:commit . "a2d982c16ca3ed6f4cf6b630f041e6e9dda88324"))])
+      (:commit . "e0e3794fa294312a068307e1a7734402ee060bdd"))])
  (clojure-mode
-  . [(5 24 0 0 20261107 0) ((emacs (27 1)))
+  . [(5 24 0 0 20261230 1) ((emacs (27 1)))
      "Major mode for Clojure code" tar
      ((:url . "https://github.com/clojure-emacs/clojure-mode")
       (:keywords "languages" "clojure" "clojurescript" "lisp")
       (:maintainer "Bozhidar Batsov" . "bozhidar@batsov.dev")
-      (:commit . "065f8489c0cea7532982c8f0b63f3ed64f1837c0"))])
+      (:commit . "b72058dd63bfb19d7a8e543200831d562d559a72"))])
  (clojure-ts-mode
-  . [(0 7 0 0 20261107 0) ((emacs (30 1)))
+  . [(0 7 0 0 20261230 1) ((emacs (30 1)))
      "Major mode for Clojure code" tar
      ((:url . "http://github.com/clojure-emacs/clojure-ts-mode")
       (:keywords "languages" "clojure" "clojurescript" "lisp")
       (:maintainer "Bozhidar Batsov" . "bozhidar@batsov.dev")
-      (:commit . "88f3404d702bac7cef7ad995cc10baedea1559d7"))])
+      (:commit . "62e425ef78bd9662a9e4b0a03ddcc52b67001577"))])
  (codex-ide
   . [(0 2 1 0 20261011 0)
      ((emacs (29 1)) (compat (29 1 4 2)) (keymap-popup (0 4 0))
@@ -1933,11 +1933,11 @@
       (:authors ("Christopher Wellons" . "wellons@nullprogram.com"))
       (:commit . "f3bf2c85149a316f6f806198ba1f560a04031b87"))])
  (slime
-  . [(2 32 -4 0 20261228 96) ((emacs (24 3)) (macrostep (0 9)))
+  . [(2 32 -4 0 20261230 97) ((emacs (24 3)) (macrostep (0 9)))
      "Superior Lisp Interaction Mode for Emacs" tar
      ((:url . "https://github.com/slime/slime")
       (:keywords "languages" "lisp" "slime")
-      (:commit . "0c6c8270bf2a5185f7f208b840313ff26b5e2580"))])
+      (:commit . "a32056a705ecc4bae6f7b68b5011d5de93377d12"))])
  (sly
   . [(1 0 43 0 20261028 155) ((emacs (24 5)))
      "Sylvester the Cat's Common Lisp IDE" tar
