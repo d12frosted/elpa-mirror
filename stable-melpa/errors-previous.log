@@ -1,214 +1,95 @@
-2026-12-31T03:54:36+0000  ace-flyspell               (file-locked /mnt/store/melpa/packages/ace-flyspell-readme.txt root@9618f8f74984 (pid 1528) Cannot resolve lock conflict in batch mode)
-2026-12-31T03:55:51+0000  ajnc                       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T03:55:52+0000  agda-lib-mode              Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T03:56:00+0000  agitjo                     Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T03:56:07+0000  almost-mono-themes         Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T03:56:08+0000  alsamixer                  Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T03:56:10+0000  amber-mode                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T03:56:22+0000  android-mode               Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T03:57:19+0000  async-backup               Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T03:57:36+0000  auth-source-xoauth2        Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T03:58:09+0000  autoscratch                Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T03:58:13+0000  avy-act                    Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T03:58:53+0000  belarus-holidays           Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T03:59:20+0000  bibliothek                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T03:59:25+0000  bbdb                       Command `makeinfo --no-split bbdb.texi -o /tmp/bbdb-FDKBro/bbdb-20261212.1912/bbdb.info' exited with non-zero exit-code: 1
-2026-12-31T03:59:25+0000  ben                        Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T03:59:52+0000  bibtex-capf                Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:00:07+0000  binder                     Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:00:27+0000  blue                       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:01:04+0000  bray                       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:01:22+0000  buffer-name-relative       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:02:54+0000  cff                        Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T04:03:21+0000  chronometrist              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:03:22+0000  chronometrist-key-values   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:03:22+0000  chronometrist-goal         Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T04:03:22+0000  chronometrist-spark        Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:03:43+0000  citar-typst                Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T04:03:47+0000  clang-capf                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:03:56+0000  clause                     Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:05:25+0000  communinfo                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:05:45+0000  company-emoji              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:07:13+0000  config-general-mode        Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:07:22+0000  consult-dash               Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T04:07:38+0000  consult-notes              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:07:39+0000  consult-notmuch            Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:07:41+0000  consult-recoll             Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:07:42+0000  consult-spotify            Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:08:08+0000  counsel-at-point           Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T04:08:38+0000  crc                        Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:09:18+0000  cycle-at-point             Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:09:21+0000  cypher-ts-mode             Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:09:27+0000  dag-draw                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:09:42+0000  daselt                     Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:10:11+0000  default-font-presets       Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T04:10:28+0000  denote-wordcloud           Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:10:49+0000  diff-at-point              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:10:49+0000  diff-ansi                  Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:11:13+0000  dired-duplicates           Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:11:22+0000  dired-launch               Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:11:45+0000  docker-api                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:12:09+0000  doc-show-inline            Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:13:14+0000  dtk                        Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:14:32+0000  edit-metadata              Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T04:14:40+0000  edna-theme                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:14:58+0000  eglot-signature-eldoc-talkative  Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:15:41+0000  elcute                     Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:15:58+0000  electric-cursor            Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:16:14+0000  elfeed-protocol-freshrss   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:16:23+0000  elisp-autofmt              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:17:21+0000  emcp                       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:17:56+0000  eplotly                    Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:18:00+0000  epx                        Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:18:54+0000  espotify                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:19:30+0000  evenok                     Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:20:06+0000  evil-python-movement       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:21:41+0000  exwm-mff                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:21:56+0000  fancy-compilation          Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:21:57+0000  fancy-fill-paragraph       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:21:57+0000  fancy-urls-menu            Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:22:11+0000  fedi                       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:22:25+0000  filldent                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:22:44+0000  fj                         Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:22:59+0000  flexoki-themes             Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:25:02+0000  flymake-markdownlint       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:25:12+0000  forecast                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:25:18+0000  flymake-yamllint           Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:27:08+0000  gdb-x                      Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:27:19+0000  geiser-chez                Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:27:19+0000  geiser                     Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T04:27:19+0000  geiser-chibi               Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:27:20+0000  geiser-chicken             Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:27:20+0000  geiser-gambit              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:27:22+0000  geiser-guile               Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T04:27:26+0000  geiser-mit                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:27:42+0000  geiser-racket              Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T04:27:57+0000  git-lens                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:28:35+0000  git-timemachine            Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:29:08+0000  gnu-indent                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:29:33+0000  go-prettify-mode           Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:29:38+0000  go-template-helper-mode    Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:29:38+0000  go-template-mode           Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:30:56+0000  guix                       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:32:12+0000  helm-emoji                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:35:08+0000  hl-block-mode              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:35:11+0000  hl-prog-extra              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:35:13+0000  hl-indent-scope            Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T04:35:38+0000  http-server                Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:35:56+0000  hyperspace                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:36:15+0000  idea-darkula-theme         Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:36:17+0000  idle-highlight-mode        Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:37:16+0000  info-nav                   Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T04:37:25+0000  inkpot-theme               Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:37:31+0000  insert-kaomoji             Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:37:42+0000  iosevka-theme              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:37:57+0000  iso-639                    Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:38:21+0000  ivy-spotify                Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:39:05+0000  jit-lock-stealth-progress  Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:39:40+0000  julia-formatter            Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:40:13+0000  kagi                       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:41:46+0000  klere-theme                Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:41:48+0000  klondike                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:41:48+0000  kmacro-x                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:42:58+0000  lem                        Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:43:24+0000  lingva                     Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:44:08+0000  loccur                     Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T04:44:24+0000  loopy                      Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:44:25+0000  loopy-dash                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:44:47+0000  lsp-scheme                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:45:20+0000  magit-commit-mark          Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:46:37+0000  markless                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:46:56+0000  mastodon                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:49:18+0000  minsk-theme                Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:49:32+0000  mo-git-blame               Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:49:39+0000  mock-fs                    Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T04:49:43+0000  mode-line-idle             Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:49:57+0000  mono-complete              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:50:19+0000  mowie                      Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:50:44+0000  mu4e-walk                  Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:51:16+0000  nael                       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:51:17+0000  nael-lsp                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:51:43+0000  neofetch                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:52:26+0000  noaa                       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:52:38+0000  nordic-night-theme         Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:53:45+0000  ob-janet                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:53:54+0000  ob-nix                     Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:54:25+0000  oblivion-theme             Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T04:54:44+0000  octo-mode                  Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:54:56+0000  ol-tmsu                    Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:56:42+0000  org-dt                     Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:56:58+0000  org-habit-ng               Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:57:07+0000  org-invoice-table          Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:58:57+0000  org-variable-pitch         Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T04:59:41+0000  outline-stars              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:00:30+0000  paper-theme                Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:01:16+0000  pass-coffin                Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:01:37+0000  pasvortilo                 Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T05:02:22+0000  peppers-theme              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:02:30+0000  persist-state              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:04:00+0000  plaster                    Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:05:29+0000  prog-face-refine           Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:05:34+0000  project-butler             Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:06:39+0000  py-autopep8                Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:07:33+0000  po-mode                    Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T05:07:43+0000  r-ts-mode                  Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:08:59+0000  recomplete                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:09:44+0000  repeat-fu                  Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:10:28+0000  revert-buffer-all          Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T05:10:36+0000  ride-mode                  Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:10:55+0000  ron-mode                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:11:24+0000  run-stuff                  Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:11:26+0000  russian-calendar           Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:12:05+0000  scratch                    Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T05:12:09+0000  scroll-on-drag             Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:12:10+0000  scroll-on-jump             Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:12:25+0000  selected-window-contrast   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:12:38+0000  sentex                     Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T05:12:47+0000  session-async              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:13:06+0000  shell-here                 Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T05:13:16+0000  shift-number               Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:13:23+0000  show-inactive-region       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:13:35+0000  sidecar-locals             Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:13:50+0000  simple-rtm                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:13:53+0000  sdcv                       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:14:05+0000  sketch-themes              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:14:19+0000  slothbar                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:14:22+0000  slurpbarf                  Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:16:05+0000  spatial-navigate           Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:16:14+0000  spell-fu                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:16:24+0000  spotify                    Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:16:59+0000  ssh                        Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:17:14+0000  starling                   Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T05:18:03+0000  subatomic-theme            Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:18:47+0000  sxiv                       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:19:18+0000  tabspaces                  Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:19:23+0000  tangonov-theme             Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:19:51+0000  term-alert                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:19:52+0000  term-cmd                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:20:05+0000  test-case-mode             Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:20:26+0000  tidal                      Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:20:44+0000  topspace                   Command `git reset --hard 33c2a6f0a11d1d88cdb2065c5a897e33507f4c86' exited with non-zero exit-code: 1
-2026-12-31T05:20:52+0000  titlecase                  Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:21:22+0000  tp                         Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:21:49+0000  tree-sitter-indent         Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:22:20+0000  ttl-ts-mode                Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:22:39+0000  twtxt                      Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:23:17+0000  undo-fu                    Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:23:19+0000  undo-fu-session            Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:23:29+0000  unicode-math-input         Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:24:04+0000  unspecified-theme          Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T05:24:21+0000  utimeclock                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:25:09+0000  viking-mode                Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:25:18+0000  visible-mark               Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:25:19+0000  visual-fill-column         Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:26:43+0000  why-this                   Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T05:27:03+0000  with-command-redo          Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T05:27:17+0000  wordreference              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:27:21+0000  workroom                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:27:51+0000  xref-rst                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:27:51+0000  yatex                      Command `hg pull' exited with non-zero exit-code: 255
-2026-12-31T05:28:00+0000  yabaki-theme               Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:28:36+0000  zathura                    Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:28:50+0000  zig-ts-mode                Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
-2026-12-31T05:28:51+0000  zig-mode                   Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
-2026-12-31T05:29:14+0000  ztree                      Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
+2026-12-31T08:53:55+0000  ace-flyspell               (file-locked /mnt/store/melpa/packages/ace-flyspell-readme.txt root@9618f8f74984 (pid 1528) Cannot resolve lock conflict in batch mode)
+2026-12-31T08:54:39+0000  actionscript-mode          Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T08:54:54+0000  admin-delux                Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T08:55:40+0000  agitjo                     Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T08:56:08+0000  ajnc                       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T08:56:35+0000  alsamixer                  Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T08:56:35+0000  almost-mono-themes         Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T08:56:42+0000  amber-mode                 Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
+2026-12-31T08:56:56+0000  android-mode               Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T08:57:57+0000  async-backup               Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T08:58:16+0000  auth-source-xoauth2        Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T08:58:48+0000  autoscratch                Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T08:58:53+0000  avy-act                    Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T08:59:08+0000  bbdb                       Command `makeinfo --no-split bbdb.texi -o /tmp/bbdb-8WJQud/bbdb-20261212.1912/bbdb.info' exited with non-zero exit-code: 1
+2026-12-31T08:59:12+0000  belarus-holidays           Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T08:59:46+0000  ben                        Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T08:59:59+0000  bibliothek                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:00:04+0000  bibtex-capf                Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
+2026-12-31T09:00:10+0000  binder                     Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:01:05+0000  bray                       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:01:14+0000  borland-blue-theme         Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
+2026-12-31T09:01:15+0000  bookmark-in-project        Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
+2026-12-31T09:01:27+0000  buffer-name-relative       Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
+2026-12-31T09:03:31+0000  cff                        Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:04:13+0000  chronometrist              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:04:14+0000  chronometrist-goal         Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
+2026-12-31T09:04:15+0000  chronometrist-key-values   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:04:15+0000  chronometrist-spark        Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:04:33+0000  citar-typst                Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:04:37+0000  clang-capf                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:04:46+0000  clause                     Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
+2026-12-31T09:06:06+0000  communinfo                 Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
+2026-12-31T09:06:18+0000  company-emoji              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:07:12+0000  config-general-mode        Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:07:20+0000  consult-dash               Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:07:38+0000  consult-notmuch            Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:07:38+0000  consult-notes              Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
+2026-12-31T09:07:40+0000  consult-recoll             Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:07:42+0000  consult-spotify            Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
+2026-12-31T09:08:04+0000  counsel-at-point           Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:08:35+0000  crc                        Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:09:27+0000  cycle-at-point             Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:09:33+0000  cypher-ts-mode             Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:09:44+0000  dag-draw                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:10:08+0000  daselt                     Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:10:57+0000  default-font-presets       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:11:20+0000  denote-wordcloud           Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:11:40+0000  diff-ansi                  Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:11:40+0000  diff-at-point              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:12:05+0000  dired-duplicates           Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:12:15+0000  dired-launch               Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:12:37+0000  docker-api                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:13:05+0000  doc-show-inline            Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:13:45+0000  dtk                        Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:14:47+0000  edit-metadata              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:14:54+0000  edna-theme                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:15:11+0000  eglot-signature-eldoc-talkative  Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:15:46+0000  elcute                     Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:15:56+0000  electric-cursor            Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:16:18+0000  elfeed-protocol-freshrss   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:16:33+0000  elisp-autofmt              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:18:05+0000  emcp                       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:18:43+0000  eplotly                    Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
+2026-12-31T09:18:48+0000  epx                        Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:19:50+0000  espotify                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:20:18+0000  evenok                     Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
+2026-12-31T09:20:32+0000  evil-python-movement       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:21:56+0000  exwm-mff                   Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
+2026-12-31T09:22:10+0000  fancy-compilation          Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:22:12+0000  fancy-urls-menu            Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:22:13+0000  fancy-fill-paragraph       Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
+2026-12-31T09:22:25+0000  fedi                       Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:22:40+0000  filldent                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:22:59+0000  fj                         Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:23:18+0000  flexoki-themes             Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:26:26+0000  flymake-markdownlint       Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
+2026-12-31T09:26:55+0000  flymake-yamllint           Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:26:58+0000  forecast                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:28:29+0000  gdb-x                      Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:28:35+0000  geiser-chez                Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:28:35+0000  geiser                     Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
+2026-12-31T09:28:35+0000  geiser-chibi               Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:28:35+0000  geiser-chicken             Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:28:35+0000  geiser-gambit              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:28:36+0000  geiser-guile               Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:28:40+0000  geiser-mit                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:29:01+0000  geiser-racket              Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:29:47+0000  git-lens                   Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:29:53+0000  git-timemachine            Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T09:30:40+0000  gnu-indent                 Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T10:01:57+0000  org-variable-pitch         Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T10:03:58+0000  paper-theme                Command `git fetch -f --tags --prune --prune-tags origin' exited with non-zero exit-code: 128
+2026-12-31T10:09:18+0000  po-mode                    Command `git remote set-head origin --auto' exited with non-zero exit-code: 128
+2026-12-31T10:24:38+0000  topspace                   Command `git reset --hard 33c2a6f0a11d1d88cdb2065c5a897e33507f4c86' exited with non-zero exit-code: 1
+2026-12-31T10:32:20+0000  yatex                      Command `hg pull' exited with non-zero exit-code: 255
