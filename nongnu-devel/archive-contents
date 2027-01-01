@@ -446,7 +446,7 @@
       (:authors ("Akib Azmain Turja" . "akib@disroot.org"))
       (:commit . "c8d54d649872bfe7b2b9f49ae5c2addbf12d3b99"))])
  (ebuild-mode
-  . [(1 91 0 20261223 0) ((emacs (26 3)))
+  . [(1 91 0 20261227 1) ((emacs (26 3)))
      "edit ebuild and eclass files" tar
      ((:keywords "languages" "processes")
       (:maintainer "Gentoo Emacs project" . "emacs@gentoo.org")
@@ -455,7 +455,7 @@
 		("Christian Faulhammer" . "fauli@gentoo.org")
 		("Ulrich Müller" . "ulm@gentoo.org"))
       (:url . "https://elpa.nongnu.org/nongnu/ebuild-mode.html")
-      (:commit . "eff103d593439fa01bffd8ba27b4baebf245297d"))])
+      (:commit . "764abb22143c0d72a7fbe6e450fc5837c4afd0fa"))])
  (edit-indirect
   . [(0 1 13 0 20240128 11949) ((emacs (24 3)))
      "Edit regions in separate buffers" tar
@@ -2007,12 +2007,12 @@
       (:authors ("John Olsson" . "john@cryon.se"))
       (:commit . "d61acae1ddb6830f98dbd9d2e82a9fb42833bd1b"))])
  (subed
-  . [(1 5 6 0 20261222 0) ((emacs (25 1)))
+  . [(1 5 6 0 20261231 1) ((emacs (25 1)))
      "A major mode for editing subtitles" tar
      ((:url . "https://github.com/sachac/subed")
       (:keywords "convenience" "files" "hypermedia" "multimedia")
       (:maintainer "Sacha Chua" . "sacha@sachachua.com")
-      (:commit . "766373364e3776b60d53f2fcac203dea96e50a07"))])
+      (:commit . "6ec15659d3d7b38287eba4e8271ea885455eeefb"))])
  (sweeprolog
   . [(0 27 6 0 20261113 8) ((emacs (27 1)) (compat (29 1 4 2)))
      "Embedded SWI-Prolog" tar
@@ -2197,13 +2197,13 @@
       (:authors ("Campbell Barton" . "ideasman42@gmail.com"))
       (:commit . "7803f4151d30a29dbba945edb6516e0c5540570e"))])
  (undo-fu-session
-  . [(0 8 0 20261231 3) ((emacs (28 1)))
+  . [(0 8 0 20261231 5) ((emacs (28 1)))
      "Persistent undo, available between sessions" tar
      ((:url . "https://codeberg.org/ideasman42/emacs-undo-fu-session")
       (:keywords "convenience")
       (:maintainer "Campbell Barton" . "ideasman42@gmail.com")
       (:authors ("Campbell Barton" . "ideasman42@gmail.com"))
-      (:commit . "f769fef4cb7613be42744fe20b671d770ed0b56d"))])
+      (:commit . "d4e3e28c9b02cf65d57f68aa01753fc4a9f1262a"))])
  (vc-fossil
   . [(20230504 0 20230504 162626) nil
      "VC backend for the fossil sofware configuraiton management system"

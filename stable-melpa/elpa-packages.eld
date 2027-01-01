@@ -5952,7 +5952,7 @@
   (underwater-theme :url "https://github.com/jmdeldin/underwater-theme.el")
   (undo-fu :url "https://codeberg.org/ideasman42/emacs-undo-fu")
   (undo-fu-session :url "https://codeberg.org/ideasman42/emacs-undo-fu-session")
-  (undo-propose :url "https://github.com/jackkamm/undo-propose-el")
+  (undo-propose :url "https://github.com/yuravg/undo-propose-el")
   (undohist :url "https://github.com/emacsorphanage/undohist")
   (unfill :url "https://github.com/purcell/unfill")
   (unicad :url "https://github.com/ukari/unicad")
