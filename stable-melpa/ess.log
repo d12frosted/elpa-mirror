@@ -2,10 +2,10 @@
  • Building package ess
 From https://github.com/emacs-ess/ESS
 Updating /mnt/store/melpa/working/ess/
-Checking out 981b4e8b2b3c3f97557188365fdbba77dc776bea
+Checking out 2bc2b8a529557a0a31054111e36f77b890b7bfc5
 Copying files (->) and directories (=>)
   from /mnt/store/melpa/working/ess/
-  to /tmp/ess-7FeQvT/ess-20261231.1502/
+  to /tmp/ess-DSchWu/ess-20270101.1541/
   ! lisp/ess-bugs-d.el -> ess-bugs-d.el
   ! lisp/ess-bugs-l.el -> ess-bugs-l.el
   ! lisp/ess-custom.el -> ess-custom.el
@@ -55,83 +55,83 @@ Copying files (->) and directories (=>)
   ! lisp/obsolete/mouseme.el -> obsolete/mouseme.el
   ! lisp/obsolete/msdos.el -> obsolete/msdos.el
 Generating ess.info
-Created ess-20261231.1502.tar containing:
-  ess-20261231.1502/
-  ess-20261231.1502/dir
-  ess-20261231.1502/ess-bugs-d.el
-  ess-20261231.1502/ess-bugs-l.el
-  ess-20261231.1502/ess-custom.el
-  ess-20261231.1502/ess-dcf-mode.el
-  ess-20261231.1502/ess-gretl.el
-  ess-20261231.1502/ess-help.el
-  ess-20261231.1502/ess-inf.el
-  ess-20261231.1502/ess-julia.el
-  ess-20261231.1502/ess-mode.el
-  ess-20261231.1502/ess-pkg.el
-  ess-20261231.1502/ess-r-completion.el
-  ess-20261231.1502/ess-r-flymake.el
-  ess-20261231.1502/ess-r-mode.el
-  ess-20261231.1502/ess-r-package.el
-  ess-20261231.1502/ess-r-syntax.el
-  ess-20261231.1502/ess-r-xref.el
-  ess-20261231.1502/ess-rd.el
-  ess-20261231.1502/ess-rdired.el
-  ess-20261231.1502/ess-roxy.el
-  ess-20261231.1502/ess-s-lang.el
-  ess-20261231.1502/ess-sas-a.el
-  ess-20261231.1502/ess-sas-d.el
-  ess-20261231.1502/ess-sas-l.el
-  ess-20261231.1502/ess-site.el
-  ess-20261231.1502/ess-sp6-d.el
-  ess-20261231.1502/ess-toolbar.el
-  ess-20261231.1502/ess-tracebug.el
-  ess-20261231.1502/ess-trns.el
-  ess-20261231.1502/ess-utils.el
-  ess-20261231.1502/ess.el
-  ess-20261231.1502/ess.info
-  ess-20261231.1502/essd-els.el
-  ess-20261231.1502/etc/
-  ess-20261231.1502/etc/ESSR.rds
-  ess-20261231.1502/etc/ESSR/
-  ess-20261231.1502/etc/ESSR/BUILDESSR
-  ess-20261231.1502/etc/ESSR/LOADREMOTE
-  ess-20261231.1502/etc/ESSR/R/
-  ess-20261231.1502/etc/ESSR/R/.basic.R
-  ess-20261231.1502/etc/ESSR/R/.load.R
-  ess-20261231.1502/etc/ESSR/R/completion.R
-  ess-20261231.1502/etc/ESSR/R/debug.R
-  ess-20261231.1502/etc/ESSR/R/misc.R
-  ess-20261231.1502/etc/ESSR/R/mpi.R
-  ess-20261231.1502/etc/ESSR/R/ns-eval.R
-  ess-20261231.1502/etc/ESSR/R/pkg.R
-  ess-20261231.1502/etc/Makefile
-  ess-20261231.1502/etc/all.txt
-  ess-20261231.1502/etc/ess-julia.jl
-  ess-20261231.1502/etc/ess-sas-sh-command
-  ess-20261231.1502/etc/func.sas
-  ess-20261231.1502/etc/icons/
-  ess-20261231.1502/etc/icons/README
-  ess-20261231.1502/etc/icons/rbuffer.xpm
-  ess-20261231.1502/etc/icons/rfunction.xpm
-  ess-20261231.1502/etc/icons/rline.xpm
-  ess-20261231.1502/etc/icons/rregion.xpm
-  ess-20261231.1502/etc/icons/splus_letter_small.xpm
-  ess-20261231.1502/etc/icons/splus_letters_large.png
-  ess-20261231.1502/etc/icons/splus_letters_large.xpm
-  ess-20261231.1502/etc/icons/spluslogo.xpm
-  ess-20261231.1502/etc/icons/spluslogo.xpm.safe
-  ess-20261231.1502/etc/icons/startr.xpm
-  ess-20261231.1502/etc/icons/switch_ess.xpm
-  ess-20261231.1502/etc/icons/switchr.xpm
-  ess-20261231.1502/etc/icons/switchs.xpm
-  ess-20261231.1502/etc/proc.sas
-  ess-20261231.1502/etc/proc.txt
-  ess-20261231.1502/obsolete/
-  ess-20261231.1502/obsolete/ess-eldoc.el
-  ess-20261231.1502/obsolete/ess-font-lock.el
-  ess-20261231.1502/obsolete/ess-jags-d.el
-  ess-20261231.1502/obsolete/ess-mouse.el
-  ess-20261231.1502/obsolete/ess-r-a.el
-  ess-20261231.1502/obsolete/mouseme.el
-  ess-20261231.1502/obsolete/msdos.el
-Built ess in 10.414s, finished at 2027-01-01T14:42:54+0000
+Created ess-20270101.1541.tar containing:
+  ess-20270101.1541/
+  ess-20270101.1541/dir
+  ess-20270101.1541/ess-bugs-d.el
+  ess-20270101.1541/ess-bugs-l.el
+  ess-20270101.1541/ess-custom.el
+  ess-20270101.1541/ess-dcf-mode.el
+  ess-20270101.1541/ess-gretl.el
+  ess-20270101.1541/ess-help.el
+  ess-20270101.1541/ess-inf.el
+  ess-20270101.1541/ess-julia.el
+  ess-20270101.1541/ess-mode.el
+  ess-20270101.1541/ess-pkg.el
+  ess-20270101.1541/ess-r-completion.el
+  ess-20270101.1541/ess-r-flymake.el
+  ess-20270101.1541/ess-r-mode.el
+  ess-20270101.1541/ess-r-package.el
+  ess-20270101.1541/ess-r-syntax.el
+  ess-20270101.1541/ess-r-xref.el
+  ess-20270101.1541/ess-rd.el
+  ess-20270101.1541/ess-rdired.el
+  ess-20270101.1541/ess-roxy.el
+  ess-20270101.1541/ess-s-lang.el
+  ess-20270101.1541/ess-sas-a.el
+  ess-20270101.1541/ess-sas-d.el
+  ess-20270101.1541/ess-sas-l.el
+  ess-20270101.1541/ess-site.el
+  ess-20270101.1541/ess-sp6-d.el
+  ess-20270101.1541/ess-toolbar.el
+  ess-20270101.1541/ess-tracebug.el
+  ess-20270101.1541/ess-trns.el
+  ess-20270101.1541/ess-utils.el
+  ess-20270101.1541/ess.el
+  ess-20270101.1541/ess.info
+  ess-20270101.1541/essd-els.el
+  ess-20270101.1541/etc/
+  ess-20270101.1541/etc/ESSR.rds
+  ess-20270101.1541/etc/ESSR/
+  ess-20270101.1541/etc/ESSR/BUILDESSR
+  ess-20270101.1541/etc/ESSR/LOADREMOTE
+  ess-20270101.1541/etc/ESSR/R/
+  ess-20270101.1541/etc/ESSR/R/.basic.R
+  ess-20270101.1541/etc/ESSR/R/.load.R
+  ess-20270101.1541/etc/ESSR/R/completion.R
+  ess-20270101.1541/etc/ESSR/R/debug.R
+  ess-20270101.1541/etc/ESSR/R/misc.R
+  ess-20270101.1541/etc/ESSR/R/mpi.R
+  ess-20270101.1541/etc/ESSR/R/ns-eval.R
+  ess-20270101.1541/etc/ESSR/R/pkg.R
+  ess-20270101.1541/etc/Makefile
+  ess-20270101.1541/etc/all.txt
+  ess-20270101.1541/etc/ess-julia.jl
+  ess-20270101.1541/etc/ess-sas-sh-command
+  ess-20270101.1541/etc/func.sas
+  ess-20270101.1541/etc/icons/
+  ess-20270101.1541/etc/icons/README
+  ess-20270101.1541/etc/icons/rbuffer.xpm
+  ess-20270101.1541/etc/icons/rfunction.xpm
+  ess-20270101.1541/etc/icons/rline.xpm
+  ess-20270101.1541/etc/icons/rregion.xpm
+  ess-20270101.1541/etc/icons/splus_letter_small.xpm
+  ess-20270101.1541/etc/icons/splus_letters_large.png
+  ess-20270101.1541/etc/icons/splus_letters_large.xpm
+  ess-20270101.1541/etc/icons/spluslogo.xpm
+  ess-20270101.1541/etc/icons/spluslogo.xpm.safe
+  ess-20270101.1541/etc/icons/startr.xpm
+  ess-20270101.1541/etc/icons/switch_ess.xpm
+  ess-20270101.1541/etc/icons/switchr.xpm
+  ess-20270101.1541/etc/icons/switchs.xpm
+  ess-20270101.1541/etc/proc.sas
+  ess-20270101.1541/etc/proc.txt
+  ess-20270101.1541/obsolete/
+  ess-20270101.1541/obsolete/ess-eldoc.el
+  ess-20270101.1541/obsolete/ess-font-lock.el
+  ess-20270101.1541/obsolete/ess-jags-d.el
+  ess-20270101.1541/obsolete/ess-mouse.el
+  ess-20270101.1541/obsolete/ess-r-a.el
+  ess-20270101.1541/obsolete/mouseme.el
+  ess-20270101.1541/obsolete/msdos.el
+Built ess in 20.428s, finished at 2027-01-01T19:41:12+0000
