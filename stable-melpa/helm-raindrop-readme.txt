@@ -1,6 +1,15 @@
 
-This package provides a Helm interface for browsing and searching
-Raindrop.io items.  It supports multiple collections, nested collections,
-automatic caching, and rate limit handling.
+This package lets you search your Raindrop.io items with Helm.  Items
+are cached in a local file that is updated periodically, and you can
+search them by title, URL, tag, note, highlight or collection name.
 
-Basic usage: M-x helm-raindrop RET
+Setup:
+
+  (setq helm-raindrop-access-token "Your app test token")
+  (setq helm-raindrop-collection-ids "123456")
+  (helm-raindrop-initialize)
+
+Create a test token at https://app.raindrop.io/settings/integrations.
+The collection ID is the number in https://app.raindrop.io/my/123456.
+
+Usage: M-x helm-raindrop RET
