@@ -25,7 +25,7 @@ Atop that one idea, we provide:
 
 - Definers: `org-defblock', `org-deflink', and `org-deftag', each declared as a `cl-defun' is.
 - Switches that every block understands ---ours, yours, or Org's own src and quote blocks---:
-  `:folded', `:when', `:let', `:boxed', `:demo', and more; see `org-block-switches'.
+  `:folded', `:when', `:let', `:boxed', `:showcase', and more; see `org-block-switches'.
 - Blocks: `details', `box', callouts such as `note' and `warning', `parallel' columns, `margin' notes,
   `spoiler', `solution', `remark', `quote', `image', proof trees, and `math' with calculational proofs.
 - Links: colors such as `red:', tooltips by `doc:', `kbd:', `badge:', and permalinks for Org's <<targets>>.
