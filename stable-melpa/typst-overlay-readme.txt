@@ -9,6 +9,9 @@ treated as Typst math, with the #let code of the Typst export
 blocks before it).  Both use the Typst tree-sitter grammar to find
 equations.
 
+In Typst buffers, tables and CeTZ and Fletcher drawings are rendered
+too.
+
 Usage:
 
   M-x typst-overlay-mode          enable in the current buffer
@@ -16,11 +19,17 @@ Usage:
   C-u M-x typst-overlay-refresh   compile every equation again
   M-x typst-overlay-clear-cache   delete all cached images
 
+To enable it in every such buffer, add to your init file:
+
+  (add-hook 'typst-ts-mode-hook #'typst-overlay-mode)
+  (add-hook 'org-mode-hook #'typst-overlay-mode)
+
 Edited equations are rendered again once you stop typing; see
 `typst-overlay-idle-refresh-delay'.
 
-Equations that fail to compile are reported to Flymake, in org
-buffers by default; see `typst-overlay-use-flymake'.
+With `flymake-mode' on, equations that fail to compile are reported
+to Flymake, in org buffers by default; see
+`typst-overlay-use-flymake'.
 
 Requires the `typst' executable on PATH and the Typst tree-sitter
 grammar.  See `customize-group' `typst-overlay' for options.
