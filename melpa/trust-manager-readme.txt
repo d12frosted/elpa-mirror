@@ -70,11 +70,17 @@ Emacs Lisp Flymake backend for on-the-fly diagnostics.
 `trust-manager-mode' can also extend Emacs's trust system to secure
 additional potentially risky features; the user option
 `trust-manager-secure-additional-features' says which features
-`trust-manager-mode' should hook into.  By default, this option is
-set to integrate trust into Emacs's file-local variables feature,
-such that file-specified modes and variable values are ignored in
-untrusted buffers.  This includes `read-symbol-shorthands', which
-Emacs normally honors even when other file-local variables are
-disabled, and which an untrusted file could otherwise exploit to run
-arbitrary code as soon as you visit it.
-See https://yhetil.org/emacs/jwv4ihscare.fsf-monnier+emacs@gnu.org/
+`trust-manager-mode' should hook into.  By default, this option
+enables two such protections:
+
+- It integrates trust into Emacs's file-local variables feature,
+  such that file-specified modes and variable values are ignored in
+  untrusted buffers.
+- It disables version control (VC) in untrusted directories.  Git
+  and Mercurial can be told to run arbitrary programs by
+  configuration files inside the repository, and VC runs them on
+  every file visit to check the file's status, so visiting a file
+  in a malicious repository (e.g. one you extracted from an
+  archive) would otherwise run arbitrary code.  Note that this only
+  covers VC; tools that run Git on their own, such as Magit or
+  Eshell's Git completion, are not covered.

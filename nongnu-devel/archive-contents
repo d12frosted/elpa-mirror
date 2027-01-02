@@ -229,7 +229,7 @@
       (:url . "https://elpa.nongnu.org/nongnu/cdlatex.html")
       (:commit . "fac070f0164ac9f5859cb4cccba7d29a65c337f3"))])
  (cider
-  . [(2 1 0 -4 0 20270101 299)
+  . [(2 1 0 -4 0 20270102 302)
      ((emacs (28)) (clojure-mode (5 19)) (compat (30))
       (parseedn (1 2 1)) (queue (0 2)) (spinner (1 7)) (seq (2 22))
       (sesman (0 3 2)) (transient (0 4 1)))
@@ -243,7 +243,7 @@
 		("Artur Malabarba" . "bruce.connor.am@gmail.com")
 		("Hugo Duncan" . "hugo@hugoduncan.org")
 		("Steve Purcell" . "steve@sanityinc.com"))
-      (:commit . "7c3e4c54be86f5e7d97c9b09f59272d637a5e057"))])
+      (:commit . "e001fa6fb598a6025847e847683f8ddd9ece93a2"))])
  (clojure-mode
   . [(5 24 0 0 20261230 1) ((emacs (27 1)))
      "Major mode for Clojure code" tar
@@ -846,13 +846,13 @@
       (:authors ("Akib Azmain Turja" . "akib@disroot.org"))
       (:commit . "ce2ea016a67b200862788e81f0ff1f8f7e4e0454"))])
  (geiser
-  . [(0 33 2 0 20261017 3) ((emacs (27 1)) (project (0 8 1)))
+  . [(0 33 2 0 20261231 4) ((emacs (27 1)) (project (0 8 1)))
      "GNU Emacs and Scheme talk to each other" tar
      ((:url . "https://gitlab.com/emacs-geiser/")
       (:keywords "languages" "scheme" "geiser")
       (:maintainer "Jose Antonio Ortega Ruiz" . "(jao@gnu.org)")
       (:authors ("Jose Antonio Ortega Ruiz" . "(jao@gnu.org)"))
-      (:commit . "0365a23e2fd090188aad02540b862db372085911"))])
+      (:commit . "b4882bfca302b500c03ed644b1c2deb8413faf85"))])
  (geiser-chez
   . [(0 18 0 20260727 5) ((emacs (26 1)) (geiser (0 19)))
      "Chez and Geiser talk to each other" tar

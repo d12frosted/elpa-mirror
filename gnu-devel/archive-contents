@@ -204,12 +204,12 @@
       (:authors ("Kevin Ryde" . "user42_kevin@yahoo.com.au"))
       (:commit . "ded8e75454a3d33f93efc8a5ca2c6041173d6c74"))])
  (auth-source-xoauth2-plugin
-  . [(0 5 0 20261023 0) ((emacs (28 1)) (oauth2 (0 18)))
+  . [(0 6 0 20270101 0) ((emacs (28 1)) (oauth2 (0 18)))
      "Authentication source plugin for xoauth2" tar
      ((:url . "https://gitlab.com/manphiz/auth-source-xoauth2-plugin")
       (:maintainer "Xiyue Deng" . "manphiz@gmail.com")
       (:authors ("Xiyue Deng" . "manphiz@gmail.com"))
-      (:commit . "56eb28617d51c985ed6603d907c6bee64e1b2089"))])
+      (:commit . "fb19cb9dcf983837069e4759075bb2eaa4b8c3b0"))])
  (auto-correct
   . [(1 1 4 0 20221221 74656) nil
      "Remembers and automatically fixes past corrections" tar
@@ -1150,7 +1150,7 @@
       (:url . "https://elpa.gnu.org/packages/electric-spacing.html")
       (:commit . "60b1e298a78d679be99399bc57f53ec15d00eacf"))])
  (elisa
-  . [(1 2 0 0 20270101 8)
+  . [(1 2 1 0 20270102 1)
      ((emacs (29 2)) (ellama (0 11 2)) (llm (0 18 1)) (async (1 9 8))
       (plz (0 9)))
      "Emacs Lisp Information System Assistant" tar
@@ -1158,7 +1158,7 @@
       (:keywords "help" "local" "tools")
       (:maintainer "Sergey Kostyaev" . "sskostyaev@gmail.com")
       (:authors ("Sergey Kostyaev" . "sskostyaev@gmail.com"))
-      (:commit . "3a634396c6e2a5b302bd6b98a18d315148685a97"))])
+      (:commit . "6170e0c45a1a9030ddf730194c5dc79b94f7f777"))])
  (elisp-benchmarks
   . [(1 16 0 20250424 171436) nil "elisp benchmarks collection" tar
      ((:keywords "languages" "lisp")
@@ -1167,15 +1167,15 @@
       (:url . "https://elpa.gnu.org/packages/elisp-benchmarks.html")
       (:commit . "583951606e4e19fd53acd8c5691210b9acb524d7"))])
  (ellama
-  . [(1 44 3 0 20270101 8)
-     ((emacs (28 1)) (llm (0 33 0)) (plz (0 8)) (transient (0 7))
+  . [(1 44 3 0 20270101 10)
+     ((emacs (29 1)) (llm (0 33 0)) (plz (0 8)) (transient (0 7))
       (compat (29 1)) (yaml (1 2 3)))
      "Tool for interacting with LLMs" tar
      ((:url . "http://github.com/s-kostyaev/ellama")
       (:keywords "help" "local" "tools")
       (:maintainer "Sergey Kostyaev" . "sskostyaev@gmail.com")
       (:authors ("Sergey Kostyaev" . "sskostyaev@gmail.com"))
-      (:commit . "25fb4ed32f86b9f66f89edcb229b5062fed533bc"))])
+      (:commit . "17bb099fbc05c0b1dc8af53d79a87ade368661e5"))])
  (emacs-gc-stats
   . [(1 4 2 0 20231206 152254) ((emacs (25 1)))
      "Collect Emacs GC statistics" tar

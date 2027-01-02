@@ -6,10 +6,6 @@
   [file:https://stable.melpa.org/packages/elisa-badge.svg]
   [https://elpa.gnu.org/packages/elisa.svg]
 
-  ELISA (Emacs Lisp Information System Assistant) is a system designed
-  to provide informative answers to user queries by leveraging a
-  Retrieval Augmented Generation (RAG) approach.
-
 
 [file:https://img.shields.io/badge/license-GPL_3-green.svg]
 <http://www.gnu.org/licenses/gpl-3.0.txt>
@@ -23,7 +19,54 @@
 [https://elpa.gnu.org/packages/elisa.svg]
 <https://elpa.gnu.org/packages/elisa.html>
 
-1.0.1 Data Sources and Processing
+1.1 Status: Deprecated
+──────────────────────
+
+  ELISA is no longer maintained.  The repository stays public so
+  existing setups keep working, and I am not planning any new features
+  or fixes.
+
+  I stopped developing ELISA because I moved to a different way of doing
+  retrieval in practice.  Chunking everything upfront into SQLite and
+  `sqlite-vss' (while keeping Ollama embeddings, Apache Tika, and a
+  separate reranker running) turned out to be brittle and slow compared
+  to letting an agent search and read documents directly through small
+  CLI tools.
+
+  If you want the setup that replaced ELISA for me, pair [ellama] with
+  these tools:
+
+  • [sandwalk] (and its stateless CLI `swq') for web search, page
+    fetching, local files, PDFs via Docling, optional local vector
+    indexes via `qmd', and multi-step research with saved snapshots and
+    citations.
+  • [texiq] for querying installed GNU Info manuals directly from Emacs
+    without indexing them first.
+  • [oq] for Org files and [mq] for Markdown, JSON, YAML, and office
+    documents.
+
+  The [Recommended CLI Tools and Skills] section in the `ellama' README
+  shows how to install them and wire up their skills.
+
+  ELISA (Emacs Lisp Information System Assistant) is a system designed
+  to provide informative answers to user queries by leveraging a
+  Retrieval Augmented Generation (RAG) approach.
+
+
+[ellama] <https://github.com/s-kostyaev/ellama>
+
+[sandwalk] <https://github.com/s-kostyaev/sandwalk>
+
+[texiq] <https://github.com/s-kostyaev/texiq>
+
+[oq] <https://github.com/s-kostyaev/oq>
+
+[mq] <https://github.com/muqsitnawaz/mq>
+
+[Recommended CLI Tools and Skills]
+<https://github.com/s-kostyaev/ellama#recommended-cli-tools-and-skills>
+
+1.1.1 Data Sources and Processing
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   ELISA can access and process information from multiple sources,
@@ -39,7 +82,7 @@
     access to a vast pool of publicly available information.
 
 
-1.0.2 RAG Methodology
+1.1.2 RAG Methodology
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   ELISA implements a RAG framework to process and respond to
@@ -55,7 +98,7 @@
      accurate answer to the user's question.
 
 
-1.0.3 Collections
+1.1.3 Collections
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   ELISA operates on collections. Collection has name and contains quotes
@@ -64,7 +107,7 @@
   relevant information to context and let LLM answer user query.
 
 
-1.0.4 PDF files support
+1.1.4 PDF files support
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   For pdf, doc and other complex documents support used [Apache Tika].
@@ -73,7 +116,7 @@
 [Apache Tika] <https://tika.apache.org>
 
 
-1.1 Installation
+1.2 Installation
 ────────────────
 
   You need emacs 29.2 or newer to use this package.
@@ -84,17 +127,17 @@
 
 [MELPA] <https://melpa.org/#/getting-started>
 
-1.1.1 System dependencies
+1.2.1 System dependencies
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
-◊ 1.1.1.1 Sqlite extensions
+◊ 1.2.1.1 Sqlite extensions
 
   Then you need to download `sqlite-vss'. You can do it manually from
   <https://github.com/asg017/sqlite-vss/releases> or by calling `M-x'
   `elisa-download-sqlite-vss'.
 
 
-◊ 1.1.1.2 Large language models
+◊ 1.2.1.2 Large language models
 
   You can use this package with different llm providers. By default it
   uses [ollama] provider both for embeddings and chat. If you ok with
@@ -138,7 +181,7 @@
   <https://github.com/ollama/ollama?tab=readme-ov-file#create-a-model>
 
 
-◊ 1.1.1.3 Complex documents
+◊ 1.2.1.3 Complex documents
 
   For pdf, doc etc. you need to run [Apache Tika] service locally. You
   can do it using docker:
@@ -151,7 +194,7 @@
   [Apache Tika] <https://tika.apache.org>
 
 
-◊ 1.1.1.4 Reranker
+◊ 1.2.1.4 Reranker
 
   Reranker disabled by default to decrease number of system
   dependencies, but it improves quality of retrieving and answers
@@ -162,7 +205,7 @@
   [here] <https://github.com/s-kostyaev/reranker>
 
 
-◊ 1.1.1.5 Web search provider
+◊ 1.2.1.5 Web search provider
 
   By defauld [duckduckgo] used for web search. But I prefer
   [searxng]. The simplest way to use searxng is [docker]. You need to
@@ -179,7 +222,7 @@
   <https://docs.searxng.org/admin/settings/settings_search.html#settings-search>
 
 
-◊ 1.1.1.6 Parse info manuals
+◊ 1.2.1.6 Parse info manuals
 
   Create index for builtin, external or all info manuals by one of this
   commands:
@@ -190,10 +233,10 @@
   This can take some time.
 
 
-1.2 Commands
+1.3 Commands
 ────────────
 
-1.2.1 elisa-chat
+1.3.1 elisa-chat
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Entrypoint. Makes hybrid search in enabled collections, add founded
@@ -201,7 +244,7 @@
   hood.
 
 
-1.2.2 elisa-download-sqlite-vss
+1.3.2 elisa-download-sqlite-vss
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Download [sqlite vss] extension to provide similarity search.
@@ -210,19 +253,19 @@
 [sqlite vss] <https://github.com/asg017/sqlite-vss>
 
 
-1.2.3 elisa-async-parse-builtin-manuals
+1.3.3 elisa-async-parse-builtin-manuals
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Parse builtin emacs info manuals asyncronously. Can take long time.
 
 
-1.2.4 elisa-async-parse-external-manuals
+1.3.4 elisa-async-parse-external-manuals
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Parse external emacs info manuals asyncronously. Can take long time.
 
 
-1.2.5 elisa-async-parse-all-manuals
+1.3.5 elisa-async-parse-all-manuals
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Parse all emacs info manuals asyncronously.
@@ -231,13 +274,13 @@
   index.
 
 
-1.2.6 elisa-web-search
+1.3.6 elisa-web-search
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Search the web and answer to user query based on found information.
 
 
-◊ 1.2.6.1 How it works
+◊ 1.3.6.1 How it works
 
   Search the web for user query. Create new collection with user query
   as name. Parse web pages to this new collection. Search in this
@@ -245,14 +288,14 @@
   query based on provided context.
 
 
-1.2.7 elisa-async-parse-directory
+1.3.7 elisa-async-parse-directory
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Parse directory as new collection. Can take long time. Works
   asyncronously and incrementally.
 
 
-1.2.8 elisa-reparse-current-collection
+1.3.8 elisa-reparse-current-collection
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Incrementally reparse current directory collection.  It does nothing
@@ -260,55 +303,55 @@
   asyncronously.
 
 
-1.2.9 elisa-create-empty-collection
+1.3.9 elisa-create-empty-collection
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Create new empty collection.
 
 
-1.2.10 elisa-add-file-to-collection
+1.3.10 elisa-add-file-to-collection
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Add file to collection.
 
 
-1.2.11 elisa-add-webpage-to-collection
+1.3.11 elisa-add-webpage-to-collection
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Add webpage to collection.
 
 
-1.2.12 elisa-enable-collection
+1.3.12 elisa-enable-collection
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Enable collection for `elisa-chat'.
 
 
-1.2.13 elisa-enable-all-collections
+1.3.13 elisa-enable-all-collections
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Enable all collections.
 
 
-1.2.14 elisa-disable-collection
+1.3.14 elisa-disable-collection
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Disable collection.
 
 
-1.2.15 elisa-disable-all-collections
+1.3.15 elisa-disable-all-collections
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Disable all collections.
 
 
-1.2.16 elisa-remove-collection
+1.3.16 elisa-remove-collection
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Removes collection and all its data from index.
 
 
-1.2.17 elisa-async-recalculate-embeddings
+1.3.17 elisa-async-recalculate-embeddings
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
   Recalculate embeddings asynchronously. Use it after changing
@@ -316,7 +359,7 @@
   with `elisa-batch-embeddings-enabled'.
 
 
-1.3 Configuration
+1.4 Configuration
 ─────────────────
 
   Example configuration.
@@ -357,10 +400,10 @@
   └────
 
 
-1.3.1 ELISA Custom Variables
+1.4.1 ELISA Custom Variables
 ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
 
-◊ 1.3.1.1 General Settings
+◊ 1.4.1.1 General Settings
 
   ⁃ `elisa-embeddings-provider':
     ‣ Description: LLM provider to generate embeddings for text.
@@ -392,7 +435,7 @@
     ‣ Default: "find"
 
 
-◊ 1.3.1.2 File System and Database Management
+◊ 1.4.1.2 File System and Database Management
 
   ⁃ `elisa-tar-executable':
     ‣ Type: String
@@ -413,7 +456,7 @@
     ‣ Description: Path to the SQLite Vector extension file.
 
 
-◊ 1.3.1.3 Text Processing and Semantic Splitting
+◊ 1.4.1.3 Text Processing and Semantic Splitting
 
   ⁃ `elisa-semantic-split-function':
     ‣ Type: Function
@@ -447,7 +490,7 @@
     ‣ Default: 300
 
 
-◊ 1.3.1.4 Web Search and Integration
+◊ 1.4.1.4 Web Search and Integration
 
   ⁃ `elisa-searxng-url':
     ‣ Type: String
@@ -477,7 +520,7 @@
     ‣ Default: 10
 
 
-◊ 1.3.1.5 Reranking
+◊ 1.4.1.5 Reranking
 
   ⁃ `elisa-breakpoint-threshold-amount':
     ‣ Type: Float
@@ -509,7 +552,7 @@
     ‣ Default: 20
 
 
-◊ 1.3.1.6 File Parsing and Exclusion
+◊ 1.4.1.6 File Parsing and Exclusion
 
   ⁃ `elisa-ignore-patterns-files':
     ‣ Type: List of strings
@@ -541,7 +584,7 @@
       "xlsm" "pdf" "epub" "msg" "odt" "odp" "ods" "odg" "docm")'
 
 
-◊ 1.3.1.7 ELISA Chat Collections
+◊ 1.4.1.7 ELISA Chat Collections
 
   ⁃ `elisa-enabled-collections':
     ‣ Type: List of strings
@@ -550,7 +593,7 @@
     ‣ Default: `("builtin manuals" "external manuals")'
 
 
-1.4 Contributions
+1.5 Contributions
 ─────────────────
 
   To contribute, submit a pull request or report a bug. This library is
