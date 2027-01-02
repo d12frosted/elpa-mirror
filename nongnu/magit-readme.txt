@@ -79,7 +79,7 @@ Magit and Git itself deserve to be called porcelains.
 
   We use [discussions] (not issues) for feature requests.  Please
   consider asking other users for help, where ever you like to hang out
-  with other Emacs users.  not every question can only be answered by
+  with other Emacs users.  Not every question can only be answered by
   the maintainer.
 
   Please consider supporting the maintainer, who makes a living

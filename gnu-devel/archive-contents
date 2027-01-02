@@ -280,13 +280,13 @@
       (:authors ("Jostein Kjønigsen" . "jostein@kjonigsen.net"))
       (:commit . "ed25295d9dc053564ebde0acedccfa6add303e8a"))])
  (bind-key
-  . [(2 4 1 0 20260408 145602) ((emacs (24 3)))
+  . [(2 4 1 0 20270101 12) ((emacs (24 3)))
      "A simple way to manage personal keybindings" tar
      ((:url . "https://github.com/jwiegley/use-package")
       (:keywords "keys" "keybinding" "config" "dotemacs" "extensions")
       (:maintainer "John Wiegley" . "johnw@newartisans.com")
       (:authors ("John Wiegley" . "johnw@newartisans.com"))
-      (:commit . "1df537e8eb22ef3aa6165428c8387f2bba9ba907"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (blist
   . [(0 6 0 20250210 24138) ((ilist (0 4)) (emacs (24)))
      "Display bookmarks in an ibuffer way" tar
@@ -347,13 +347,13 @@
       (:url . "https://elpa.gnu.org/packages/brief.html")
       (:commit . "58c2f484100fecd89248c476e3baf222cda5c7c7"))])
  (buffer-env
-  . [(0 6 0 20260604 5) ((emacs (27 1)) (compat (29 1)))
+  . [(0 7 0 20270101 0) ((emacs (27 1)) (compat (31 1)))
      "Buffer-local process environments" tar
      ((:url . "https://github.com/astoff/buffer-env")
       (:keywords "processes" "tools")
       (:maintainer "Augusto Stoffel" . "arstoffel@gmail.com")
       (:authors ("Augusto Stoffel" . "arstoffel@gmail.com"))
-      (:commit . "81968582b2dbfd5171b57206b44a4bb8fc31cc69"))])
+      (:commit . "1d6415d59e7b3c1f0544a05da9715d5f08de18c2"))])
  (buffer-expose
   . [(0 4 3 0 20190429 135558) ((emacs (25)) (cl-lib (0 5)))
      "Visual buffer switching using a window grid" tar
@@ -555,11 +555,11 @@
 		("Daniel Mendler" . "mail@daniel-mendler.de"))
       (:commit . "90880f81419577e1d3f68424d2a3adf31e6d663e"))])
  (cond-star
-  . [(1 1 0 20261218 6) ((emacs (24 3)))
+  . [(1 1 0 20270101 7) ((emacs (24 3)))
      "Extended form of `cond' construct" tar
      ((:maintainer "Richard Stallman" . "rms@gnu.org")
       (:url . "https://elpa.gnu.org/packages/cond-star.html")
-      (:commit . "00792d2bfdf7ee57cef9fd2966f971a5afce5258"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (constants
   . [(2 11 1 0 20240827 95043) ((emacs (24 1)))
      "Enter definition of constants into source code" tar
@@ -635,14 +635,14 @@
       (:authors ("Oleh Krehel" . "ohwoeowho@gmail.com"))
       (:commit . "6f06e2e3d0bdb0b3ce51429bd9b71a8ba49e9132"))])
  (cperl-mode
-  . [(33 0 0 0 20261130 1) ((emacs (26 1)))
+  . [(33 0 0 0 20270101 2) ((emacs (26 1)))
      "Perl code editing commands" tar
      ((:url . "https://elpa.gnu.org/packages/cperl-mode.html")
       (:keywords "languages")
       (:maintainer nil . "emacs-devel@gnu.org")
       (:authors ("Ilya Zakharevich" . "ilyaz@cpan.org")
 		("Jonathan Rockway" . "jon@jrock.us"))
-      (:commit . "9bf212f7a51f1130c323a9b90a256e622d825027"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (cpio-mode
   . [(0 17 0 20241101 133717) ((emacs (24 5)))
      "Handle cpio archives in the style of dired" tar
@@ -782,12 +782,12 @@
       (:authors ("Protesilaos" . "info@protesilaos.com"))
       (:commit . "971772dabaf4c9d034ace546333c68e83c779f13"))])
  (denote-journal
-  . [(0 3 0 0 20261230 6) ((emacs (28 1)) (denote (4 0 0)))
+  . [(0 3 0 0 20270101 8) ((emacs (28 1)) (denote (4 0 0)))
      "Convenience functions for daily journaling with Denote" tar
      ((:url . "https://github.com/protesilaos/denote-journal")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "6d321dfc8e74d867766fe87376ef4594b50a336d"))])
+      (:commit . "9d3192630330a94dc378cf86e0c46e1d50ec7f3b"))])
  (denote-markdown
   . [(0 3 0 0 20261230 5) ((emacs (28 1)) (denote (4 0 0)))
      "Extensions that better integrate Denote with Markdown" tar
@@ -849,13 +849,13 @@
       (:authors ("Niklas Eklund" . "niklas.eklund@posteo.net"))
       (:commit . "6b64d4d8064cee781e071e825857b442ea96c3d9"))])
  (devdocs
-  . [(0 7 0 20261229 7) ((emacs (28 1)) (compat (30 1)))
+  . [(0 8 0 20270101 0) ((emacs (28 1)) (compat (30 1)))
      "Emacs viewer for DevDocs" tar
      ((:url . "https://github.com/astoff/devdocs.el")
       (:keywords "help")
       (:maintainer "Augusto Stoffel" . "arstoffel@gmail.com")
       (:authors ("Augusto Stoffel" . "arstoffel@gmail.com"))
-      (:commit . "6423b8c5eaf9342158574edb406c5dd4c25a8c81"))])
+      (:commit . "fae2048871ad429a7981b2a089e6934169fba2a1"))])
  (devicetree-ts-mode
   . [(0 3 0 20240117 132538) ((emacs (29 1)))
      "Tree-sitter support for DTS" tar
@@ -932,13 +932,13 @@
       (:authors ("Clemens Radermacher" . "clemera@posteo.net"))
       (:commit . "91d57e3a4c5104c66a3abc18e281ee55e8979176"))])
  (dired-preview
-  . [(0 7 0 0 20261230 5) ((emacs (28 1)))
+  . [(0 7 0 0 20270101 6) ((emacs (28 1)))
      "Automatically preview files in Dired" tar
      ((:url . "https://github.com/protesilaos/dired-preview")
       (:keywords "files" "convenience")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "ea80da017cf77532249be5c2378fb746a903d504"))])
+      (:commit . "1c24816e3480b96780d930ddc0eebef5099c617c"))])
  (dired-sidebar
   . [(2 0 1 0 20260806 3) ((emacs (29 1)) (compat (30 0 0 0)))
      "Tree browser leveraging dired" tar
@@ -1018,21 +1018,21 @@
       (:url . "https://elpa.gnu.org/packages/docbook.html")
       (:commit . "9b7c2dbae38b523442f7c1155bc4e3db16a0c49f"))])
  (doric-themes
-  . [(1 4 0 0 20270101 13) ((emacs (28 1)) (modus-themes (5 0 0)))
+  . [(1 4 0 0 20270101 14) ((emacs (28 1)) (modus-themes (5 0 0)))
      "Highly legible minimalist themes with precise typography" tar
      ((:url . "https://github.com/protesilaos/doric-themes")
       (:keywords "faces" "theme" "accessibility")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "b362d0bc76574fc1e7709cc5874da1b3796022c8"))])
+      (:commit . "95217c51c97d18e7262ddb851b6ef82609c5bc87"))])
  (drepl
-  . [(0 4 0 20260715 8) ((emacs (29 1)) (comint-mime (0 7)))
+  . [(0 5 0 20270101 0) ((emacs (29 1)) (comint-mime (0 7)))
      "REPL protocol for the dumb terminal" tar
      ((:url . "https://github.com/astoff/drepl")
       (:keywords "languages" "processes")
       (:maintainer "Augusto Stoffel" . "arstoffel@gmail.com")
       (:authors ("Augusto Stoffel" . "arstoffel@gmail.com"))
-      (:commit . "f8a9239a42962c150c4dce2353e9cf1b5dc504cf"))])
+      (:commit . "7cadb91c405bbe51f8b1fd29dc37f0b1f19bd346"))])
  (dts-mode
   . [(1 0 0 20221221 75311) ((emacs (24)))
      "Major mode for Device Tree source files" tar
@@ -1099,15 +1099,15 @@
       (:authors ("Eduardo Ochs" . "eduardoochs@gmail.com"))
       (:commit . "99f4aaac913afa786e5aee20713662bb55e5f9f8"))])
  (ef-themes
-  . [(2 3 0 0 20261230 2) ((emacs (28 1)) (modus-themes (5 0 0)))
+  . [(2 3 0 0 20270101 3) ((emacs (28 1)) (modus-themes (5 0 0)))
      "Colorful and legible themes" tar
      ((:url . "https://github.com/protesilaos/ef-themes")
       (:keywords "faces" "theme" "accessibility")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "018e5bd51c8b934e945c43cc1915d27d50a32820"))])
+      (:commit . "fd85757b0001ecafe7e4aba36761461e698c7616"))])
  (eglot
-  . [(1 27 0 20261212 1)
+  . [(1 27 0 20270101 2)
      ((emacs (26 3)) (eldoc (1 16 0)) (external-completion (0 1))
       (flymake (1 4 8)) (jsonrpc (1 0 31)) (project (0 11 2))
       (refactor (0 1 2)) (seq (2 23)) (xref (1 8 0)))
@@ -1116,7 +1116,7 @@
       (:keywords "convenience" "languages")
       (:maintainer "João Távora" . "joaotavora@gmail.com")
       (:authors ("João Távora" . "joaotavora@gmail.com"))
-      (:commit . "93fd5a4af1bcb103be767825f978e990106ed5fa"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (el-job
   . [(2 7 4 0 20260306 64315) ((emacs (29 1)))
      "Contrived way to call a function using all CPU cores" tar
@@ -1135,13 +1135,13 @@
       (:url . "https://elpa.gnu.org/packages/el-search.html")
       (:commit . "0e146d1963da1e3a3d0fa184b9093da805fed2e3"))])
  (eldoc
-  . [(1 16 0 0 20261207 7) ((emacs (26 3)))
+  . [(1 16 0 0 20270101 8) ((emacs (26 3)))
      "Show function arglist or variable docstring in echo area" tar
      ((:keywords "extensions")
       (:maintainer "Noah Friedman" . "friedman@splode.com")
       (:authors ("Noah Friedman" . "friedman@splode.com"))
       (:url . "https://elpa.gnu.org/packages/eldoc.html")
-      (:commit . "8f05a4a1b45092e3b04ae962971e21193e74a12e"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (electric-spacing
   . [(5 0 0 20201201 154407) nil
      "Insert operators with surrounding spaces smartly" tar
@@ -1150,7 +1150,7 @@
       (:url . "https://elpa.gnu.org/packages/electric-spacing.html")
       (:commit . "60b1e298a78d679be99399bc57f53ec15d00eacf"))])
  (elisa
-  . [(1 2 0 0 20261218 3)
+  . [(1 2 0 0 20270101 8)
      ((emacs (29 2)) (ellama (0 11 2)) (llm (0 18 1)) (async (1 9 8))
       (plz (0 9)))
      "Emacs Lisp Information System Assistant" tar
@@ -1158,7 +1158,7 @@
       (:keywords "help" "local" "tools")
       (:maintainer "Sergey Kostyaev" . "sskostyaev@gmail.com")
       (:authors ("Sergey Kostyaev" . "sskostyaev@gmail.com"))
-      (:commit . "80f839061324a2ae352241ff299ef20ba3bf5791"))])
+      (:commit . "3a634396c6e2a5b302bd6b98a18d315148685a97"))])
  (elisp-benchmarks
   . [(1 16 0 20250424 171436) nil "elisp benchmarks collection" tar
      ((:keywords "languages" "lisp")
@@ -1167,7 +1167,7 @@
       (:url . "https://elpa.gnu.org/packages/elisp-benchmarks.html")
       (:commit . "583951606e4e19fd53acd8c5691210b9acb524d7"))])
  (ellama
-  . [(1 44 3 0 20261231 1)
+  . [(1 44 3 0 20270101 8)
      ((emacs (28 1)) (llm (0 33 0)) (plz (0 8)) (transient (0 7))
       (compat (29 1)) (yaml (1 2 3)))
      "Tool for interacting with LLMs" tar
@@ -1175,7 +1175,7 @@
       (:keywords "help" "local" "tools")
       (:maintainer "Sergey Kostyaev" . "sskostyaev@gmail.com")
       (:authors ("Sergey Kostyaev" . "sskostyaev@gmail.com"))
-      (:commit . "ab01c00a2e10523443f483173453e3841739434b"))])
+      (:commit . "25fb4ed32f86b9f66f89edcb229b5062fed533bc"))])
  (emacs-gc-stats
   . [(1 4 2 0 20231206 152254) ((emacs (25 1)))
      "Collect Emacs GC statistics" tar
@@ -1267,14 +1267,14 @@
       (:url . "https://elpa.gnu.org/packages/epoch-view.html")
       (:commit . "7a9773a8b55491bd47f23dfdb6c4224f5cc8e50c"))])
  (erc
-  . [(5 7 -4 0 20261220 30) ((emacs (27 1)) (compat (31)))
+  . [(5 7 -4 0 20270101 31) ((emacs (27 1)) (compat (31)))
      "An Emacs Internet Relay Chat client" tar
      ((:url . "https://www.gnu.org/software/emacs/erc.html")
       (:keywords "irc" "chat" "client" "internet")
       (:maintainer ("Amin Bandali" . "bandali@gnu.org")
 		   ("F. Jason Park" . "jp@neverwas.me"))
       (:authors ("Alexander L. Belikoff" . "alexander@belikoff.net"))
-      (:commit . "41b89a5c318b830e098e80776791b31c7c423b16"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (ergoemacs-mode
   . [(5 16 10 12 0 20260811 462)
      ((emacs (24 1)) (cl-lib (0 5)) (nadvice (0 4)))
@@ -1289,7 +1289,7 @@
 		 . "storm@cua.dk"))
       (:commit . "5e83523752a47231af64c352fe4af57ad44dc456"))])
  (ess
-  . [(26 12 0 0 20261231 0) ((emacs (25 1))) "Emacs Speaks Statistics"
+  . [(26 12 0 0 20270101 1) ((emacs (25 1))) "Emacs Speaks Statistics"
      tar
      ((:url . "https://ess.r-project.org/")
       (:maintainer "ESS Core Team" . "ESS-core@r-project.org")
@@ -1305,7 +1305,7 @@
 		("Vitalie Spinu" . "spinuvit@gmail.com")
 		("Lionel Henry" . "lionel.hry@gmail.com")
 		("J. Alexander Branham" . "alex.branham@gmail.com"))
-      (:commit . "981b4e8b2b3c3f97557188365fdbba77dc776bea"))])
+      (:commit . "2bc2b8a529557a0a31054111e36f77b890b7bfc5"))])
  (excorporate
   . [(1 1 3 0 20250627 211849)
      ((fsm (0 2 1)) (soap-client (3 2 0)) (url-http-ntlm (2 0 6))
@@ -1331,12 +1331,12 @@
       (:authors ("Yuan Fu" . "casouri@gmail.com"))
       (:commit . "a2d8d7549bcf3de4fa204677b95af1ee5cc7c950"))])
  (external-completion
-  . [(0 1 0 20260501 92309) ((emacs (26 1)))
+  . [(0 1 0 20270101 16) ((emacs (26 1)))
      "Let external tools control completion style" tar
      ((:maintainer "João Távora" . "joaotavora@gmail.com")
       (:authors ("Stefan Monnier" . "monnier@iro.umontreal.ca"))
       (:url . "https://elpa.gnu.org/packages/external-completion.html")
-      (:commit . "92788f3be43b43f82876b9d0e263d5e55d00ec0e"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (exwm
   . [(0 35 0 20260718 3) ((emacs (29 1)) (xelb (0 23)) (compat (31)))
      "Emacs X Window Manager" tar
@@ -1394,14 +1394,14 @@
       (:url . "https://elpa.gnu.org/packages/flylisp.html")
       (:commit . "7295025f4c0571013142dfb9cc1a893fff79904b"))])
  (flymake
-  . [(1 4 8 0 20261212 2)
+  . [(1 4 8 0 20270101 3)
      ((emacs (26 1)) (eldoc (1 14 0)) (project (0 11 1)))
      "A universal on-the-fly syntax checker" tar
      ((:keywords "c" "languages" "tools")
       (:maintainer "Spencer Baugh" . "sbaugh@janestreet.com")
       (:authors ("Pavel Kobyakov" . "pk_at_work@yahoo.com"))
       (:url . "https://elpa.gnu.org/packages/flymake.html")
-      (:commit . "93fd5a4af1bcb103be767825f978e990106ed5fa"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (flymake-clippy
   . [(1 1 0 0 20250323 141048) ((emacs (27)))
      "Flymake backend for Clippy" tar
@@ -1437,12 +1437,12 @@
       (:authors ("Manuel Uberti" . "manuel.uberti@mailbox.org"))
       (:commit . "45726057e5df8907a76f0d43e72c479d4ff8ecfd"))])
  (fontaine
-  . [(3 1 0 0 20261230 4) ((emacs (29 1)))
+  . [(3 1 0 0 20270101 5) ((emacs (29 1)))
      "Set font configurations using presets" tar
      ((:url . "https://github.com/protesilaos/fontaine")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "2d72729e09a83972b8731f48cd2417b62707881f"))])
+      (:commit . "0a30231870e2783fc90c7d54464b2295038a2b49"))])
  (forgejo
   . [(0 2 3 0 20260715 17) ((emacs (29 1)) (keymap-popup (0 2 1)))
      "Emacs Forgejo Front-end" tar
@@ -1926,12 +1926,12 @@
       (:url . "https://elpa.gnu.org/packages/json-mode.html")
       (:commit . "2eb4b83db23e61fa2112688148aeedbacfc3c18e"))])
  (jsonrpc
-  . [(1 0 31 0 20261212 0) ((emacs (25 2))) "JSON-RPC library" tar
+  . [(1 0 31 0 20270101 1) ((emacs (25 2))) "JSON-RPC library" tar
      ((:keywords "processes" "languages" "extensions")
       (:maintainer "João Távora" . "joaotavora@gmail.com")
       (:authors ("João Távora" . "joaotavora@gmail.com"))
       (:url . "https://elpa.gnu.org/packages/jsonrpc.html")
-      (:commit . "93fd5a4af1bcb103be767825f978e990106ed5fa"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (jumpc
   . [(3 1 0 20231015 14814) nil "jump to previous insertion points"
      tar
@@ -2030,13 +2030,13 @@
       (:url . "https://elpa.gnu.org/packages/lentic-server.html")
       (:commit . "732b88e7a183707ba65c38e8b3517cac42572644"))])
  (let-alist .
-   [(1 0 6 0 20260523 93734) ((emacs (24 1)))
+   [(1 0 6 0 20270101 19) ((emacs (24 1)))
     "Easily let-bind values of an assoc-list by their names" tar
     ((:keywords "extensions" "lisp")
      (:maintainer "Artur Malabarba" . "emacs@endlessparentheses.com")
      (:authors ("Artur Malabarba" . "emacs@endlessparentheses.com"))
      (:url . "https://elpa.gnu.org/packages/let-alist.html")
-     (:commit . "a96fc7d5465f97908a9a6d5d2cf3be8cbf6b0ebe"))])
+     (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (lex
   . [(1 3 0 20260601 0) nil "Lexical analyser construction" tar
      ((:maintainer "Stefan Monnier" . "monnier@iro.umontreal.ca")
@@ -2044,13 +2044,13 @@
       (:url . "https://elpa.gnu.org/packages/lex.html")
       (:commit . "ccbfa1da2d773e07c9f1e0451b70b23f721fa7d5"))])
  (lin
-  . [(2 0 0 0 20261230 11) ((emacs (27 1)))
+  . [(2 0 0 0 20270101 12) ((emacs (27 1)))
      "Make `hl-line-mode' more suitable for selection interfaces" tar
      ((:url . "https://github.com/protesilaos/lin")
       (:keywords "convenience" "faces" "theme")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "205aa853592ddea5d6496203e4543ca926293519"))])
+      (:commit . "e6b805fc4d8ec2a35b200b191d1a6d2127c57c2a"))])
  (lisp-ts-mode
   . [(0 4 0 0 20261107 10)
      ((emacs (30 2)) (cond-star (1 0)) (compat (31)))
@@ -2127,14 +2127,14 @@
        ("Alexey Veretennikov" . "alexey.veretennikov@gmail.com"))
       (:commit . "f47c53a24a9d262898517c71284337821dad7ea9"))])
  (logos
-  . [(1 2 0 0 20261230 11) ((emacs (27 1)))
+  . [(1 2 0 0 20270101 12) ((emacs (27 1)))
      "Simple focus mode and extras" tar
      ((:url . "https://github.com/protesilaos/logos")
       (:keywords "convenience" "focus" "writing" "presentation"
 		 "narrowing")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "90a31ef759da510257f7f428e75fe622a44ef92c"))])
+      (:commit . "0d4f6b770a0651c7dceef5c089633d7c96bc2638"))])
  (luwak
   . [(1 0 0 0 20221125 50733) ((emacs (28)))
      "Web browser based on lynx -dump." tar
@@ -2155,13 +2155,13 @@
       (:url . "https://elpa.gnu.org/packages/m-buffer.html")
       (:commit . "5e7714835b2289f61dad24c0b5cf98d28fc313b0"))])
  (map
-  . [(3 3 1 0 20260420 130325) ((emacs (26)))
-     "Map manipulation functions" tar
+  . [(3 3 1 0 20270101 16) ((emacs (26))) "Map manipulation functions"
+     tar
      ((:keywords "extensions" "lisp")
       (:maintainer nil . "emacs-devel@gnu.org")
       (:authors ("Nicolas Petton" . "nicolas@petton.fr"))
       (:url . "https://elpa.gnu.org/packages/map.html")
-      (:commit . "1b2a8de314ae7d6cc530884f272e95f64b93e81b"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (marginalia
   . [(2 13 0 20261222 8) ((emacs (29 1)) (compat (31)))
      "Enrich existing commands with completion annotations" tar
@@ -2188,13 +2188,13 @@
       (:authors ("Vitalie Spinu" . "spinuvit@gmail.com"))
       (:commit . "ac3eb053d3b576fcdd192b0ac6ad5090ea3a7079"))])
  (mathjax
-  . [(0 1 0 20261229 6) ((emacs (27 1)))
+  . [(0 2 0 20270101 0) ((emacs (27 1)))
      "Render formulas using MathJax" tar
      ((:url . "https://github.com/astoff/mathjax.el")
       (:keywords "tex" "text" "tools")
       (:maintainer "Augusto Stoffel" . "arstoffel@gmail.com")
       (:authors ("Augusto Stoffel" . "arstoffel@gmail.com"))
-      (:commit . "b895e3f4774ed5bc1fcf9b7fe4bc56ba16f294d0"))])
+      (:commit . "6e7258001c72b5cd9a996bf520760fbac94dac51"))])
  (mathsheet
   . [(1 3 0 20250928 180349) ((peg (1 0)) (emacs (28 1)))
      "Generate dynamic math worksheets" tar
@@ -2215,12 +2215,12 @@
 		("Eric M. Ludlam" . "eludlam@mathworks.com"))
       (:commit . "964700da96dc80f2331c0f8f4648ee125007622d"))])
  (mct
-  . [(1 1 1 0 20261016 3) ((emacs (29 4)))
+  . [(1 1 1 0 20270101 6) ((emacs (29 4)))
      "Minibuffer Confines Transcended" tar
      ((:url . "https://github.com/protesilaos/mct")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "9d59109bb1b16f4891debf40a41077daaabdb043"))])
+      (:commit . "3e830bcb0595ac42f5f726d42b30711a5344c7dc"))])
  (memory-usage
   . [(0 2 0 20201201 223908) nil
      "Analyze the memory usage of Emacs in various ways" tar
@@ -2268,14 +2268,14 @@
       (:url . "https://elpa.gnu.org/packages/minibuffer-line.html")
       (:commit . "aa52e9402052363bddd4ea3d1d82195c692fb977"))])
  (minimail
-  . [(0 5 0 20261127 3)
+  . [(0 6 0 20270101 0)
      ((emacs (30 1)) (compat (31)) (transient (0 12)))
      "Simple, non-blocking IMAP email client" tar
      ((:url . "https://codeberg.org/astoff/minimail")
       (:keywords "mail")
       (:maintainer "Augusto Stoffel" . "arstoffel@gmail.com")
       (:authors ("Augusto Stoffel" . "arstoffel@gmail.com"))
-      (:commit . "482e678202ace44ba73c69fe652a219ae1fac693"))])
+      (:commit . "841b8c76546b618ae25cf1108044194def7d8606"))])
  (minimap
   . [(1 4 0 20201201 162630) nil
      "Sidebar showing a \"mini-map\" of a buffer" tar
@@ -2306,13 +2306,13 @@
       (:maintainer "Nicolas P. Rougier" . "Nicolas.Rougier@inria.fr")
       (:commit . "dc0bd20750f34340448ba1c7be4ed2b62af0f78c"))])
  (modus-themes
-  . [(5 3 0 0 20261231 107) ((emacs (28 1)))
+  . [(5 3 0 0 20270101 108) ((emacs (28 1)))
      "Elegant, highly legible and customizable themes" tar
      ((:url . "https://github.com/protesilaos/modus-themes")
       (:keywords "faces" "theme" "accessibility")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "7c87b02cd40b40c32157978a6e78a4296f4d19ff"))])
+      (:commit . "807344cd2a12a99ee2f80753bd69e666c510049f"))])
  (modus-vague
   . [(0 2 4 0 20261110 2) ((emacs (30 1)) (modus-themes (5 3 0)))
      "Emacs port of the popular vague theme" tar
@@ -2435,21 +2435,21 @@
       (:authors ("John Heidemann" . "johnh@isi.edu"))
       (:commit . "2a25d79f7e5d9ab7298ba40e11e78d1f2ded06d2"))])
  (notmuch-indicator
-  . [(1 3 0 0 20261230 6) ((emacs (27 1)))
+  . [(1 3 0 0 20270101 7) ((emacs (27 1)))
      "Display mode line indicator with notmuch-count(1) output" tar
      ((:url . "https://github.com/protesilaos/notmuch-indicator")
       (:keywords "convenience" "mail")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "6693d33297824657a94d2a4dfa6e933128614e5e"))])
+      (:commit . "467480adba223c0243bf6fd27c4c6607a8c69968"))])
  (ntlm
-  . [(2 1 0 0 20260101 125434) ((emacs (27 1)))
+  . [(2 1 0 0 20270101 28) ((emacs (27 1)))
      "NTLM (NT LanManager) authentication support" tar
      ((:keywords "ntlm" "sasl" "comm")
       (:maintainer "Thomas Fitzsimmons" . "fitzsim@fitzsim.org")
       (:authors ("Taro Kawagishi" . "tarok@transpulse.org"))
       (:url . "https://elpa.gnu.org/packages/ntlm.html")
-      (:commit . "17ddfd66e65c19f44dee41ee1b7ee1ce23ef3ed2"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (num3-mode
   . [(1 5 0 20221221 81242) nil
      "highlight groups of digits in long numbers" tar
@@ -2515,13 +2515,13 @@
       (:authors ("Omar Antolín Camarena" . "omar@matem.unam.mx"))
       (:commit . "d177e267f07817a6cb590a81b4ff4e2fca0ce76a"))])
  (org
-  . [(10 0 -1 0 20261230 1393) ((emacs (28 2)) (compat (31)))
+  . [(10 0 -1 0 20270101 1424) ((emacs (28 2)) (compat (31)))
      "Outline-based notes management and organizer" tar
      ((:url . "https://orgmode.org")
       (:keywords "outlines" "hypermedia" "calendar" "text")
       (:maintainer "Ihor Radchenko" . "yantar92@posteo.net")
       (:authors ("Carsten Dominik" . "carsten.dominik@gmail.com"))
-      (:commit . "22c37e0161bd761e37ae5aca5ce76f4d12421516"))])
+      (:commit . "478a516c2e785738170b6159a0b1d6e2c79168b1"))])
  (org-agenda-notify
   . [(1 1 4 0 20261230 0) ((emacs (27 1)))
      "Get desktop notifications for Org agenda events" tar
@@ -2767,13 +2767,13 @@
       (:authors ("Adam Porter" . "adam@alphapapa.net"))
       (:commit . "e2d07838e3b64ee5ebe59d4c3c9011adefb7b58e"))])
  (plz-event-source
-  . [(0 1 5 -1 0 20261231 6) ((emacs (26 3)) (plz-media-type (0 2 4)))
+  . [(0 2 1 -1 0 20270101 0) ((emacs (26 3)) (plz-media-type (0 2 5)))
      "Plz Event Source" tar
      ((:url . "https://github.com/r0man/plz-event-source")
       (:keywords "comm" "network" "http")
       (:maintainer "r0man" . "roman@burningswell.com")
       (:authors ("r0man" . "roman@burningswell.com"))
-      (:commit . "7bbd6cfd11a84fe3178ce58313907ee8a7b8b85d"))])
+      (:commit . "3b7c626765d9317ee021b1f21661fe5929795670"))])
  (plz-media-type
   . [(0 2 6 -1 0 20261231 0) ((emacs (26 3)) (plz (0 9 1)))
      "Plz Media Types" tar
@@ -2871,10 +2871,10 @@
       (:authors ("Paul D. Nelson" . "nelson.paul.david@gmail.com"))
       (:commit . "731d92247aab0a51c208d0fe196db3dec0d1b2e9"))])
  (project
-  . [(0 12 0 0 20261218 2) ((emacs (26 1)) (xref (1 7 0)))
+  . [(0 12 0 0 20270101 3) ((emacs (26 1)) (xref (1 7 0)))
      "Operations on the current project" tar
      ((:url . "https://elpa.gnu.org/packages/project.html")
-      (:commit . "00792d2bfdf7ee57cef9fd2966f971a5afce5258"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (psgml
   . [(1 3 5 0 20221229 184738) nil
      "SGML-editing mode with parsing support" tar
@@ -2893,13 +2893,13 @@
       (:url . "https://elpa.gnu.org/packages/pspp-mode.html")
       (:commit . "faf56c519049f0fbce3ab0a57e90702dd9f82da4"))])
  (pulsar
-  . [(1 4 1 0 20261230 10) ((emacs (28 1)))
+  . [(1 4 1 0 20270101 11) ((emacs (28 1)))
      "Pulse highlight on demand or after select functions" tar
      ((:url . "https://github.com/protesilaos/pulsar")
       (:keywords "convenience" "pulse" "highlight")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "4756d7137fc194ae9eff844d05f9b6d9c5fbc058"))])
+      (:commit . "dcfdf5857bc2869ede758cbdf81ccf6b7f534334"))])
  (pyim
   . [(5 3 6 0 20261113 4) ((emacs (27 1)) (async (1 6)) (xr (1 13)))
      "A Chinese input method support quanpin, shuangpin, wubi, cangjie and rime."
@@ -2920,13 +2920,13 @@
       (:authors ("Feng Shu" . "tumashu@163.com"))
       (:commit . "55d9b324831b0fc79ff62f1c6f21aad72341a114"))])
  (python
-  . [(0 30 0 20261130 58) ((emacs (29 1)) (compat (29 1 1 0)))
+  . [(0 30 0 20270101 59) ((emacs (29 1)) (compat (29 1 1 0)))
      "Python's flying circus support for Emacs" tar
      ((:url . "https://github.com/fgallina/python.el")
       (:keywords "languages")
       (:maintainer nil . "emacs-devel@gnu.org")
       (:authors ("Fabián E. Gallina" . "fgallina@gnu.org"))
-      (:commit . "9bf212f7a51f1130c323a9b90a256e622d825027"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (qrencode
   . [(1 7 -2 2 0 20261105 1) ((emacs (25 1))) "QRCode encoder" tar
      ((:url . "https://github.com/ruediger/qrencode-el")
@@ -3096,13 +3096,13 @@
       (:authors ("Jose E. Marchesi" . "jemarch@gnu.org"))
       (:commit . "504e07da054afd584b205d5e18bd6cbe24707f83"))])
  (refactor
-  . [(0 1 2 0 20261212 0) ((emacs (26 3)) (eldoc (1 14 0)))
+  . [(0 1 2 0 20270101 1) ((emacs (26 3)) (eldoc (1 14 0)))
      "Language-agnostic refactoring interface" tar
      ((:keywords "convenience" "languages")
       (:maintainer "João Távora" . "joaotavora@gmail.com")
       (:authors ("João Távora" . "joaotavora@gmail.com"))
       (:url . "https://elpa.gnu.org/packages/refactor.html")
-      (:commit . "93fd5a4af1bcb103be767825f978e990106ed5fa"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (register-list
   . [(0 1 0 20250213 102055) nil "Interactively list/edit registers"
      tar
@@ -3261,13 +3261,13 @@
       (:authors ("Alex Kost" . "alezost@gmail.com"))
       (:commit . "52f4d32080cca50da0f88b2141d597827c7341cf"))])
  (show-font
-  . [(1 0 0 0 20261230 5) ((emacs (29 1)))
+  . [(1 0 0 0 20270101 6) ((emacs (29 1)))
      "Show font features in a buffer" tar
      ((:url . "https://github.com/protesilaos/show-font")
       (:keywords "convenience" "writing" "font")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "6c381e17610e9c09210624591b546d460bc94431"))])
+      (:commit . "c0608e1168209f9153d26ebd6be8faa3b6683827"))])
  (sisu-mode
   . [(7 1 8 0 20221221 82114) nil "Major mode for SiSU markup text"
      tar
@@ -3338,21 +3338,21 @@
       (:url . "https://elpa.gnu.org/packages/sml-mode.html")
       (:commit . "39ad5243eb761821e5342ed8cf1ba111d2492f48"))])
  (so-long
-  . [(1 1 2 0 20260816 24) ((emacs (24 4)))
+  . [(1 1 2 0 20270101 25) ((emacs (24 4)))
      "Say farewell to performance problems with minified code." tar
      ((:url . "https://savannah.nongnu.org/projects/so-long")
       (:keywords "convenience")
       (:maintainer "Phil Sainty" . "psainty@orcon.net.nz")
       (:authors ("Phil Sainty" . "psainty@orcon.net.nz"))
-      (:commit . "88cb65aae52e6a6c7adb82d067c8a20189393f61"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (soap-client
-  . [(3 2 3 0 20260310 104821) ((emacs (24 1)) (cl-lib (0 6 1)))
+  . [(3 2 3 0 20270101 10) ((emacs (24 1)) (cl-lib (0 6 1)))
      "Access SOAP web services" tar
      ((:url . "https://github.com/alex-hhh/emacs-soap-client")
       (:keywords "soap" "web-services" "comm" "hypermedia")
       (:maintainer "Alexandru Harsanyi" . "AlexHarsanyi@gmail.com")
       (:authors ("Alexandru Harsanyi" . "AlexHarsanyi@gmail.com"))
-      (:commit . "1bae55cdbfed5b8a8b5a289edb42aac229f02f95"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (sokoban
   . [(1 4 9 0 20220928 185052) ((emacs (23 1)) (cl-lib (0 5)))
      "Implementation of Sokoban for Emacs." tar
@@ -3370,13 +3370,13 @@
       (:authors ("Artur Malabarba" . "emacs@endlessparentheses.com"))
       (:commit . "04186129f2dccf48e288639b78adeb9c0e94be54"))])
  (spacious-padding
-  . [(0 9 2 0 20261230 2) ((emacs (28 1)))
+  . [(0 9 2 0 20270101 3) ((emacs (28 1)))
      "Increase the padding/spacing of frames and windows" tar
      ((:url . "https://github.com/protesilaos/spacious-padding")
       (:keywords "convenience" "focus" "writing" "presentation")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "91281bb9c35a534c7f7789b0ddf576beafdd2aaf"))])
+      (:commit . "5653ab663047d5f84abe1d5a50ed1730655c843b"))])
  (speedrect
   . [(0 7 0 20241220 133155) ((emacs (29 1)) (compat (30)))
      "Fast modal rectangle commands" tar
@@ -3439,13 +3439,13 @@
       (:authors ("Christian Johansson" . "christian@cvj.se"))
       (:commit . "d33b081828c9a13730ff2af8dc548ad6eeeea61f"))])
  (standard-themes
-  . [(3 0 2 0 20261230 35) ((emacs (28 1)) (modus-themes (5 0 0)))
+  . [(3 0 2 0 20270101 36) ((emacs (28 1)) (modus-themes (5 0 0)))
      "Like the default theme but more consistent" tar
      ((:url . "https://github.com/protesilaos/standard-themes")
       (:keywords "faces" "theme" "accessibility")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "b807398595511f74840245aa93765b3714769587"))])
+      (:commit . "b77621b5c00cae7a2792b728aa28a8d6f3f99921"))])
  (stream
   . [(2 4 0 0 20250102 122330) ((emacs (25)))
      "Implementation of streams" tar
@@ -3455,22 +3455,22 @@
       (:url . "https://elpa.gnu.org/packages/stream.html")
       (:commit . "b9b3ad5c38063703cfa5a06522031e631c49b7e3"))])
  (substitute
-  . [(0 6 1 0 20261230 6) ((emacs (27 1)))
+  . [(0 6 1 0 20270101 7) ((emacs (27 1)))
      "Efficiently replace targets in the buffer or context" tar
      ((:url . "https://github.com/protesilaos/substitute")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "6f63432b2fc054ee372434594da22839be221273"))])
+      (:commit . "47d87857c2850e41a371bcda6b3b84f6ffcbe23e"))])
  (svg
-  . [(1 1 0 20260101 125434) ((emacs (25)))
-     "SVG image creation functions" tar
+  . [(1 1 0 20270101 13) ((emacs (25))) "SVG image creation functions"
+     tar
      ((:keywords "image")
       (:maintainer ("Lars Magne Ingebrigtsen" . "larsi@gnus.org")
 		   ("Felix E. Klee" . "felix.klee@inka.de"))
       (:authors ("Lars Magne Ingebrigtsen" . "larsi@gnus.org")
 		("Felix E. Klee" . "felix.klee@inka.de"))
       (:url . "https://elpa.gnu.org/packages/svg.html")
-      (:commit . "17ddfd66e65c19f44dee41ee1b7ee1ce23ef3ed2"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (svg-clock
   . [(1 2 0 20221221 82408) ((svg (1 0)) (emacs (27 0)))
      "Analog clock using Scalable Vector Graphics" tar
@@ -3511,12 +3511,12 @@
       (:authors ("Tassilo Horn" . "tsdh@gnu.org"))
       (:commit . "3ac4e522231a052e9beaa2d25478090d1215c7ae"))])
  (sxhkdrc-mode
-  . [(1 2 0 0 20261230 22) ((emacs (27 1)))
+  . [(1 2 0 0 20270101 23) ((emacs (27 1)))
      "Major mode for sxhkdrc files (Simple X Hot Key Daemon)" tar
      ((:url . "https://github.com/protesilaos/sxhkdrc-mode")
       (:maintainer "Protesilaos" . "info@protesilaos.com")
       (:authors ("Protesilaos" . "info@protesilaos.com"))
-      (:commit . "c52905c818e13a70c01e43901605f487ebe9946b"))])
+      (:commit . "a4943c901f8683f1507685230f4a0c5d177eb757"))])
  (system-packages
   . [(1 1 2 0 20251213 72223) ((emacs (24 3)))
      "functions to manage system packages" tar
@@ -3648,7 +3648,7 @@
       (:authors ("Oleh Krehel" . "ohwoeowho@gmail.com"))
       (:commit . "c107480fca7e42737c51b2afaa33ac31e92a7290"))])
  (tmr
-  . [(1 4 0 0 20261230 6) ((emacs (29 1)))
+  . [(1 4 0 0 20270101 7) ((emacs (29 1)))
      "Set timers using a convenient notation" tar
      ((:url . "https://github.com/protesilaos/tmr")
       (:keywords "convenience" "timer")
@@ -3657,7 +3657,7 @@
 		("Damien Cassou" . "damien@cassou.me")
 		("Daniel Mendler" . "mail@daniel-mendler.de")
 		("Steven Allen" . "steven@stebalien.com"))
-      (:commit . "3e10d33cc7408bbf7800ddd6ac3dc0c8f63d967e"))])
+      (:commit . "795363de8cd3ed84fedf221fd641a33b6036f869"))])
  (tomelr
   . [(0 4 3 0 20220511 213722)
      ((emacs (26 3)) (map (3 2 1)) (seq (2 23)))
@@ -3677,12 +3677,12 @@
       (:authors ("Trevor Edwin Pogue" . "trevor.pogue@gmail.com"))
       (:commit . "88604ffb6d0eed3f0153e95a79beb885966d3165"))])
  (track-changes
-  . [(1 5 0 20260101 125434) ((emacs (24)))
+  . [(1 5 0 20270101 2) ((emacs (24)))
      "API to react to buffer modifications" tar
      ((:maintainer "Stefan Monnier" . "monnier@iro.umontreal.ca")
       (:authors ("Stefan Monnier" . "monnier@iro.umontreal.ca"))
       (:url . "https://elpa.gnu.org/packages/track-changes.html")
-      (:commit . "17ddfd66e65c19f44dee41ee1b7ee1ce23ef3ed2"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (tramp
   . [(2 8 2 6 0 20261229 0) ((emacs (28 1)))
      "Transparent Remote Access, Multiple Protocol" tar
@@ -3726,9 +3726,8 @@
       (:url . "https://elpa.gnu.org/packages/transcribe.html")
       (:commit . "2c2d493d5488f3b444d2a771ab443589fcc72c13"))])
  (transient
-  . [(0 13 9 0 20261221 12)
-     ((emacs (28 1)) (compat (31 1)) (cond-let (1 1)) (llama (1 0))
-      (seq (2 24)))
+  . [(0 14 0 0 20270101 0)
+     ((emacs (29 1)) (compat (31 1)) (cond-let (1 1)) (llama (1 0)))
      "Transient commands" tar
      ((:url . "https://github.com/magit/transient")
       (:keywords "extensions")
@@ -3736,7 +3735,7 @@
 		   . "emacs.transient@jonas.bernoulli.dev")
       (:authors
        ("Jonas Bernoulli" . "emacs.transient@jonas.bernoulli.dev"))
-      (:commit . "2b204c2d62e0aed45cf89d7286d9d3c0b8894ac2"))])
+      (:commit . "1225ee3d079cd5347eae2bca8eefc189cf112a75"))])
  (transient-cycles
   . [(2 1 0 20260625 0) ((emacs (29 1)))
      "Define command variants with transient cycling" tar
@@ -3854,14 +3853,14 @@
       (:authors ("Stefan Kangas" . "stefankangas@gmail.com"))
       (:commit . "0f20f8b59011471523b650cf1a3478a04362083d"))])
  (use-package
-   . [(2 4 6 0 20261218 50) ((emacs (25)) (bind-key (2 4)))
+   . [(2 4 6 0 20270101 51) ((emacs (25)) (bind-key (2 4)))
       "A configuration macro for simplifying your .emacs" tar
       ((:url . "https://github.com/jwiegley/use-package")
        (:keywords "dotemacs" "startup" "speed" "config" "package"
 		  "extensions")
        (:maintainer "John Wiegley" . "johnw@newartisans.com")
        (:authors ("John Wiegley" . "johnw@newartisans.com"))
-       (:commit . "00792d2bfdf7ee57cef9fd2966f971a5afce5258"))])
+       (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (validate
   . [(1 0 4 0 20180215 204244)
      ((emacs (24 1)) (cl-lib (0 5)) (seq (2 16)))
@@ -3949,14 +3948,14 @@
       (:authors ("Andrew Hyatt" . "ahyatt@gmail.com"))
       (:commit . "57dfaf751f9d71e921cdbeaa34b9aafa3c502ba3"))])
  (verilog-mode
-  . [(2026 8 31 185049335 0 20261130 2) nil
+  . [(2026 8 31 185049335 0 20270101 3) nil
      "major mode for editing verilog source in Emacs" tar
      ((:url . "https://www.veripool.org") (:keywords "languages")
       (:maintainer ("Michael McNamara" . "mac@verilog.com")
 		   ("Wilson Snyder" . "wsnyder@wsnyder.org"))
       (:authors ("Michael McNamara" . "mac@verilog.com")
 		("Wilson Snyder" . "wsnyder@wsnyder.org"))
-      (:commit . "9bf212f7a51f1130c323a9b90a256e622d825027"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (vertico
   . [(2 15 0 20261201 4) ((emacs (29 1)) (compat (31)))
      "VERTical Interactive COmpletion" tar
@@ -4052,12 +4051,12 @@
       (:authors ("Andrew Hyatt" . "ahyatt@gmail.com"))
       (:commit . "7fb3686dd02aed5bd52bc847ef26a4346f149456"))])
  (which-key
-  . [(3 6 2 0 20261109 0) ((emacs (25 1)))
+  . [(3 6 2 0 20270101 1) ((emacs (25 1)))
      "Display available keybindings in popup" tar
      ((:maintainer "Justin Burkett" . "justin@burkett.cc")
       (:authors ("Justin Burkett" . "justin@burkett.cc"))
       (:url . "https://elpa.gnu.org/packages/which-key.html")
-      (:commit . "6a856248f2a105be6d503975d30af557b8f5cb05"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (window-commander
   . [(3 1 0 20261020 0) ((emacs (27 1)))
      "Simply execute commands on windows" tar
@@ -4067,13 +4066,13 @@
       (:authors ("Daniel Semyonov" . "daniel@dsemy.com"))
       (:commit . "26e021f2cf0aa510a72cb61a673fa652670bead9"))])
  (window-tool-bar
-  . [(0 3 0 20260101 125434) ((emacs (27 1)) (compat (30)))
+  . [(0 3 0 20270101 4) ((emacs (27 1)) (compat (30)))
      "Add tool bars inside windows" tar
      ((:url . "http://github.com/chaosemer/window-tool-bar")
       (:keywords "mouse")
       (:maintainer "Jared Finder" . "jared@finder.org")
       (:authors ("Jared Finder" . "jared@finder.org"))
-      (:commit . "17ddfd66e65c19f44dee41ee1b7ee1ce23ef3ed2"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (windower
   . [(0 0 1 0 20200212 91532) ((emacs (25)))
      "Helper functions for window manipulation." tar
@@ -4179,10 +4178,10 @@
       (:authors ("Mattias Engdegård" . "mattias.engdegard@gmail.com"))
       (:commit . "fc4d6b5ddae9eb2c8adc2b117e6f33f3a09a4e96"))])
  (xref
-  . [(1 8 0 0 20261030 0) ((emacs (26 1)))
+  . [(1 8 0 0 20270101 1) ((emacs (26 1)))
      "Cross-referencing commands" tar
      ((:url . "https://elpa.gnu.org/packages/xref.html")
-      (:commit . "47557cebb4f84553afc43b25c45c912e8b6e14b4"))])
+      (:commit . "051b11ea831519d94a68559f664222b2e5180ffa"))])
  (xref-union
   . [(0 2 0 0 20260222 131318) ((emacs (25 1)))
      "Combine multiple Xref backends" tar

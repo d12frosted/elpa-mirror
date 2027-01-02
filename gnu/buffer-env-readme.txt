@@ -186,7 +186,7 @@ with no undue interference and switch seamlessly between them.
   │ Intended as an advice around commands that start a process after
   │ switching buffers."
   │   (cl-letf (((default-value 'process-environment) process-environment)
-  │ 	    ((default-value 'exec-path) exec-path))
+  │             ((default-value 'exec-path) exec-path))
   │     (apply fn args)))
   └────
 

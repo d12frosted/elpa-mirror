@@ -264,7 +264,7 @@
       (:authors ("Chris Wanstrath" . "chris@ozmm.org"))
       (:commit . "adfb7ae73d6ee2ef790c780dd3c967e62930e94a"))])
  (cond-let
-  . [(1 1 5) ((emacs (28 1)))
+  . [(1 1 7) ((emacs (28 1)))
      "Additional and improved binding conditionals" tar
      ((:url . "https://github.com/tarsius/cond-let")
       (:keywords "extensions")
@@ -272,7 +272,7 @@
 		   . "emacs.cond-let@jonas.bernoulli.dev")
       (:authors
        ("Jonas Bernoulli" . "emacs.cond-let@jonas.bernoulli.dev"))
-      (:commit . "09292a77001434f59ab55c775dec2b98cb18d028"))])
+      (:commit . "b07b86d81783df3ab6e862485906733bfd11e859"))])
  (consult-flycheck
   . [(1 2) ((emacs (29 1)) (consult (3 5)) (flycheck (35)))
      "Provides the command `consult-flycheck'" tar
@@ -1292,10 +1292,9 @@
       (:authors ("Jon Oddie" . "j.j.oddie@gmail.com"))
       (:commit . "8e8487712d150178be7297604d0f47fd036a6d8d"))])
  (magit
-  . [(4 7 2)
-     ((emacs (28 1)) (compat (31 1)) (cond-let (1 1)) (llama (1 0))
-      (magit-section (4 7)) (seq (2 24)) (transient (0 13))
-      (with-editor (3 6)))
+  . [(4 8 0)
+     ((emacs (29 1)) (compat (31 1)) (cond-let (1 1)) (llama (1 0))
+      (magit-section (4 8)) (transient (0 14)) (with-editor (3 7)))
      "A Git porcelain inside Emacs" tar
      ((:url . "https://github.com/magit/magit")
       (:keywords "git" "tools" "vc")
@@ -1304,18 +1303,17 @@
        ("Kyle Meyer" . "kyle@kyleam.com"))
       (:authors ("Marius Vollmer" . "marius.vollmer@gmail.com")
 		("Jonas Bernoulli" . "emacs.magit@jonas.bernoulli.dev"))
-      (:commit . "602760478f6d4a67e7064f5bcd2e294aa3f38f8e"))])
+      (:commit . "5cf8e7bdf0cbaaf792fa20ad010c9b2fad7a11a3"))])
  (magit-section
-  . [(4 7 2)
-     ((emacs (28 1)) (compat (31 1)) (cond-let (1 1)) (llama (1 0))
-      (seq (2 24)))
+  . [(4 8 0)
+     ((emacs (29 1)) (compat (31 1)) (cond-let (1 1)) (llama (1 0)))
      "Sections for read-only buffers" tar
      ((:url . "https://github.com/magit/magit") (:keywords "tools")
       (:maintainer "Jonas Bernoulli"
 		   . "emacs.magit@jonas.bernoulli.dev")
       (:authors
        ("Jonas Bernoulli" . "emacs.magit@jonas.bernoulli.dev"))
-      (:commit . "602760478f6d4a67e7064f5bcd2e294aa3f38f8e"))])
+      (:commit . "5cf8e7bdf0cbaaf792fa20ad010c9b2fad7a11a3"))])
  (markdown-mode
   . [(2 8) ((emacs (28 1))) "Major mode for Markdown-formatted text"
      tar
@@ -2151,7 +2149,7 @@
       (:authors ("Akib Azmain Turja" . "akib@disroot.org"))
       (:commit . "5203d9379afaf6703746823a580c804e1dd98e08"))])
  (with-editor
-  . [(3 7 0)
+  . [(3 7 1)
      ((emacs (28 1)) (compat (31 1)) (cond-let (1 1)) (llama (1 0)))
      "Use the Emacsclient as $EDITOR" tar
      ((:url . "https://github.com/magit/with-editor")
@@ -2160,7 +2158,7 @@
 		   . "emacs.with-editor@jonas.bernoulli.dev")
       (:authors
        ("Jonas Bernoulli" . "emacs.with-editor@jonas.bernoulli.dev"))
-      (:commit . "160c8cfe18caf162b766ce178259dc99609a567c"))])
+      (:commit . "15b6fba48031d0515f3af1798bd9d0187d7ba8c8"))])
  (with-simulated-input
   . [(3 0) ((emacs (24 4)))
      "A macro to simulate user input non-interactively" tar

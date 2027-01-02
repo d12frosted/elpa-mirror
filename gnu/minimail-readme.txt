@@ -9,9 +9,10 @@ messages:
 
 • Rendering of MIME content (via Gnus)
 • Composing, replying to and forwarding messages
+• Searching by message attributes or full text
+• Watching for new messages and desktop notifications
 • Multi-account support
 • OAuth login (at least under GNOME, see below)
-• Message search
 • Copying and moving messages between mailboxes (also archive, move to
   trash, move to junk folder)
 • Sorting by thread, in two modes: shallow (just one nesting level,
@@ -20,7 +21,6 @@ messages:
 
 Here is a list of planned features:
 
-• Watching for new messages and notifications
 • Virtual mailboxes a.k.a. bookmarked searches
 • Various optimizations, perhaps a persistent cache
 
@@ -44,7 +44,11 @@ planned:
 
   Minimail comes pre-configured to access the Emacs mailing lists served
   by [Yhetil] via anonymous IMAP.  Just type `M-x
-  minimail-show-mailboxes RET' to try it out.
+  minimail-show-mailboxes RET' to try it out.  This will show the
+  mailbox hierarchy as in the left window below.  From there you can
+  access different mailboxes and read messages in them.
+
+  <https://codeberg.org/astoff/minimail/raw/branch/images/screenshot.png>
 
 
 [Yhetil] <https://yhetil.org/>

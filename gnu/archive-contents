@@ -326,13 +326,13 @@
       (:url . "https://elpa.gnu.org/packages/brief.html")
       (:commit . "58c2f484100fecd89248c476e3baf222cda5c7c7"))])
  (buffer-env
-  . [(0 6) ((emacs (27 1)) (compat (29 1)))
+  . [(0 7) ((emacs (27 1)) (compat (31 1)))
      "Buffer-local process environments" tar
      ((:url . "https://github.com/astoff/buffer-env")
       (:keywords "processes" "tools")
       (:maintainer "Augusto Stoffel" . "arstoffel@gmail.com")
       (:authors ("Augusto Stoffel" . "arstoffel@gmail.com"))
-      (:commit . "3814bdf3585ffffea3014b1d01549894ec1aa897"))])
+      (:commit . "1d6415d59e7b3c1f0544a05da9715d5f08de18c2"))])
  (buffer-expose
   . [(0 4 3) ((emacs (25)) (cl-lib (0 5)))
      "Visual buffer switching using a window grid" tar
@@ -800,13 +800,13 @@
       (:authors ("Niklas Eklund" . "niklas.eklund@posteo.net"))
       (:commit . "fedb0df5b0fbba13c662107855fb07a922793096"))])
  (devdocs
-  . [(0 7) ((emacs (27 1)) (compat (30 1))) "Emacs viewer for DevDocs"
+  . [(0 8) ((emacs (28 1)) (compat (30 1))) "Emacs viewer for DevDocs"
      tar
      ((:url . "https://github.com/astoff/devdocs.el")
       (:keywords "help")
       (:maintainer "Augusto Stoffel" . "arstoffel@gmail.com")
       (:authors ("Augusto Stoffel" . "arstoffel@gmail.com"))
-      (:commit . "25c746024ddf73570195bf42b841f761a2fee10c"))])
+      (:commit . "fae2048871ad429a7981b2a089e6934169fba2a1"))])
  (devicetree-ts-mode
   . [(0 3) ((emacs (29 1))) "Tree-sitter support for DTS" tar
      ((:url . "https://sr.ht/~akagi/devicetree-ts-mode")
@@ -962,13 +962,13 @@
       (:authors ("Protesilaos" . "info@protesilaos.com"))
       (:commit . "49e0490e61c6f35d68e485f37636676de1dc2ed0"))])
  (drepl
-  . [(0 4) ((emacs (29 1)) (comint-mime (0 7)))
+  . [(0 5) ((emacs (29 1)) (comint-mime (0 7)))
      "REPL protocol for the dumb terminal" tar
      ((:url . "https://github.com/astoff/drepl")
       (:keywords "languages" "processes")
       (:maintainer "Augusto Stoffel" . "arstoffel@gmail.com")
       (:authors ("Augusto Stoffel" . "arstoffel@gmail.com"))
-      (:commit . "949cc68612d9427e482d12c2b344a61082f25949"))])
+      (:commit . "7cadb91c405bbe51f8b1fd29dc37f0b1f19bd346"))])
  (dts-mode
   . [(1 0) ((emacs (24))) "Major mode for Device Tree source files"
      tar
@@ -2059,12 +2059,12 @@
       (:authors ("Vitalie Spinu" . "spinuvit@gmail.com"))
       (:commit . "590d9f09f8ad9aab747b97f077396a2035dcf50f"))])
  (mathjax
-  . [(0 1) ((emacs (27 1))) "Render formulas using MathJax" tar
+  . [(0 2) ((emacs (27 1))) "Render formulas using MathJax" tar
      ((:url . "https://github.com/astoff/mathjax.el")
       (:keywords "tex" "text" "tools")
       (:maintainer "Augusto Stoffel" . "arstoffel@gmail.com")
       (:authors ("Augusto Stoffel" . "arstoffel@gmail.com"))
-      (:commit . "db669451bbee7d2ea9872c28661c4679391b9644"))])
+      (:commit . "6e7258001c72b5cd9a996bf520760fbac94dac51"))])
  (mathsheet
   . [(1 3) ((peg (1 0)) (emacs (28 1)))
      "Generate dynamic math worksheets" tar
@@ -2133,13 +2133,13 @@
       (:url . "https://elpa.gnu.org/packages/minibuffer-line.html")
       (:commit . "852874725fd06329109b2d431d8af5502b54036c"))])
  (minimail
-  . [(0 5) ((emacs (30 1)) (compat (31)) (transient (0 12)))
+  . [(0 6) ((emacs (30 1)) (compat (31)) (transient (0 12)))
      "Simple, non-blocking IMAP email client" tar
      ((:url . "https://codeberg.org/astoff/minimail")
       (:keywords "mail")
       (:maintainer "Augusto Stoffel" . "arstoffel@gmail.com")
       (:authors ("Augusto Stoffel" . "arstoffel@gmail.com"))
-      (:commit . "5834c3e09d36fe7901e8dcd14f2dac36d70fe5cf"))])
+      (:commit . "841b8c76546b618ae25cf1108044194def7d8606"))])
  (minimap
   . [(1 4) nil "Sidebar showing a \"mini-map\" of a buffer" tar
      ((:maintainer "David Engster" . "deng@randomsample.de")
@@ -2604,13 +2604,13 @@
       (:authors ("Adam Porter" . "adam@alphapapa.net"))
       (:commit . "c579f039ffdb52ff61775ff25510a9c26e25d0c5"))])
  (plz-event-source
-  . [(0 1 4) ((emacs (26 3)) (plz-media-type (0 2 4)))
+  . [(0 2 0) ((emacs (26 3)) (plz-media-type (0 2 5)))
      "Plz Event Source" tar
      ((:url . "https://github.com/r0man/plz-event-source")
       (:keywords "comm" "network" "http")
       (:maintainer "r0man" . "roman@burningswell.com")
       (:authors ("r0man" . "roman@burningswell.com"))
-      (:commit . "a286c29d08fbd712374a4743d370bad937c1c3c6"))])
+      (:commit . "71039a061b08ca4813cf6f66b17cce741fe4cc4a"))])
  (plz-media-type
   . [(0 2 5) ((emacs (26 3)) (plz (0 9 1))) "Plz Media Types" tar
      ((:url . "https://github.com/r0man/plz-media-type")
@@ -3457,9 +3457,8 @@
       (:url . "https://elpa.gnu.org/packages/transcribe.html")
       (:commit . "89832e4cdc1e6d8262a4a2c9d1ff70f398b8faf0"))])
  (transient
-  . [(0 13 9)
-     ((emacs (28 1)) (compat (31 1)) (cond-let (1 1)) (llama (1 0))
-      (seq (2 24)))
+  . [(0 14 0)
+     ((emacs (29 1)) (compat (31 1)) (cond-let (1 1)) (llama (1 0)))
      "Transient commands" tar
      ((:url . "https://github.com/magit/transient")
       (:keywords "extensions")
@@ -3467,7 +3466,7 @@
 		   . "emacs.transient@jonas.bernoulli.dev")
       (:authors
        ("Jonas Bernoulli" . "emacs.transient@jonas.bernoulli.dev"))
-      (:commit . "08d85042ced662a73da813a143785f135f66a769"))])
+      (:commit . "1225ee3d079cd5347eae2bca8eefc189cf112a75"))])
  (transient-cycles
   . [(2 1) ((emacs (29 1)))
      "Define command variants with transient cycling" tar
