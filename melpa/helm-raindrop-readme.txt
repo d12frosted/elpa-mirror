@@ -6,7 +6,7 @@ search them by title, URL, tag, note, highlight or collection name.
 Setup:
 
   (setq helm-raindrop-access-token "Your app test token")
-  (setq helm-raindrop-collection-ids "123456")
+  (setq helm-raindrop-collections '(("Tech" . "123456")))
   (helm-raindrop-initialize)
 
 Create a test token at https://app.raindrop.io/settings/integrations.

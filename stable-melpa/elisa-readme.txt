@@ -1,4 +1,12 @@
 
+NOTE: ELISA is deprecated and no longer maintained.  The package
+stays available so existing setups keep working, and no new
+features or fixes are planned.  For an actively maintained
+replacement, pair `ellama' (https://github.com/s-kostyaev/ellama)
+with `sandwalk' / `swq' (https://github.com/s-kostyaev/sandwalk)
+for web search, local files, PDFs, and multi-step research, and
+`texiq' (https://github.com/s-kostyaev/texiq) for GNU Info manuals.
+
 ELISA (Emacs Lisp Information System Assistant) is a system
 designed to generate informative answers to user queries using a
 Retrieval Augmented Generation (RAG) approach.  RAG combines the
