@@ -4,7 +4,7 @@ when writing about the Quran and the Bible:
 0. Links “quran:chapter:verse|colour|size|no-info-p”, or just “quran:chapter:verse”
    for retrieving a verse, or a range of them “x-y”, from the Quran. Use “Quran:chapter:verse” to HTML export
    as a tooltip. The particular translation can be selected by altering the
-   HOLY-BOOKS-QURAN-TRANSLAITON variable.
+   HOLY-BOOKS-QURAN-TRANSLATION variable.
 
 1. Likewise, “bible:book:chapter:verse”.
    The particular version can be selected by altering the
@@ -13,7 +13,7 @@ when writing about the Quran and the Bible:
 2. Two functions, HOLY-BOOKS-QURAN and HOLY-BOOKS-BIBLE that do the heavy
    work of the link types.
 
-3. A link type to produce the Arabic basmallah; e.g., “basmala:darkgreen|20px|span”.
+3. A link type to produce the Arabic basmala; e.g., “basmala:darkgreen|20px|span”. Its tooltip is Quran 1:1.
 
 Minimal Working Example:
 
